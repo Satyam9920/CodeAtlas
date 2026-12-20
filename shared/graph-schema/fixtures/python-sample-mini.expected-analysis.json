@@ -1,0 +1,60 @@
+{
+  "project_id": "python-sample-mini",
+  "analysis_edge_kind": "depends_on",
+  "expected_cycles": [
+    {
+      "members": [
+        "app/audit.py",
+        "app/auth.py"
+      ],
+      "cycle_path": [
+        "app/auth.py",
+        "app/audit.py",
+        "app/auth.py"
+      ],
+      "is_self_loop": false
+    }
+  ],
+  "expected_file_metrics": {
+    "app/__init__.py": { "in_degree": 0, "out_degree": 0, "in_cycle": false },
+    "app/models.py": { "in_degree": 1, "out_degree": 0, "in_cycle": false },
+    "app/auth.py": { "in_degree": 2, "out_degree": 2, "in_cycle": true },
+    "app/audit.py": { "in_degree": 1, "out_degree": 1, "in_cycle": true },
+    "app/routes.py": { "in_degree": 0, "out_degree": 1, "in_cycle": false }
+  },
+  "expected_change_impact_sets": [
+    {
+      "target_node_id": "app/models.py",
+      "max_hops": 3,
+      "edge_kind": "depends_on",
+      "potential_impact_set": [
+        {
+          "node_id": "app/auth.py",
+          "hop_distance": 1,
+          "path": [
+            "app/auth.py",
+            "app/models.py"
+          ]
+        },
+        {
+          "node_id": "app/audit.py",
+          "hop_distance": 2,
+          "path": [
+            "app/audit.py",
+            "app/auth.py",
+            "app/models.py"
+          ]
+        },
+        {
+          "node_id": "app/routes.py",
+          "hop_distance": 2,
+          "path": [
+            "app/routes.py",
+            "app/auth.py",
+            "app/models.py"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "java-sample-mini",
+  "project_metadata": {
+    "name": "Java Sample Mini",
+    "languages": ["java"],
+    "source_type": "fixture",
+    "file_count": 5,
+    "notes": "Manually labeled ground-truth graph for java-sample-mini including interface implementation, class inheritance, intra-repo calls, and an intentional OrderService <-> BillingService cycle."
+  },
+  "nodes": [
+    {
+      "id": "project::java-sample-mini",
+      "name": "java-sample-mini",
+      "kind": "project",
+      "language": "system",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java::pkg::com.example.core",
+      "name": "com.example.core",
+      "kind": "package",
+      "language": "java",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java::pkg::com.example.service",
+      "name": "com.example.service",
+      "kind": "package",
+      "language": "java",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java::pkg::com.example.billing",
+      "name": "com.example.billing",
+      "kind": "package",
+      "language": "java",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java::pkg::com.example.api",
+      "name": "com.example.api",
+      "kind": "package",
+      "language": "java",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "src/main/java/com/example/core/Identifiable.java",
+      "name": "Identifiable.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/Identifiable.java",
+      "start_line": 1,
+      "end_line": 5
+    },
+    {
+      "id": "src/main/java/com/example/core/Identifiable.java::Identifiable",
+      "name": "Identifiable",
+      "kind": "interface",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/Identifiable.java",
+      "start_line": 3,
+      "end_line": 5,
+      "metadata": {
+        "qualified_name": "com.example.core.Identifiable",
+        "package_or_module": "com.example.core",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "src/main/java/com/example/core/Identifiable.java::Identifiable.getId(0)",
+      "name": "getId",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/Identifiable.java",
+      "start_line": 4,
+      "end_line": 4
+    },
+    {
+      "id": "src/main/java/com/example/core/BaseEntity.java",
+      "name": "BaseEntity.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/BaseEntity.java",
+      "start_line": 1,
+      "end_line": 14
+    },
+    {
+      "id": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "name": "BaseEntity",
+      "kind": "class",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/BaseEntity.java",
+      "start_line": 3,
+      "end_line": 14,
+      "metadata": {
+        "qualified_name": "com.example.core.BaseEntity",
+        "package_or_module": "com.example.core",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "src/main/java/com/example/core/BaseEntity.java::BaseEntity.BaseEntity(1)",
+      "name": "BaseEntity",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/BaseEntity.java",
+      "start_line": 6,
+      "end_line": 8
+    },
+    {
+      "id": "src/main/java/com/example/core/BaseEntity.java::BaseEntity.getId(0)",
+      "name": "getId",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/core/BaseEntity.java",
+      "start_line": 11,
+      "end_line": 13
+    },
+    {
+      "id": "src/main/java/com/example/service/OrderService.java",
+      "name": "OrderService.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "src/main/java/com/example/service/OrderService.java",
+      "start_line": 1,
+      "end_line": 21
+    },
+    {
+      "id": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "name": "OrderService",
+      "kind": "class",
+      "language": "java",
+      "file_path": "src/main/java/com/example/service/OrderService.java",
+      "start_line": 6,
+      "end_line": 21,
+      "metadata": {
+        "qualified_name": "com.example.service.OrderService",
+        "package_or_module": "com.example.service",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "src/main/java/com/example/service/OrderService.java::OrderService.OrderService(2)",
+      "name": "OrderService",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/service/OrderService.java",
+      "start_line": 9,
+      "end_line": 12
+    },
+    {
+      "id": "src/main/java/com/example/service/OrderService.java::OrderService.createOrder(2)",
+      "name": "createOrder",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/service/OrderService.java",
+      "start_line": 14,
+      "end_line": 16
+    },
+    {
+      "id": "src/main/java/com/example/service/OrderService.java::OrderService.cancelOrder(1)",
+      "name": "cancelOrder",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/service/OrderService.java",
+      "start_line": 18,
+      "end_line": 20
+    },
+    {
+      "id": "src/main/java/com/example/billing/BillingService.java",
+      "name": "BillingService.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "src/main/java/com/example/billing/BillingService.java",
+      "start_line": 1,
+      "end_line": 23
+    },
+    {
+      "id": "src/main/java/com/example/billing/BillingService.java::BillingService",
+      "name": "BillingService",
+      "kind": "class",
+      "language": "java",
+      "file_path": "src/main/java/com/example/billing/BillingService.java",
+      "start_line": 5,
+      "end_line": 23,
+      "metadata": {
+        "qualified_name": "com.example.billing.BillingService",
+        "package_or_module": "com.example.billing",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "src/main/java/com/example/billing/BillingService.java::BillingService.setOrderService(1)",
+      "name": "setOrderService",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/billing/BillingService.java",
+      "start_line": 8,
+      "end_line": 10
+    },
+    {
+      "id": "src/main/java/com/example/billing/BillingService.java::BillingService.charge(2)",
+      "name": "charge",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/billing/BillingService.java",
+      "start_line": 12,
+      "end_line": 18
+    },
+    {
+      "id": "src/main/java/com/example/billing/BillingService.java::BillingService.notifyFailure(1)",
+      "name": "notifyFailure",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/billing/BillingService.java",
+      "start_line": 20,
+      "end_line": 22
+    },
+    {
+      "id": "src/main/java/com/example/api/OrderController.java",
+      "name": "OrderController.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "src/main/java/com/example/api/OrderController.java",
+      "start_line": 1,
+      "end_line": 15
+    },
+    {
+      "id": "src/main/java/com/example/api/OrderController.java::OrderController",
+      "name": "OrderController",
+      "kind": "class",
+      "language": "java",
+      "file_path": "src/main/java/com/example/api/OrderController.java",
+      "start_line": 5,
+      "end_line": 15,
+      "metadata": {
+        "qualified_name": "com.example.api.OrderController",
+        "package_or_module": "com.example.api",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "src/main/java/com/example/api/OrderController.java::OrderController.OrderController(1)",
+      "name": "OrderController",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/api/OrderController.java",
+      "start_line": 8,
+      "end_line": 10
+    },
+    {
+      "id": "src/main/java/com/example/api/OrderController.java::OrderController.submitOrder(2)",
+      "name": "submitOrder",
+      "kind": "method",
+      "language": "java",
+      "file_path": "src/main/java/com/example/api/OrderController.java",
+      "start_line": 12,
+      "end_line": 14
+    }
+  ],
+  "edges": [
+    {
+      "source": "project::java-sample-mini",
+      "target": "java::pkg::com.example.core",
+      "kind": "contains",
+      "evidence_file": null,
+      "evidence_line": null,
+      "confidence": "static"
+    },
+    {
+      "source": "project::java-sample-mini",
+      "target": "java::pkg::com.example.service",
+      "kind": "contains",
+      "evidence_file": null,
+      "evidence_line": null,
+      "confidence": "static"
+    },
+    {
+      "source": "project::java-sample-mini",
+      "target": "java::pkg::com.example.billing",
+      "kind": "contains",
+      "evidence_file": null,
+      "evidence_line": null,
+      "confidence": "static"
+    },
+    {
+      "source": "project::java-sample-mini",
+      "target": "java::pkg::com.example.api",
+      "kind": "contains",
+      "evidence_file": null,
+      "evidence_line": null,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.example.core",
+      "target": "src/main/java/com/example/core/Identifiable.java",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/Identifiable.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.example.core",
+      "target": "src/main/java/com/example/core/BaseEntity.java",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/BaseEntity.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.example.service",
+      "target": "src/main/java/com/example/service/OrderService.java",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.example.billing",
+      "target": "src/main/java/com/example/billing/BillingService.java",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.example.api",
+      "target": "src/main/java/com/example/api/OrderController.java",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/Identifiable.java",
+      "target": "src/main/java/com/example/core/Identifiable.java::Identifiable",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/Identifiable.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/Identifiable.java::Identifiable",
+      "target": "src/main/java/com/example/core/Identifiable.java::Identifiable.getId(0)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/Identifiable.java",
+      "evidence_line": 4,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/BaseEntity.java",
+      "target": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/BaseEntity.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "target": "src/main/java/com/example/core/BaseEntity.java::BaseEntity.BaseEntity(1)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/BaseEntity.java",
+      "evidence_line": 6,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "target": "src/main/java/com/example/core/BaseEntity.java::BaseEntity.getId(0)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/core/BaseEntity.java",
+      "evidence_line": 11,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 6,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService.OrderService(2)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 9,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService.createOrder(2)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 14,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService.cancelOrder(1)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 18,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java::BillingService",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService.setOrderService(1)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 8,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java::BillingService",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService.charge(2)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 12,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java::BillingService",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService.notifyFailure(1)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 20,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/api/OrderController.java",
+      "target": "src/main/java/com/example/api/OrderController.java::OrderController",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/api/OrderController.java::OrderController",
+      "target": "src/main/java/com/example/api/OrderController.java::OrderController.OrderController(1)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 8,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/api/OrderController.java::OrderController",
+      "target": "src/main/java/com/example/api/OrderController.java::OrderController.submitOrder(2)",
+      "kind": "contains",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 12,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "target": "src/main/java/com/example/core/Identifiable.java::Identifiable",
+      "kind": "implements",
+      "evidence_file": "src/main/java/com/example/core/BaseEntity.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "target": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "kind": "inherits",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 6,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService",
+      "kind": "imports",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java",
+      "target": "src/main/java/com/example/core/BaseEntity.java::BaseEntity",
+      "kind": "imports",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 4,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "kind": "imports",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/api/OrderController.java",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService",
+      "kind": "imports",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java::OrderService.createOrder(2)",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService.charge(2)",
+      "kind": "calls",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 15,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java::OrderService.cancelOrder(1)",
+      "target": "src/main/java/com/example/core/BaseEntity.java::BaseEntity.getId(0)",
+      "kind": "calls",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 19,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java::BillingService.charge(2)",
+      "target": "src/main/java/com/example/billing/BillingService.java::BillingService.notifyFailure(1)",
+      "kind": "calls",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 14,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java::BillingService.notifyFailure(1)",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService.cancelOrder(1)",
+      "kind": "calls",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 21,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/api/OrderController.java::OrderController.submitOrder(2)",
+      "target": "src/main/java/com/example/service/OrderService.java::OrderService.createOrder(2)",
+      "kind": "calls",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 13,
+      "confidence": "static"
+    },
+    {
+      "source": "src/main/java/com/example/core/BaseEntity.java",
+      "target": "src/main/java/com/example/core/Identifiable.java",
+      "kind": "depends_on",
+      "evidence_file": "src/main/java/com/example/core/BaseEntity.java",
+      "evidence_line": 3,
+      "confidence": "static",
+      "derived_from": ["implements"]
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java",
+      "target": "src/main/java/com/example/core/BaseEntity.java",
+      "kind": "depends_on",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 4,
+      "confidence": "static",
+      "derived_from": ["imports", "inherits", "calls"]
+    },
+    {
+      "source": "src/main/java/com/example/service/OrderService.java",
+      "target": "src/main/java/com/example/billing/BillingService.java",
+      "kind": "depends_on",
+      "evidence_file": "src/main/java/com/example/service/OrderService.java",
+      "evidence_line": 3,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    },
+    {
+      "source": "src/main/java/com/example/billing/BillingService.java",
+      "target": "src/main/java/com/example/service/OrderService.java",
+      "kind": "depends_on",
+      "evidence_file": "src/main/java/com/example/billing/BillingService.java",
+      "evidence_line": 3,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    },
+    {
+      "source": "src/main/java/com/example/api/OrderController.java",
+      "target": "src/main/java/com/example/service/OrderService.java",
+      "kind": "depends_on",
+      "evidence_file": "src/main/java/com/example/api/OrderController.java",
+      "evidence_line": 3,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    }
+  ]
+}

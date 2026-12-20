@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="507" viewBox="0 0 940 507" role="img" aria-label="Change-Impact Potential Impact Set Evaluation">
+  <rect width="940" height="507" rx="10" fill="#0f172a" />
+  <rect x="16" y="16" width="908" height="475" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+  <text x="36" y="48" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Change-Impact Potential Impact Set Evaluation</text>
+  <text x="36" y="70" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Aggregate P=0.9231, R=0.8571, F1=0.8889 | Hop matches=12, Valid evidence paths=12 (seed=2026)</text>
+  <rect x="36" y="88" width="12" height="12" rx="2" fill="#38bdf8" />
+  <text x="54" y="98" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">Precision</text>
+  <rect x="133" y="88" width="12" height="12" rx="2" fill="#2dd4bf" />
+  <text x="151" y="98" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">Recall</text>
+  <rect x="228" y="88" width="12" height="12" rx="2" fill="#fbbf24" />
+  <text x="246" y="98" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">F1 Score</text>
+  <text x="36" y="140" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">java-identifiable-hop1 (hops≤1)</text>
+  <rect x="340" y="126" width="450.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="133" width="450.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="140" width="450.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="140" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=1 FP=0 FN=0 | hops:1/1 ev:1/1</text>
+  <text x="36" y="174" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">java-identifiable-hop2 (hops≤2)</text>
+  <rect x="340" y="160" width="450.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="167" width="450.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="174" width="450.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="174" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=2 FP=0 FN=0 | hops:2/2 ev:2/2</text>
+  <text x="36" y="208" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">java-identifiable-hop3 (hops≤3)</text>
+  <rect x="340" y="194" width="450.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="201" width="450.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="208" width="450.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="208" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=4 FP=0 FN=0 | hops:4/4 ev:4/4</text>
+  <text x="36" y="242" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">python-models-hop2 (hops≤2)</text>
+  <rect x="340" y="228" width="450.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="235" width="450.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="242" width="450.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="242" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=3 FP=0 FN=0 | hops:3/3 ev:3/3</text>
+  <text x="36" y="276" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">mixed-basetask-hop6 (hops≤6)</text>
+  <rect x="340" y="262" width="450.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="269" width="450.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="276" width="450.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="276" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=2 FP=0 FN=0 | hops:2/2 ev:2/2</text>
+  <text x="36" y="310" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">java17-reflection-boundary-hop3 (hops≤3)</text>
+  <rect x="340" y="296" width="2.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="303" width="2.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="310" width="2.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="310" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=0 FP=0 FN=1 | hops:0/0 ev:0/0</text>
+  <text x="36" y="344" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">python-pep420-unused-import-fp-hop3 (hops≤3)</text>
+  <rect x="340" y="330" width="2.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="337" width="2.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="344" width="2.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="344" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=0 FP=1 FN=0 | hops:0/0 ev:0/0</text>
+  <text x="36" y="378" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">python-pep420-importlib-fn-hop3 (hops≤3)</text>
+  <rect x="340" y="364" width="2.0" height="5" rx="2" fill="#38bdf8" />
+  <rect x="340" y="371" width="2.0" height="5" rx="2" fill="#2dd4bf" />
+  <rect x="340" y="378" width="2.0" height="5" rx="2" fill="#fbbf24" />
+  <text x="804" y="378" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">TP=0 FP=0 FN=1 | hops:0/0 ev:0/0</text>
+  <text x="36" y="477" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">0.00 scores on reflection/importlib/unused-import boundary cases intentionally test static-analysis blind spots and conservative over-approximation.</text>
+</svg>

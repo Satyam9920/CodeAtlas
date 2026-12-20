@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0.0",
+  "notes": "Manually labeled ground-truth datasets for CodeAtlas experimental evaluation (NFR-2 & JB-1). External OSS downloads are skipped so every case and label in this suite is offline-reproducible and inspectable line-by-line.",
+  "dataset_catalog": {
+    "java-sample-mini": {
+      "source_dir": "sample-repositories/java-sample-mini",
+      "language": "java",
+      "origin": "Project-owned controlled fixture repository",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "accuracy",
+      "purposes": ["accuracy", "cycle", "impact"]
+    },
+    "java17-orders-bench": {
+      "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
+      "language": "java",
+      "origin": "Project-owned curated Java 17 benchmark repository",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "accuracy",
+      "purposes": ["accuracy", "impact"]
+    },
+    "python-sample-mini": {
+      "source_dir": "sample-repositories/python-sample-mini",
+      "language": "python",
+      "origin": "Project-owned controlled fixture repository",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "accuracy",
+      "purposes": ["accuracy", "cycle", "impact"]
+    },
+    "python-pep420-bench": {
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "language": "python",
+      "origin": "Project-owned curated Python PEP 420 benchmark repository",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "accuracy",
+      "purposes": ["accuracy", "impact"]
+    },
+    "mixed-polyglot-mini": {
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "language": "java+python",
+      "origin": "Project-owned controlled polyglot fixture repository",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "accuracy",
+      "purposes": ["accuracy", "cycle", "impact"]
+    },
+    "acyclic-dag-mini": {
+      "source_dir": "tests/evaluation/benchmarks/acyclic-dag-mini",
+      "language": "java",
+      "origin": "Project-owned acyclic diamond DAG control benchmark",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "cycle",
+      "purposes": ["cycle"]
+    },
+    "cycle-suite-bench": {
+      "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
+      "language": "java",
+      "origin": "Project-owned cycle diversity benchmark (file + calls SCCs)",
+      "license": "Project-owned / Internal",
+      "primary_purpose": "cycle",
+      "purposes": ["cycle"]
+    }
+  },
+  "extraction_benchmarks": [
+    {
+      "dataset_id": "java-sample-mini",
+      "group": "java",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "description": "Controlled 5-file Java fixture (interface, inheritance, calls, BillingService <-> OrderService cycle).",
+      "expected_edges": {
+        "imports": [
+          ["src/main/java/com/example/service/OrderService.java", "src/main/java/com/example/billing/BillingService.java::BillingService"],
+          ["src/main/java/com/example/service/OrderService.java", "src/main/java/com/example/core/BaseEntity.java::BaseEntity"],
+          ["src/main/java/com/example/billing/BillingService.java", "src/main/java/com/example/service/OrderService.java::OrderService"],
+          ["src/main/java/com/example/api/OrderController.java", "src/main/java/com/example/service/OrderService.java::OrderService"]
+        ],
+        "inherits_implements": [
+          ["src/main/java/com/example/core/BaseEntity.java::BaseEntity", "src/main/java/com/example/core/Identifiable.java::Identifiable"],
+          ["src/main/java/com/example/service/OrderService.java::OrderService", "src/main/java/com/example/core/BaseEntity.java::BaseEntity"]
+        ],
+        "calls": [
+          ["src/main/java/com/example/service/OrderService.java::OrderService.createOrder(2)", "src/main/java/com/example/billing/BillingService.java::BillingService.charge(2)"],
+          ["src/main/java/com/example/service/OrderService.java::OrderService.cancelOrder(1)", "src/main/java/com/example/core/BaseEntity.java::BaseEntity.getId(0)"],
+          ["src/main/java/com/example/billing/BillingService.java::BillingService.charge(2)", "src/main/java/com/example/billing/BillingService.java::BillingService.notifyFailure(1)"],
+          ["src/main/java/com/example/billing/BillingService.java::BillingService.notifyFailure(1)", "src/main/java/com/example/service/OrderService.java::OrderService.cancelOrder(1)"],
+          ["src/main/java/com/example/api/OrderController.java::OrderController.submitOrder(2)", "src/main/java/com/example/service/OrderService.java::OrderService.createOrder(2)"]
+        ],
+        "depends_on": [
+          ["src/main/java/com/example/core/BaseEntity.java", "src/main/java/com/example/core/Identifiable.java"],
+          ["src/main/java/com/example/service/OrderService.java", "src/main/java/com/example/core/BaseEntity.java"],
+          ["src/main/java/com/example/service/OrderService.java", "src/main/java/com/example/billing/BillingService.java"],
+          ["src/main/java/com/example/billing/BillingService.java", "src/main/java/com/example/service/OrderService.java"],
+          ["src/main/java/com/example/api/OrderController.java", "src/main/java/com/example/service/OrderService.java"]
+        ]
+      }
+    },
+    {
+      "dataset_id": "java17-orders-bench",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
+      "description": "Curated 8-file Java 17 benchmark (enum, record, @interface, import static) plus intentional reflection boundary (Class.forName LateFeeRule) and unused import (UnusedHelper).",
+      "expected_edges": {
+        "imports": [
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/service/PricingUtils.java::PricingUtils"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/model/Money.java::Money"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/model/OrderStatus.java::OrderStatus"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/model/TagProvider.java::TagProvider"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/service/LateFeeRule.java::LateFeeRule"]
+        ],
+        "inherits_implements": [
+          ["src/main/java/com/bench/model/OrderStatus.java::OrderStatus", "src/main/java/com/bench/model/Auditable.java::Auditable"],
+          ["src/main/java/com/bench/model/Money.java::Money", "src/main/java/com/bench/model/Auditable.java::Auditable"]
+        ],
+        "calls": [
+          ["src/main/java/com/bench/service/CheckoutService.java::CheckoutService.submit(1)", "src/main/java/com/bench/service/PricingUtils.java::PricingUtils.applyDiscount(1)"],
+          ["src/main/java/com/bench/service/CheckoutService.java::CheckoutService.submit(1)", "src/main/java/com/bench/model/Money.java::Money.auditTag(0)"],
+          ["src/main/java/com/bench/service/CheckoutService.java::CheckoutService.submit(1)", "src/main/java/com/bench/model/OrderStatus.java::OrderStatus.auditTag(0)"]
+        ],
+        "depends_on": [
+          ["src/main/java/com/bench/model/OrderStatus.java", "src/main/java/com/bench/model/Auditable.java"],
+          ["src/main/java/com/bench/model/Money.java", "src/main/java/com/bench/model/Auditable.java"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/service/PricingUtils.java"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/model/Money.java"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/model/OrderStatus.java"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/model/TagProvider.java"],
+          ["src/main/java/com/bench/service/CheckoutService.java", "src/main/java/com/bench/service/LateFeeRule.java"]
+        ]
+      }
+    },
+    {
+      "dataset_id": "python-sample-mini",
+      "group": "python",
+      "source_dir": "sample-repositories/python-sample-mini",
+      "description": "Controlled 5-file Python fixture (package, relative import, inheritance, auth <-> audit cycle).",
+      "expected_edges": {
+        "imports": [
+          ["app/auth.py", "app/models.py::User"],
+          ["app/auth.py", "app/audit.py::log_event"],
+          ["app/audit.py", "app/auth.py::is_session_active"],
+          ["app/routes.py", "app/auth.py::authenticate"]
+        ],
+        "inherits_implements": [
+          ["app/models.py::User", "app/models.py::BaseRecord"]
+        ],
+        "calls": [
+          ["app/models.py::User.display_name", "app/models.py::BaseRecord.describe"],
+          ["app/auth.py::authenticate", "app/models.py::User.__init__"],
+          ["app/auth.py::authenticate", "app/audit.py::log_event"],
+          ["app/audit.py::log_event", "app/auth.py::is_session_active"],
+          ["app/routes.py::handle_login", "app/auth.py::authenticate"]
+        ],
+        "depends_on": [
+          ["app/auth.py", "app/models.py"],
+          ["app/auth.py", "app/audit.py"],
+          ["app/audit.py", "app/auth.py"],
+          ["app/routes.py", "app/auth.py"]
+        ]
+      }
+    },
+    {
+      "dataset_id": "python-pep420-bench",
+      "group": "python",
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "description": "Curated 5-file PEP 420 src/ namespace benchmark with zero __init__.py plus intentional importlib.import_module dynamic boundary and dead audit_stub import.",
+      "expected_edges": {
+        "imports": [
+          ["src/shop/orders/pricing.py", "src/shop/common/currency.py"],
+          ["src/shop/orders/runner.py", "src/shop/orders/pricing.py"],
+          ["src/shop/orders/runner.py", "src/shop/common/dynamic_plugin.py"]
+        ],
+        "inherits_implements": [
+          ["src/shop/orders/pricing.py::DiscountRule", "src/shop/orders/pricing.py::BaseRule"]
+        ],
+        "calls": [
+          ["src/shop/orders/pricing.py::DiscountRule.compute_total", "src/shop/common/currency.py::format_inr"],
+          ["src/shop/orders/runner.py::process_order", "src/shop/orders/pricing.py::DiscountRule"],
+          ["src/shop/orders/runner.py::process_order", "src/shop/orders/pricing.py::DiscountRule.compute_total"]
+        ],
+        "depends_on": [
+          ["src/shop/orders/pricing.py", "src/shop/common/currency.py"],
+          ["src/shop/orders/runner.py", "src/shop/orders/pricing.py"],
+          ["src/shop/orders/runner.py", "src/shop/common/dynamic_plugin.py"]
+        ]
+      }
+    },
+    {
+      "dataset_id": "mixed-polyglot-mini",
+      "group": "mixed",
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "description": "Controlled 7-file Java + Python fixture (3 Java gateway files + 4 Python worker files).",
+      "expected_edges": {
+        "imports": [
+          ["java-gateway/com/polyglot/service/TaskRouter.java", "java-gateway/com/polyglot/model/BaseTask.java::BaseTask"],
+          ["py-worker/worker/task_runner.py", "py-worker/worker/base_job.py::BaseJob"],
+          ["py-worker/worker/task_runner.py", "py-worker/worker/notifier.py::send_alert"],
+          ["py-worker/worker/notifier.py", "py-worker/worker/task_runner.py::format_status"]
+        ],
+        "inherits_implements": [
+          ["java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter", "java-gateway/com/polyglot/model/BaseTask.java::BaseTask"],
+          ["py-worker/worker/task_runner.py::TaskRunner", "py-worker/worker/base_job.py::BaseJob"]
+        ],
+        "calls": [
+          ["java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.routeTask(1)", "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.recordDispatch(1)"],
+          ["java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.routeTask(1)", "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.getTaskId(0)"],
+          ["java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.formatHealth(0)", "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.getTaskId(0)"],
+          ["java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.recordDispatch(1)", "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.formatHealth(0)"],
+          ["py-worker/worker/task_runner.py::TaskRunner.execute", "py-worker/worker/base_job.py::BaseJob.run"],
+          ["py-worker/worker/task_runner.py::TaskRunner.execute", "py-worker/worker/notifier.py::send_alert"],
+          ["py-worker/worker/notifier.py::send_alert", "py-worker/worker/task_runner.py::format_status"]
+        ],
+        "depends_on": [
+          ["java-gateway/com/polyglot/service/TaskRouter.java", "java-gateway/com/polyglot/model/BaseTask.java"],
+          ["java-gateway/com/polyglot/service/TaskRouter.java", "java-gateway/com/polyglot/service/MetricsHelper.java"],
+          ["java-gateway/com/polyglot/service/MetricsHelper.java", "java-gateway/com/polyglot/service/TaskRouter.java"],
+          ["py-worker/worker/task_runner.py", "py-worker/worker/base_job.py"],
+          ["py-worker/worker/task_runner.py", "py-worker/worker/notifier.py"],
+          ["py-worker/worker/notifier.py", "py-worker/worker/task_runner.py"]
+        ]
+      }
+    }
+  ],
+  "cycle_benchmarks": [
+    {
+      "case_id": "acyclic-diamond-dag",
+      "source_dir": "tests/evaluation/benchmarks/acyclic-dag-mini",
+      "edge_kind": "depends_on",
+      "description": "Acyclic Java diamond DAG (Root -> {Left, Right} -> SharedLeaf); verifies zero false-positive cycles.",
+      "expected_sccs": []
+    },
+    {
+      "case_id": "java-2node-mutual-cycle",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "edge_kind": "depends_on",
+      "description": "Controlled 2-node Java cycle (BillingService.java <-> OrderService.java).",
+      "expected_sccs": [
+        [
+          "src/main/java/com/example/billing/BillingService.java",
+          "src/main/java/com/example/service/OrderService.java"
+        ]
+      ]
+    },
+    {
+      "case_id": "python-2node-mutual-cycle",
+      "source_dir": "sample-repositories/python-sample-mini",
+      "edge_kind": "depends_on",
+      "description": "Controlled 2-node Python cycle (app/audit.py <-> app/auth.py).",
+      "expected_sccs": [
+        [
+          "app/audit.py",
+          "app/auth.py"
+        ]
+      ]
+    },
+    {
+      "case_id": "mixed-multi-scc-cycles",
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "edge_kind": "depends_on",
+      "description": "2 disjoint SCCs across Java gateway and Python worker.",
+      "expected_sccs": [
+        [
+          "java-gateway/com/polyglot/service/MetricsHelper.java",
+          "java-gateway/com/polyglot/service/TaskRouter.java"
+        ],
+        [
+          "py-worker/worker/notifier.py",
+          "py-worker/worker/task_runner.py"
+        ]
+      ]
+    },
+    {
+      "case_id": "java-3node-transitive-file-cycles",
+      "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
+      "edge_kind": "depends_on",
+      "description": "Disjoint 3-node Java cycle (StepA -> StepB -> StepC -> StepA) + 2-node file cycle (Ping <-> Pong).",
+      "expected_sccs": [
+        [
+          "src/com/cycles/StepA.java",
+          "src/com/cycles/StepB.java",
+          "src/com/cycles/StepC.java"
+        ],
+        [
+          "src/com/calls/Ping.java",
+          "src/com/calls/Pong.java"
+        ]
+      ]
+    },
+    {
+      "case_id": "java-symbol-level-call-cycles",
+      "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
+      "edge_kind": "calls",
+      "description": "Symbol-level call SCCs verified via edgeKind=calls (3-method cycle + 2-method ping<->pong cycle).",
+      "expected_sccs": [
+        [
+          "src/com/cycles/StepA.java::StepA.run(0)",
+          "src/com/cycles/StepB.java::StepB.next(0)",
+          "src/com/cycles/StepC.java::StepC.finish(0)"
+        ],
+        [
+          "src/com/calls/Ping.java::Ping.ping(1)",
+          "src/com/calls/Pong.java::Pong.pong(1)"
+        ]
+      ]
+    }
+  ],
+  "impact_benchmarks": [
+    {
+      "case_id": "java-identifiable-hop1",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+      "max_hops": 1,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "src/main/java/com/example/core/BaseEntity.java"
+      ],
+      "expected_hops": {
+        "src/main/java/com/example/core/BaseEntity.java": 1
+      },
+      "notes": "Direct 1-hop interface implementer."
+    },
+    {
+      "case_id": "java-identifiable-hop2",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+      "max_hops": 2,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "src/main/java/com/example/core/BaseEntity.java",
+        "src/main/java/com/example/service/OrderService.java"
+      ],
+      "expected_hops": {
+        "src/main/java/com/example/core/BaseEntity.java": 1,
+        "src/main/java/com/example/service/OrderService.java": 2
+      },
+      "notes": "2-hop transitive dependents across BaseEntity inheritance."
+    },
+    {
+      "case_id": "java-identifiable-hop3",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+      "max_hops": 3,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "src/main/java/com/example/core/BaseEntity.java",
+        "src/main/java/com/example/service/OrderService.java",
+        "src/main/java/com/example/billing/BillingService.java",
+        "src/main/java/com/example/api/OrderController.java"
+      ],
+      "expected_hops": {
+        "src/main/java/com/example/core/BaseEntity.java": 1,
+        "src/main/java/com/example/service/OrderService.java": 2,
+        "src/main/java/com/example/billing/BillingService.java": 3,
+        "src/main/java/com/example/api/OrderController.java": 3
+      },
+      "notes": "Full 3-hop reverse blast radius on java-sample-mini."
+    },
+    {
+      "case_id": "python-models-hop2",
+      "source_dir": "sample-repositories/python-sample-mini",
+      "target_node_id": "app/models.py",
+      "max_hops": 2,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "app/auth.py",
+        "app/audit.py",
+        "app/routes.py"
+      ],
+      "expected_hops": {
+        "app/auth.py": 1,
+        "app/audit.py": 2,
+        "app/routes.py": 2
+      },
+      "notes": "2-hop Python reverse impact through relative import and cycle edge."
+    },
+    {
+      "case_id": "mixed-basetask-hop6",
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "target_node_id": "java-gateway/com/polyglot/model/BaseTask.java",
+      "max_hops": 6,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "java-gateway/com/polyglot/service/TaskRouter.java",
+        "java-gateway/com/polyglot/service/MetricsHelper.java"
+      ],
+      "expected_hops": {
+        "java-gateway/com/polyglot/service/TaskRouter.java": 1,
+        "java-gateway/com/polyglot/service/MetricsHelper.java": 2
+      },
+      "notes": "Intra-Java impact reaches 2 dependents within 6 hops; cross-language IPC/queue links between Java gateway and Python worker are intentionally out of static AST scope."
+    },
+    {
+      "case_id": "java17-reflection-boundary-hop3",
+      "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
+      "target_node_id": "src/main/java/com/bench/service/LateFeeRule.java",
+      "max_hops": 3,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "src/main/java/com/bench/service/CheckoutService.java"
+      ],
+      "expected_hops": {
+        "src/main/java/com/bench/service/CheckoutService.java": 1
+      },
+      "notes": "Honest FN: CheckoutService loads LateFeeRule via Class.forName(\"com.bench.service.LateFeeRule\"), which static analysis does not predict."
+    },
+    {
+      "case_id": "python-pep420-unused-import-fp-hop3",
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "target_node_id": "src/shop/common/audit_stub.py",
+      "max_hops": 3,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [],
+      "expected_hops": {},
+      "notes": "Honest conservative FP: runner.py imports audit_stub without runtime invocation, so static reverse-BFS predicts runner.py as potentially impacted."
+    },
+    {
+      "case_id": "python-pep420-importlib-fn-hop3",
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "target_node_id": "src/shop/common/dynamic_plugin.py",
+      "max_hops": 3,
+      "edge_kinds": ["depends_on"],
+      "expected_impacted": [
+        "src/shop/orders/runner.py"
+      ],
+      "expected_hops": {
+        "src/shop/orders/runner.py": 1
+      },
+      "notes": "Honest FN: runner.py loads dynamic_plugin via importlib.import_module(\"shop.common.dynamic_plugin\")."
+    }
+  ]
+}

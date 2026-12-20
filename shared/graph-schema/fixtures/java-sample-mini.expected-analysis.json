@@ -1,0 +1,71 @@
+{
+  "project_id": "java-sample-mini",
+  "analysis_edge_kind": "depends_on",
+  "expected_cycles": [
+    {
+      "members": [
+        "src/main/java/com/example/billing/BillingService.java",
+        "src/main/java/com/example/service/OrderService.java"
+      ],
+      "cycle_path": [
+        "src/main/java/com/example/service/OrderService.java",
+        "src/main/java/com/example/billing/BillingService.java",
+        "src/main/java/com/example/service/OrderService.java"
+      ],
+      "is_self_loop": false
+    }
+  ],
+  "expected_file_metrics": {
+    "src/main/java/com/example/core/Identifiable.java": { "in_degree": 1, "out_degree": 0, "in_cycle": false },
+    "src/main/java/com/example/core/BaseEntity.java": { "in_degree": 1, "out_degree": 1, "in_cycle": false },
+    "src/main/java/com/example/service/OrderService.java": { "in_degree": 2, "out_degree": 2, "in_cycle": true },
+    "src/main/java/com/example/billing/BillingService.java": { "in_degree": 1, "out_degree": 1, "in_cycle": true },
+    "src/main/java/com/example/api/OrderController.java": { "in_degree": 0, "out_degree": 1, "in_cycle": false }
+  },
+  "expected_change_impact_sets": [
+    {
+      "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+      "max_hops": 3,
+      "edge_kind": "depends_on",
+      "potential_impact_set": [
+        {
+          "node_id": "src/main/java/com/example/core/BaseEntity.java",
+          "hop_distance": 1,
+          "path": [
+            "src/main/java/com/example/core/BaseEntity.java",
+            "src/main/java/com/example/core/Identifiable.java"
+          ]
+        },
+        {
+          "node_id": "src/main/java/com/example/service/OrderService.java",
+          "hop_distance": 2,
+          "path": [
+            "src/main/java/com/example/service/OrderService.java",
+            "src/main/java/com/example/core/BaseEntity.java",
+            "src/main/java/com/example/core/Identifiable.java"
+          ]
+        },
+        {
+          "node_id": "src/main/java/com/example/billing/BillingService.java",
+          "hop_distance": 3,
+          "path": [
+            "src/main/java/com/example/billing/BillingService.java",
+            "src/main/java/com/example/service/OrderService.java",
+            "src/main/java/com/example/core/BaseEntity.java",
+            "src/main/java/com/example/core/Identifiable.java"
+          ]
+        },
+        {
+          "node_id": "src/main/java/com/example/api/OrderController.java",
+          "hop_distance": 3,
+          "path": [
+            "src/main/java/com/example/api/OrderController.java",
+            "src/main/java/com/example/service/OrderService.java",
+            "src/main/java/com/example/core/BaseEntity.java",
+            "src/main/java/com/example/core/Identifiable.java"
+          ]
+        }
+      ]
+    }
+  ]
+}

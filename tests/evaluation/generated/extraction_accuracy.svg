@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="440" viewBox="0 0 940 440" role="img" aria-label="Extraction Accuracy by Language Scope &amp; Edge Kind">
+  <rect width="940" height="440" rx="10" fill="#0f172a" />
+  <rect x="16" y="16" width="908" height="408" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+  <text x="36" y="48" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Extraction Accuracy by Language Scope &amp; Edge Kind</text>
+  <text x="36" y="70" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Measured against manually labeled behavioral ground truth (seed=2026, unit=ratio 0.0–1.0)</text>
+  <rect x="36" y="88" width="12" height="12" rx="2" fill="#38bdf8" />
+  <text x="54" y="98" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">Precision</text>
+  <rect x="133" y="88" width="12" height="12" rx="2" fill="#2dd4bf" />
+  <text x="151" y="98" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">Recall</text>
+  <rect x="228" y="88" width="12" height="12" rx="2" fill="#fbbf24" />
+  <text x="246" y="98" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">F1 Score</text>
+  <line x1="84" y1="340" x2="904" y2="340" stroke="#94a3b8" stroke-width="1" />
+  <line x1="84" y1="340.0" x2="904" y2="340.0" stroke="#334155" stroke-dasharray="3,3" />
+  <text x="74" y="344.0" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">0.00</text>
+  <line x1="84" y1="285.0" x2="904" y2="285.0" stroke="#334155" stroke-dasharray="3,3" />
+  <text x="74" y="289.0" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">0.25</text>
+  <line x1="84" y1="230.0" x2="904" y2="230.0" stroke="#334155" stroke-dasharray="3,3" />
+  <text x="74" y="234.0" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">0.50</text>
+  <line x1="84" y1="175.0" x2="904" y2="175.0" stroke="#334155" stroke-dasharray="3,3" />
+  <text x="74" y="179.0" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">0.75</text>
+  <line x1="84" y1="120.0" x2="904" y2="120.0" stroke="#334155" stroke-dasharray="3,3" />
+  <text x="74" y="124.0" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">1.00</text>
+  <text x="24" y="230.0" transform="rotate(-90 24 230.0)" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Score (0.0 – 1.0)</text>
+  <rect x="97.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="111.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="125.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="118.2" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="118.2" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">java</text>
+  <text x="118.2" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">calls</text>
+  <rect x="165.5" y="138.3" width="12.0" height="201.7" rx="2" fill="#38bdf8" />
+  <rect x="179.5" y="138.3" width="12.0" height="201.7" rx="2" fill="#2dd4bf" />
+  <rect x="193.5" y="138.3" width="12.0" height="201.7" rx="2" fill="#fbbf24" />
+  <text x="186.5" y="132.3" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">0.92</text>
+  <text x="186.5" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">java</text>
+  <text x="186.5" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">dep</text>
+  <rect x="233.8" y="144.4" width="12.0" height="195.6" rx="2" fill="#38bdf8" />
+  <rect x="247.8" y="144.4" width="12.0" height="195.6" rx="2" fill="#2dd4bf" />
+  <rect x="261.8" y="144.4" width="12.0" height="195.6" rx="2" fill="#fbbf24" />
+  <text x="254.8" y="138.4" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">0.89</text>
+  <text x="254.8" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">java</text>
+  <text x="254.8" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">imp</text>
+  <rect x="302.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="316.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="330.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="323.2" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="323.2" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">java</text>
+  <text x="323.2" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">inh/imp</text>
+  <rect x="370.5" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="384.5" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="398.5" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="391.5" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="391.5" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">mixed</text>
+  <text x="391.5" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">calls</text>
+  <rect x="438.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="452.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="466.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="459.8" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="459.8" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">mixed</text>
+  <text x="459.8" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">dep</text>
+  <rect x="507.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="521.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="535.2" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="528.2" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="528.2" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">mixed</text>
+  <text x="528.2" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">imp</text>
+  <rect x="575.5" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="589.5" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="603.5" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="596.5" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="596.5" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">mixed</text>
+  <text x="596.5" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">inh/imp</text>
+  <rect x="643.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="657.8" y="147.5" width="12.0" height="192.5" rx="2" fill="#2dd4bf" />
+  <rect x="671.8" y="134.7" width="12.0" height="205.3" rx="2" fill="#fbbf24" />
+  <text x="664.8" y="128.7" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">0.93</text>
+  <text x="664.8" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">python</text>
+  <text x="664.8" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">calls</text>
+  <rect x="712.2" y="151.4" width="12.0" height="188.6" rx="2" fill="#38bdf8" />
+  <rect x="726.2" y="151.4" width="12.0" height="188.6" rx="2" fill="#2dd4bf" />
+  <rect x="740.2" y="151.4" width="12.0" height="188.6" rx="2" fill="#fbbf24" />
+  <text x="733.2" y="145.4" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">0.86</text>
+  <text x="733.2" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">python</text>
+  <text x="733.2" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">dep</text>
+  <rect x="780.5" y="151.4" width="12.0" height="188.6" rx="2" fill="#38bdf8" />
+  <rect x="794.5" y="151.4" width="12.0" height="188.6" rx="2" fill="#2dd4bf" />
+  <rect x="808.5" y="151.4" width="12.0" height="188.6" rx="2" fill="#fbbf24" />
+  <text x="801.5" y="145.4" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">0.86</text>
+  <text x="801.5" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">python</text>
+  <text x="801.5" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">imp</text>
+  <rect x="848.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#38bdf8" />
+  <rect x="862.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#2dd4bf" />
+  <rect x="876.8" y="120.0" width="12.0" height="220.0" rx="2" fill="#fbbf24" />
+  <text x="869.8" y="114.0" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">1.00</text>
+  <text x="869.8" y="358" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10">python</text>
+  <text x="869.8" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">inh/imp</text>
+  <text x="36" y="414" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Note: Static boundary FPs (unused imports) &amp; FNs (Class.forName, importlib, unannotated calls) are preserved honestly in scores.</text>
+</svg>

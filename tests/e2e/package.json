@@ -1,0 +1,12 @@
+{
+  "name": "codeatlas-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Automated Playwright browser end-to-end tests for CodeAtlas",
+  "scripts": {
+    "test:e2e": "playwright test -c playwright.config.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}

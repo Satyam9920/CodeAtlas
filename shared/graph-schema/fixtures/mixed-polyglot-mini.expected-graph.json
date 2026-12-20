@@ -1,0 +1,709 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "mixed-polyglot-mini",
+  "project_metadata": {
+    "name": "Mixed Polyglot Mini",
+    "languages": ["java", "python"],
+    "source_type": "fixture",
+    "file_count": 7,
+    "notes": "Manually labeled ground-truth graph combining Java gateway and Python worker subtrees with one intentional cycle in each language."
+  },
+  "nodes": [
+    {
+      "id": "project::mixed-polyglot-mini",
+      "name": "mixed-polyglot-mini",
+      "kind": "project",
+      "language": "system",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java::pkg::com.polyglot.model",
+      "name": "com.polyglot.model",
+      "kind": "package",
+      "language": "java",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java::pkg::com.polyglot.service",
+      "name": "com.polyglot.service",
+      "kind": "package",
+      "language": "java",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "java-gateway/com/polyglot/model/BaseTask.java",
+      "name": "BaseTask.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/model/BaseTask.java",
+      "start_line": 1,
+      "end_line": 13
+    },
+    {
+      "id": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask",
+      "name": "BaseTask",
+      "kind": "class",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/model/BaseTask.java",
+      "start_line": 3,
+      "end_line": 13
+    },
+    {
+      "id": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.BaseTask(1)",
+      "name": "BaseTask",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/model/BaseTask.java",
+      "start_line": 6,
+      "end_line": 8
+    },
+    {
+      "id": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.getTaskId(0)",
+      "name": "getTaskId",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/model/BaseTask.java",
+      "start_line": 10,
+      "end_line": 12
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "name": "TaskRouter.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "start_line": 1,
+      "end_line": 21
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter",
+      "name": "TaskRouter",
+      "kind": "class",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "start_line": 5,
+      "end_line": 21
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.TaskRouter(2)",
+      "name": "TaskRouter",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "start_line": 8,
+      "end_line": 11
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.routeTask(1)",
+      "name": "routeTask",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "start_line": 13,
+      "end_line": 16
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.formatHealth(0)",
+      "name": "formatHealth",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "start_line": 18,
+      "end_line": 20
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "name": "MetricsHelper.java",
+      "kind": "file",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "start_line": 1,
+      "end_line": 16
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper",
+      "name": "MetricsHelper",
+      "kind": "class",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "start_line": 3,
+      "end_line": 16
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.attachRouter(1)",
+      "name": "attachRouter",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "start_line": 6,
+      "end_line": 8
+    },
+    {
+      "id": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.recordDispatch(1)",
+      "name": "recordDispatch",
+      "kind": "method",
+      "language": "java",
+      "file_path": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "start_line": 10,
+      "end_line": 15
+    },
+    {
+      "id": "python::pkg::worker",
+      "name": "worker",
+      "kind": "package",
+      "language": "python",
+      "file_path": "py-worker/worker/__init__.py",
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "id": "py-worker/worker/__init__.py",
+      "name": "__init__.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "py-worker/worker/__init__.py",
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "id": "python::mod::worker",
+      "name": "worker",
+      "kind": "module",
+      "language": "python",
+      "file_path": "py-worker/worker/__init__.py",
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "id": "py-worker/worker/base_job.py",
+      "name": "base_job.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "py-worker/worker/base_job.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "python::mod::worker.base_job",
+      "name": "worker.base_job",
+      "kind": "module",
+      "language": "python",
+      "file_path": "py-worker/worker/base_job.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "py-worker/worker/base_job.py::BaseJob",
+      "name": "BaseJob",
+      "kind": "class",
+      "language": "python",
+      "file_path": "py-worker/worker/base_job.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "py-worker/worker/base_job.py::BaseJob.__init__",
+      "name": "__init__",
+      "kind": "method",
+      "language": "python",
+      "file_path": "py-worker/worker/base_job.py",
+      "start_line": 2,
+      "end_line": 3
+    },
+    {
+      "id": "py-worker/worker/base_job.py::BaseJob.run",
+      "name": "run",
+      "kind": "method",
+      "language": "python",
+      "file_path": "py-worker/worker/base_job.py",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "id": "py-worker/worker/task_runner.py",
+      "name": "task_runner.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "py-worker/worker/task_runner.py",
+      "start_line": 1,
+      "end_line": 13
+    },
+    {
+      "id": "python::mod::worker.task_runner",
+      "name": "worker.task_runner",
+      "kind": "module",
+      "language": "python",
+      "file_path": "py-worker/worker/task_runner.py",
+      "start_line": 1,
+      "end_line": 13
+    },
+    {
+      "id": "py-worker/worker/task_runner.py::format_status",
+      "name": "format_status",
+      "kind": "function",
+      "language": "python",
+      "file_path": "py-worker/worker/task_runner.py",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "id": "py-worker/worker/task_runner.py::TaskRunner",
+      "name": "TaskRunner",
+      "kind": "class",
+      "language": "python",
+      "file_path": "py-worker/worker/task_runner.py",
+      "start_line": 9,
+      "end_line": 13
+    },
+    {
+      "id": "py-worker/worker/task_runner.py::TaskRunner.execute",
+      "name": "execute",
+      "kind": "method",
+      "language": "python",
+      "file_path": "py-worker/worker/task_runner.py",
+      "start_line": 10,
+      "end_line": 13
+    },
+    {
+      "id": "py-worker/worker/notifier.py",
+      "name": "notifier.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "py-worker/worker/notifier.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "python::mod::worker.notifier",
+      "name": "worker.notifier",
+      "kind": "module",
+      "language": "python",
+      "file_path": "py-worker/worker/notifier.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "py-worker/worker/notifier.py::send_alert",
+      "name": "send_alert",
+      "kind": "function",
+      "language": "python",
+      "file_path": "py-worker/worker/notifier.py",
+      "start_line": 4,
+      "end_line": 6
+    }
+  ],
+  "edges": [
+    {
+      "source": "project::mixed-polyglot-mini",
+      "target": "java::pkg::com.polyglot.model",
+      "kind": "contains",
+      "evidence_file": null,
+      "evidence_line": null,
+      "confidence": "static"
+    },
+    {
+      "source": "project::mixed-polyglot-mini",
+      "target": "java::pkg::com.polyglot.service",
+      "kind": "contains",
+      "evidence_file": null,
+      "evidence_line": null,
+      "confidence": "static"
+    },
+    {
+      "source": "project::mixed-polyglot-mini",
+      "target": "python::pkg::worker",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/__init__.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.polyglot.model",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/model/BaseTask.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.polyglot.service",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java::pkg::com.polyglot.service",
+      "target": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/model/BaseTask.java",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/model/BaseTask.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.BaseTask(1)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/model/BaseTask.java",
+      "evidence_line": 6,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.getTaskId(0)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/model/BaseTask.java",
+      "evidence_line": 10,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.TaskRouter(2)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 8,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.routeTask(1)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 13,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.formatHealth(0)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 18,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "target": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper",
+      "target": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.attachRouter(1)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "evidence_line": 6,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper",
+      "target": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.recordDispatch(1)",
+      "kind": "contains",
+      "evidence_file": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "evidence_line": 10,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::worker",
+      "target": "py-worker/worker/__init__.py",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/__init__.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::worker",
+      "target": "py-worker/worker/base_job.py",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/base_job.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::worker",
+      "target": "py-worker/worker/task_runner.py",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::worker",
+      "target": "py-worker/worker/notifier.py",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/notifier.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/__init__.py",
+      "target": "python::mod::worker",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/__init__.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/base_job.py",
+      "target": "python::mod::worker.base_job",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/base_job.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::worker.base_job",
+      "target": "py-worker/worker/base_job.py::BaseJob",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/base_job.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/base_job.py::BaseJob",
+      "target": "py-worker/worker/base_job.py::BaseJob.__init__",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/base_job.py",
+      "evidence_line": 2,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/base_job.py::BaseJob",
+      "target": "py-worker/worker/base_job.py::BaseJob.run",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/base_job.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py",
+      "target": "python::mod::worker.task_runner",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::worker.task_runner",
+      "target": "py-worker/worker/task_runner.py::format_status",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::worker.task_runner",
+      "target": "py-worker/worker/task_runner.py::TaskRunner",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 9,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py::TaskRunner",
+      "target": "py-worker/worker/task_runner.py::TaskRunner.execute",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 10,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/notifier.py",
+      "target": "python::mod::worker.notifier",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/notifier.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::worker.notifier",
+      "target": "py-worker/worker/notifier.py::send_alert",
+      "kind": "contains",
+      "evidence_file": "py-worker/worker/notifier.py",
+      "evidence_line": 4,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask",
+      "kind": "inherits",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask",
+      "kind": "imports",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 3,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.routeTask(1)",
+      "target": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.recordDispatch(1)",
+      "kind": "calls",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 14,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.routeTask(1)",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.getTaskId(0)",
+      "kind": "calls",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 14,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.formatHealth(0)",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java::BaseTask.getTaskId(0)",
+      "kind": "calls",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 19,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/MetricsHelper.java::MetricsHelper.recordDispatch(1)",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java::TaskRouter.formatHealth(0)",
+      "kind": "calls",
+      "evidence_file": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "evidence_line": 12,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py::TaskRunner",
+      "target": "py-worker/worker/base_job.py::BaseJob",
+      "kind": "inherits",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 9,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py",
+      "target": "py-worker/worker/base_job.py::BaseJob",
+      "kind": "imports",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py",
+      "target": "py-worker/worker/notifier.py::send_alert",
+      "kind": "imports",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 2,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/notifier.py",
+      "target": "py-worker/worker/task_runner.py::format_status",
+      "kind": "imports",
+      "evidence_file": "py-worker/worker/notifier.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py::TaskRunner.execute",
+      "target": "py-worker/worker/base_job.py::BaseJob.run",
+      "kind": "calls",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 11,
+      "confidence": "inferred_local"
+    },
+    {
+      "source": "py-worker/worker/task_runner.py::TaskRunner.execute",
+      "target": "py-worker/worker/notifier.py::send_alert",
+      "kind": "calls",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 12,
+      "confidence": "static"
+    },
+    {
+      "source": "py-worker/worker/notifier.py::send_alert",
+      "target": "py-worker/worker/task_runner.py::format_status",
+      "kind": "calls",
+      "evidence_file": "py-worker/worker/notifier.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "target": "java-gateway/com/polyglot/model/BaseTask.java",
+      "kind": "depends_on",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 3,
+      "confidence": "static",
+      "derived_from": ["imports", "inherits", "calls"]
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "target": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "kind": "depends_on",
+      "evidence_file": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "evidence_line": 14,
+      "confidence": "static",
+      "derived_from": ["calls"]
+    },
+    {
+      "source": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "target": "java-gateway/com/polyglot/service/TaskRouter.java",
+      "kind": "depends_on",
+      "evidence_file": "java-gateway/com/polyglot/service/MetricsHelper.java",
+      "evidence_line": 12,
+      "confidence": "static",
+      "derived_from": ["calls"]
+    },
+    {
+      "source": "py-worker/worker/task_runner.py",
+      "target": "py-worker/worker/base_job.py",
+      "kind": "depends_on",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 1,
+      "confidence": "static",
+      "derived_from": ["imports", "inherits", "calls"]
+    },
+    {
+      "source": "py-worker/worker/task_runner.py",
+      "target": "py-worker/worker/notifier.py",
+      "kind": "depends_on",
+      "evidence_file": "py-worker/worker/task_runner.py",
+      "evidence_line": 2,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    },
+    {
+      "source": "py-worker/worker/notifier.py",
+      "target": "py-worker/worker/task_runner.py",
+      "kind": "depends_on",
+      "evidence_file": "py-worker/worker/notifier.py",
+      "evidence_line": 1,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    }
+  ]
+}

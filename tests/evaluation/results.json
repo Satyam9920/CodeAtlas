@@ -1,0 +1,5639 @@
+{
+  "seed": 2026,
+  "host_environment": {
+    "timestamp_utc": "2026-12-01T08:13:36.363488+00:00",
+    "harness_version": "1.2.0",
+    "git_commit": "unavailable",
+    "seed": 2026,
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu_logical_cores": 12,
+    "cpu_processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "ram_total_gb": 7.71,
+    "java_version": "java version \"23\" 2024-09-17",
+    "python_version": "3.14.10",
+    "fastapi_version": "0.165.0",
+    "networkx_version": "3.7",
+    "python_service_timeout_ms": 30000
+  },
+  "dataset_manifests": [
+    {
+      "dataset_id": "java-sample-mini",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "language": "java",
+      "file_count": 5,
+      "origin": "Project-owned controlled fixture repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "cycle",
+        "impact"
+      ],
+      "manifest_sha256": "dcf47fdc2ae834aaf00cca0b23e7bcb7af46db9b9b30430f1857c85f0ca75384",
+      "files": [
+        {
+          "path": "src/main/java/com/example/api/OrderController.java",
+          "sha256": "0c9755cfef09ec8f2cb8c2fdec4a0140e99552ede3f07286dfc28e90186dc194",
+          "bytes": 380,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/example/billing/BillingService.java",
+          "sha256": "fe2f7278fabac1b6b7e32e973116bccca95bcacf72868bfd84972bc455a629a6",
+          "bytes": 537,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/example/core/BaseEntity.java",
+          "sha256": "76b9a7e8075edb83a92ee553bf5f5c683b6aa8f8f3b6cb005d1683497d68a470",
+          "bytes": 240,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/example/core/Identifiable.java",
+          "sha256": "9e2b28a5a1726eb683ffe103662dae4bedd7250c45a7e225c9ebd2c468b0e77e",
+          "bytes": 81,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/example/service/OrderService.java",
+          "sha256": "ff8801da75dfa7ab1d1c822f3dcb29f2ae4e85b983647285b48ed612163fd0c7",
+          "bytes": 544,
+          "language": "java"
+        }
+      ]
+    },
+    {
+      "dataset_id": "java17-orders-bench",
+      "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
+      "language": "java",
+      "file_count": 8,
+      "origin": "Project-owned curated Java 17 benchmark repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "impact"
+      ],
+      "manifest_sha256": "aa7213e90f1c9dd5a031fe5d4188f098f6aea0a623c9e18f90034c7a5a4261ca",
+      "files": [
+        {
+          "path": "src/main/java/com/bench/model/Auditable.java",
+          "sha256": "5281750a02c789b991f525b57e5c312500844c6c219ff20094a29200fed1fd58",
+          "bytes": 80,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/model/Money.java",
+          "sha256": "847a52c5585b483019c286e803de91c2fda3418b61cf52dd6bbdd1ce81feb597",
+          "bytes": 249,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/model/OrderStatus.java",
+          "sha256": "0159dd25ad3ba53c6ed498afcfae3d73584282baec7679b70dfdbe4b39f60db7",
+          "bytes": 169,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/model/TagProvider.java",
+          "sha256": "788950a8dca7e189435c66a193dc7cb4d0bee04da40ff4d510fed4d389811eed",
+          "bytes": 201,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/service/CheckoutService.java",
+          "sha256": "174a5b11833bc70a43b2fc8047a150359d284b6037b789544d9eae89eb07e1a1",
+          "bytes": 657,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/service/LateFeeRule.java",
+          "sha256": "609034b54da23a84d3321d372237b0b2a059d9309ff5fc10ed4f6a056b44156c",
+          "bytes": 114,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/service/PricingUtils.java",
+          "sha256": "56f7d83c470a71dbb26547c360ab01c1c9678254564a1e9623b6b252dd3192ad",
+          "bytes": 157,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/bench/service/UnusedHelper.java",
+          "sha256": "f27651f44e0d2a87f7886f357683ef901039d2dc7d8b64148e1668cc906d7029",
+          "bytes": 185,
+          "language": "java"
+        }
+      ]
+    },
+    {
+      "dataset_id": "python-sample-mini",
+      "source_dir": "sample-repositories/python-sample-mini",
+      "language": "python",
+      "file_count": 5,
+      "origin": "Project-owned controlled fixture repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "cycle",
+        "impact"
+      ],
+      "manifest_sha256": "a742fd1f55bb72d74b7af3d8a7aec1141978d5c4fbf043ba41216401dec38f67",
+      "files": [
+        {
+          "path": "app/__init__.py",
+          "sha256": "59fd95feff14e771699a1c4f9fc38fd7fc3d2d76d25d714940cabe8b6d7102ca",
+          "bytes": 41,
+          "language": "python"
+        },
+        {
+          "path": "app/audit.py",
+          "sha256": "335250767cdf4706e0d23e35545bc5c7873d15811a873c4716ddb4deec1776d0",
+          "bytes": 154,
+          "language": "python"
+        },
+        {
+          "path": "app/auth.py",
+          "sha256": "44ff8617214bb957e03096188ec2656693dd2d1dd5e58f3833ab7fcf9ba543a0",
+          "bytes": 266,
+          "language": "python"
+        },
+        {
+          "path": "app/models.py",
+          "sha256": "ec781b5bf7840e6eaa5180ce81a1b5c8a8fe9e3950d3be2ee6ab9643742d651c",
+          "bytes": 423,
+          "language": "python"
+        },
+        {
+          "path": "app/routes.py",
+          "sha256": "a2e5a1490a35b3b6a073b5a56f8818b24c0b4bdd860fc949e2370a560c95504a",
+          "bytes": 138,
+          "language": "python"
+        }
+      ]
+    },
+    {
+      "dataset_id": "python-pep420-bench",
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "language": "python",
+      "file_count": 5,
+      "origin": "Project-owned curated Python PEP 420 benchmark repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "impact"
+      ],
+      "manifest_sha256": "cbb8c4557a1334d4095e71db6aeb9e9c9191b8296489808fb653f8a9f955ad80",
+      "files": [
+        {
+          "path": "src/shop/common/audit_stub.py",
+          "sha256": "b1a21c0343f683e5e65bdb1fb4ffb944f8a47ca438ead57a33cb4e4ca2c49234",
+          "bytes": 103,
+          "language": "python"
+        },
+        {
+          "path": "src/shop/common/currency.py",
+          "sha256": "8d75aaab3a8bc621b757a35f4030971199d3d81d43022595acd78cef31094bd1",
+          "bytes": 63,
+          "language": "python"
+        },
+        {
+          "path": "src/shop/common/dynamic_plugin.py",
+          "sha256": "1ec3eceac53f5759792f509d0455d2fed0d35c3b01ef12ae57f76ec25bdce97c",
+          "bytes": 49,
+          "language": "python"
+        },
+        {
+          "path": "src/shop/orders/pricing.py",
+          "sha256": "219d86053c8e20b14d91682a261e37fb4bd4a4680fd6fee0219491c5b1e6dd16",
+          "bytes": 274,
+          "language": "python"
+        },
+        {
+          "path": "src/shop/orders/runner.py",
+          "sha256": "de898be541b0e4ccc5fce0f19f88cbb186ab174fce1b2a3ad5059463ba3414ab",
+          "bytes": 416,
+          "language": "python"
+        }
+      ]
+    },
+    {
+      "dataset_id": "mixed-polyglot-mini",
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "language": "java+python",
+      "file_count": 7,
+      "origin": "Project-owned controlled polyglot fixture repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "cycle",
+        "impact"
+      ],
+      "manifest_sha256": "e312226f6f29fe2375a8e81cf091e2c2f8ef41d5570126d93e869166fefad37a",
+      "files": [
+        {
+          "path": "java-gateway/com/polyglot/model/BaseTask.java",
+          "sha256": "1e380a5108a9e313414768137e405aac1890ddab422e70c2d5f654dc08eb09e1",
+          "bytes": 224,
+          "language": "java"
+        },
+        {
+          "path": "java-gateway/com/polyglot/service/MetricsHelper.java",
+          "sha256": "731d65c42a812fb7baab2005f78ba8acf9982161978931c93a67ac2f6fb29009",
+          "bytes": 380,
+          "language": "java"
+        },
+        {
+          "path": "java-gateway/com/polyglot/service/TaskRouter.java",
+          "sha256": "8d13984fbdd39afd367cb204f79cdd0bb71be64066f894165da4752134336b4c",
+          "bytes": 520,
+          "language": "java"
+        },
+        {
+          "path": "py-worker/worker/__init__.py",
+          "sha256": "365f0256c9985eebb6c1bc4c862aa50bcecb11d34aedd4e03ceceb8d1fbce097",
+          "bytes": 42,
+          "language": "python"
+        },
+        {
+          "path": "py-worker/worker/base_job.py",
+          "sha256": "56f500a20dfb4fd936737310db371e4c0d0d42529ed8b72c1a978e8c5fa0d922",
+          "bytes": 156,
+          "language": "python"
+        },
+        {
+          "path": "py-worker/worker/notifier.py",
+          "sha256": "4dacd9ab999d1356ee074bd7bf82e272f211e5efd8ef095f733a839f4bbf9f8a",
+          "bytes": 155,
+          "language": "python"
+        },
+        {
+          "path": "py-worker/worker/task_runner.py",
+          "sha256": "8fc0cdae2cb7b1878a727d033e658978be1a241ac0ca72e2749c9d43fa874cbd",
+          "bytes": 282,
+          "language": "python"
+        }
+      ]
+    },
+    {
+      "dataset_id": "acyclic-dag-mini",
+      "source_dir": "tests/evaluation/benchmarks/acyclic-dag-mini",
+      "language": "java",
+      "file_count": 4,
+      "origin": "Project-owned acyclic diamond DAG control benchmark",
+      "license": "Project-owned / Internal",
+      "purpose": "cycle",
+      "purposes": [
+        "cycle"
+      ],
+      "manifest_sha256": "a9ca9d12ba1fdca2c411a45621e1d215a0e9e83f6cd222e1c602cc469ea48dd5",
+      "files": [
+        {
+          "path": "src/com/dag/LeftBranch.java",
+          "sha256": "e9962238002fc1d32c0f064127ef6c4bf46dad342836aff5e3ad92f23c22eef5",
+          "bytes": 156,
+          "language": "java"
+        },
+        {
+          "path": "src/com/dag/RightBranch.java",
+          "sha256": "e92048d0b7175ffa0467343578bf72fc524892a1edac1502ece22fa8ca8858e5",
+          "bytes": 157,
+          "language": "java"
+        },
+        {
+          "path": "src/com/dag/RootApp.java",
+          "sha256": "c90d9b242645df3d179fc8b292cd8106c5bc4e9e7f90045d7963d0b953d66227",
+          "bytes": 214,
+          "language": "java"
+        },
+        {
+          "path": "src/com/dag/SharedLeaf.java",
+          "sha256": "bc0ba9bddbbeacd019f34e5456fa65074f9b4b45fa75f76beb45f098ffc671dc",
+          "bytes": 95,
+          "language": "java"
+        }
+      ]
+    },
+    {
+      "dataset_id": "cycle-suite-bench",
+      "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
+      "language": "java",
+      "file_count": 5,
+      "origin": "Project-owned cycle diversity benchmark (file + calls SCCs)",
+      "license": "Project-owned / Internal",
+      "purpose": "cycle",
+      "purposes": [
+        "cycle"
+      ],
+      "manifest_sha256": "b379ac62f0a47d67c805a02ac482962315a60b4a1d449d1879b642cd0f5ee97e",
+      "files": [
+        {
+          "path": "src/com/calls/Ping.java",
+          "sha256": "6d7caa9647318d3801de3985f490a9667cfcd7cf469a4bb34dd19079f8b123ed",
+          "bytes": 172,
+          "language": "java"
+        },
+        {
+          "path": "src/com/calls/Pong.java",
+          "sha256": "94448b6967c38e8e7d59ea8af792082e5e6af8ee29b3bb6a77b0a062736a64b5",
+          "bytes": 172,
+          "language": "java"
+        },
+        {
+          "path": "src/com/cycles/StepA.java",
+          "sha256": "243a62922147e3c323e332c868976e81ab7450d41a9d8ba09cd415288c8bb1ab",
+          "bytes": 146,
+          "language": "java"
+        },
+        {
+          "path": "src/com/cycles/StepB.java",
+          "sha256": "7a57140fe2f19aa60753226667fe3048549ddf68849a118a2f18b89f2231acda",
+          "bytes": 151,
+          "language": "java"
+        },
+        {
+          "path": "src/com/cycles/StepC.java",
+          "sha256": "5fc6355bb3172d49872db9f81d7363b45fce3815d078aeabec8c0a81e5cc569d",
+          "bytes": 150,
+          "language": "java"
+        }
+      ]
+    },
+    {
+      "dataset_id": "scale-small",
+      "source_dir": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\scaling\\small",
+      "language": "java+python",
+      "file_count": 20,
+      "origin": "Project-owned synthetic scaling generator",
+      "license": "Project-owned / Internal",
+      "purpose": "scalability-only",
+      "purposes": [
+        "scalability-only"
+      ],
+      "manifest_sha256": "a1e815f8794004c74c5d76eb7b2eda0cf0057e66c8c4885d8f95c0e2b631f330",
+      "files": [
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService0.java",
+          "sha256": "85441015351ef02bddfd51a85447ba30e8cbd3e6097279db86e7f8f27b69203a",
+          "bytes": 312,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService1.java",
+          "sha256": "08a9170781292545101a3564933a35e6b1443a5a79e4a54aa9e127d1e7167c47",
+          "bytes": 334,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService2.java",
+          "sha256": "c3dca36f015ee529b991104e689d6406dde993080e63dcba174673669c6a8740",
+          "bytes": 504,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService3.java",
+          "sha256": "a417cb453540116396a1baa0b80cb1f256c4fe5a565bb8866fdd34848d0874a1",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService4.java",
+          "sha256": "387094627026a457f4982851f804a5209b80a863e4a5bd2367d453dca37d7652",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService5.java",
+          "sha256": "57c4ff23c1a1be09fec36c0be0ad4aa95b796c13931efc5feab44265db5d8482",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService6.java",
+          "sha256": "32dfb3bec27d7b094693bbea84e8710ee942e84691c5800c385446b2c61f34b4",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService7.java",
+          "sha256": "7e003a8c49056327d0ed13e60c07750e705168816d659fcf5d5fa3c15321d30c",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService8.java",
+          "sha256": "d6a69fb2aee1be8329590d28c5913ad573406acb4188624c181e876cece10d15",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService9.java",
+          "sha256": "1c78651dfdbef0585745b5843b8793e9d54a0e4233fa935b814c5f8dedb8235f",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_0.py",
+          "sha256": "221ab76e229d65d27ff29c15ae4c0b36e70c8355269edaccc95cbd545033842d",
+          "bytes": 195,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_1.py",
+          "sha256": "6f922c5688b03ebb1d955e2bd9f44f5d7266f41505040166d4f36f594c3e19c5",
+          "bytes": 278,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_2.py",
+          "sha256": "b00ca7a3deed3de2732d722d6cc661af8d1491a2cdf827d1909bde3b606c281b",
+          "bytes": 325,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_3.py",
+          "sha256": "03666ec30011125e0ec11d0e37b3e880834169cf2cbeee9ff15a6e56c076d963",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_4.py",
+          "sha256": "f1448664dd2133f370dc09e281a0afcb2ffda0cc2a1b4986bba39b5196098310",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_5.py",
+          "sha256": "2091a04e29a63ea7302316c475b8589bd3af5317c27b2eb3a91ffc3b12e08e1e",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_6.py",
+          "sha256": "87b387bd76a713e2c1a97737d082beb9ee6735b7f680ccbb44ccb29f9b7d6dcd",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_7.py",
+          "sha256": "fa6d67895a5befaee08c5b17fe8dbcf074258abe4e52f5790ad1fc8829e04054",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_8.py",
+          "sha256": "df02bc89362faf596f9d129838ae00d82329057fd72236c20027681499b866d6",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_9.py",
+          "sha256": "8e6f908f463201c5f08e5a3f3d4f65df59cc9f4cf8ef514c1610a5a7ba4cf892",
+          "bytes": 260,
+          "language": "python"
+        }
+      ],
+      "seed": 2026
+    },
+    {
+      "dataset_id": "scale-medium",
+      "source_dir": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\scaling\\medium",
+      "language": "java+python",
+      "file_count": 100,
+      "origin": "Project-owned synthetic scaling generator",
+      "license": "Project-owned / Internal",
+      "purpose": "scalability-only",
+      "purposes": [
+        "scalability-only"
+      ],
+      "manifest_sha256": "f9690909d6298f5e012e24bf524eb2f22af889141c19db9252710027f231417b",
+      "files": [
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService0.java",
+          "sha256": "85441015351ef02bddfd51a85447ba30e8cbd3e6097279db86e7f8f27b69203a",
+          "bytes": 312,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService1.java",
+          "sha256": "08a9170781292545101a3564933a35e6b1443a5a79e4a54aa9e127d1e7167c47",
+          "bytes": 334,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService2.java",
+          "sha256": "c3dca36f015ee529b991104e689d6406dde993080e63dcba174673669c6a8740",
+          "bytes": 504,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService3.java",
+          "sha256": "a417cb453540116396a1baa0b80cb1f256c4fe5a565bb8866fdd34848d0874a1",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService4.java",
+          "sha256": "387094627026a457f4982851f804a5209b80a863e4a5bd2367d453dca37d7652",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService5.java",
+          "sha256": "57c4ff23c1a1be09fec36c0be0ad4aa95b796c13931efc5feab44265db5d8482",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService6.java",
+          "sha256": "32dfb3bec27d7b094693bbea84e8710ee942e84691c5800c385446b2c61f34b4",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService7.java",
+          "sha256": "7e003a8c49056327d0ed13e60c07750e705168816d659fcf5d5fa3c15321d30c",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService8.java",
+          "sha256": "d6a69fb2aee1be8329590d28c5913ad573406acb4188624c181e876cece10d15",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService9.java",
+          "sha256": "1c78651dfdbef0585745b5843b8793e9d54a0e4233fa935b814c5f8dedb8235f",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService10.java",
+          "sha256": "8c1d616477602910d1c81bf0133e789a45515befc83f7db3d86db480e5a58d6d",
+          "bytes": 455,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService11.java",
+          "sha256": "80cf1597ead6cb3a691c778d868a1bcc34199f004c77329c4f63724848ba88ef",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService12.java",
+          "sha256": "a3dc5b6e645cb4fd376167b93e2b0f39c07e065ddb9d3f0bd5268cb39cb263e2",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService13.java",
+          "sha256": "7d68666e35d2c705ce1cc1230321254e4b3f781085236ee6ce3a4b03eef400ab",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService14.java",
+          "sha256": "3c885761d6c09b49c7f8523b640d7951196eab0120f152231b021f3a9e659b5e",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService15.java",
+          "sha256": "36fd10d5c875ec2fefd5e796cd92402c3b77fd10016f898b41e23f0d15d13bfa",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService16.java",
+          "sha256": "f430388d91f8503b2c6a9ded0d8fb500be730ef1d66ca93fb44f874fc38c086f",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService17.java",
+          "sha256": "011481e049acc538184b29d35d80dc7517ab614d782ac3f15fe941bd1fd2cfc3",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService18.java",
+          "sha256": "635dc76b855dd8ea61a0de1a127e465c99de1bd54708a7cdfda05ebd6ba4f2d2",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService19.java",
+          "sha256": "e679fa571b516493481660fe186d73cfb312711545d960591c9874f24659eeb2",
+          "bytes": 413,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService20.java",
+          "sha256": "d3107b065fed569aa98137df97e5afad7a5ca80f488e9917b60cc2a8b1d12e0f",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService21.java",
+          "sha256": "a1d8e9a901ad0c74598a50952b815f91f29869610651e6ef317616af53a46e48",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService22.java",
+          "sha256": "2dfc822746b92a410b106448154412abd0fb10d3a3f3ef466f775ea089d61b07",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService23.java",
+          "sha256": "fde8d608d393e2621cd66dcfc4b951aa04c7425d72dcb904e107700b7afc64cb",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService24.java",
+          "sha256": "a89a53f8c44d13b976360a486994067a6882eb98cb6efbe8eb40bef68a1ee90a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService25.java",
+          "sha256": "aeba840a60afc66df303347677194785fe0c9c721053fc014487012a138dce12",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService26.java",
+          "sha256": "1ccbb4019a53ee76fce8e7f64b3626960fa7cf427d18ec44f024f0bb2db27f3f",
+          "bytes": 413,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService27.java",
+          "sha256": "e647ea837c4629c8c194a0216578059d265903f8539b83a7b7cd62bdba28ec36",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService28.java",
+          "sha256": "0081841913978563146b0c71eac5c26a5e1f1988dc82818eb021f7d78b257dd7",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService29.java",
+          "sha256": "92bcdeac8a57fa7c27f6804dff90453fe658e733c185dee77be3f683aee03093",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService30.java",
+          "sha256": "4b23d120f1af3c62b39236daca3174f117caac8cad02aed8098391bc7b41e50f",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService31.java",
+          "sha256": "b112a51d1ad41de919413a58b4a7e9591e8a91d101b7ab80a3d35774d64309d1",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService32.java",
+          "sha256": "6d6a34286793a832e13b2c2ef487cfe8e8a576e8448ee2d4bf0e5a33ab8a0ff4",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService33.java",
+          "sha256": "9b4a7bc25ae59361199bdedf1ae8589c038581070793a7d04e26b456c80052e9",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService34.java",
+          "sha256": "24a5500559759809d373ede71b525c9608c8686e4b31168688309e5c1f357b5e",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService35.java",
+          "sha256": "0998b5b65f0c3fc776cda5a782dfabae205e6af0101546d6bbf229001df548a8",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService36.java",
+          "sha256": "05bb2609daeb6a400a8bb53a9602eafd5483ee917aeb718597a42fb346e5fe6c",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService37.java",
+          "sha256": "3894c2a2046394009bde47341c81133560f55ab1d88b461f8b01ff011f0fc418",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService38.java",
+          "sha256": "a867f07310971061291d3fc3137341c14cd5c431cc472de6de2359937b26d92a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService39.java",
+          "sha256": "9a947008472db241f884e9abf01a92547814a59bd3a41df8bd3bed6e23fcedc1",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService40.java",
+          "sha256": "97bb3def53bc983bbacfc6236c5051ffd46034547f7d827c0e478f47799ad32b",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService41.java",
+          "sha256": "08ec8f4e6f8ce4a04309897c0f99708c6096b9807dae6fe3370a7d2173e61e5b",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService42.java",
+          "sha256": "1a6412ad70a340425e179b64799b19390f904e50f93ffbb2f806f8f494502401",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService43.java",
+          "sha256": "69c5635185a44a6d9362a4e351f8d58a9db5eb2fefd87315576ea84ac57c5d8b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService44.java",
+          "sha256": "1a5bf507223fa5f5ec6b75c4484cbf738810b1829825d46f983c382fb5548e7b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService45.java",
+          "sha256": "3e53d997adc5c85892f2f115ddbcfc77db637222230339f52bcf75010d21d33a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService46.java",
+          "sha256": "b8ef1ffe9db52c61067833b2603e03c36232d598cd7e46607fed2763c910950b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService47.java",
+          "sha256": "091d13ace7ea523698d2691a3893da908c75bdd35b6ecf2ba6a40760f2cf556d",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService48.java",
+          "sha256": "695e2e7c51e1a9fe8ca429b2f7a27c549fd6434723780c28f2244197a967c9cf",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService49.java",
+          "sha256": "6ec883982575496ef581ad89bd7d7436e68861239081d25e75b355e63337586b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_0.py",
+          "sha256": "1eb2439c40591d369a555f5e5a299d9c0755dafe050d899aac86afefc70c0aff",
+          "bytes": 195,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_1.py",
+          "sha256": "3454a81e760877a6063ac0f1b6abfeb0cfc02a3013a3996abe5bd4f75cb22d0e",
+          "bytes": 278,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_2.py",
+          "sha256": "7c0f2efea0dfdaafe46754d4495ab57abe53ecb279f41c716fa8abc7be7a42ca",
+          "bytes": 325,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_3.py",
+          "sha256": "fffd022f220299289dcf6c833f0ef571fa458edc6f3608aeef8a7fae58b98706",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_4.py",
+          "sha256": "091a9aa389df355636c96b39adca1d5b586826f27b3a0bd0f01c42286bf43174",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_5.py",
+          "sha256": "b7acea746295d79d7b7bae512d2b3a2cfef1e6656f15f477545bdb409463e6f8",
+          "bytes": 259,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_6.py",
+          "sha256": "9120353c685461b6597200945867fcaa3dd84cb7e9ec5ec199ce08c13cf49603",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_7.py",
+          "sha256": "2d976de2b2b0f3f6b38588fb32ff37265b1c0d7d4e21e162d2528579afbee966",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_8.py",
+          "sha256": "cf51e4612ef78226ea4ce9c963b53efdd52ef591c899f41ef676b8a9b151155b",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_9.py",
+          "sha256": "fa2389114add65ad3ec456e580c1a7c191590bd37fd8402044cee4fdef9038d8",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_10.py",
+          "sha256": "152cf7431b34bbf1b6ba4d4b38c376456810f52382828e2fe23f2a9e74730f80",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_11.py",
+          "sha256": "7f3bd934342303ebe07930524315c3b5276e3e6d41cf89441bc6d71f6e8dcd00",
+          "bytes": 283,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_12.py",
+          "sha256": "f5e04bac54dd70a48929dc47ea6a10d80ac9301c251b1132b5c8270a2366ea78",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_13.py",
+          "sha256": "916e348fbafa57dda58053861c58888b70590069c80ff11a95478664897ed51a",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_14.py",
+          "sha256": "92584db7c5420686157dd0752472900918545c64bf326f0b46f17fd1fe95c2a0",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_15.py",
+          "sha256": "376e9521f75859ea3e7591f1974b6852f34da7eac624ad17a6adb055fa92f557",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_16.py",
+          "sha256": "e2f556db5a124a105cef314f7556965390b25c6935863a28d7b703cf2dd9db17",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_17.py",
+          "sha256": "a5141eb15aa8c45a0694b6a08d08a6bc048642c285ef4c167a1ae9abfbe300de",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_18.py",
+          "sha256": "70e05674d01916a36b04c2c46324eb25ab77ddaa654c97f579b13972be8ad055",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_19.py",
+          "sha256": "4a442460aed74e0654237c3c6e5654a8917adee5bbbc383a853369126f54fb02",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_20.py",
+          "sha256": "01fbe3449e1b622f6826dade7ab1e01f7eac7a5ca162e19931f57eac0e430c2f",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_21.py",
+          "sha256": "c3268ac19fd43abd4c2b56a8333ce28777310d7e2d8af7707abcf0b682dd0e57",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_22.py",
+          "sha256": "e93a292b7bfa143fb90dc5386d2c812c2cb86756c5283ba9536416313b5ccbf3",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_23.py",
+          "sha256": "67e9e68f79d276af18ba978d2faf62ba1eec67022a82d4b84c0ba924df5b7a06",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_24.py",
+          "sha256": "456826490e42cf1de290b153f7819afd503c95ffcccdb7fd03b3e161d4add15a",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_25.py",
+          "sha256": "f5746cd2a60f291581c7fadf700e1c487e4c91277000e3064c5fa6f7aace64da",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_26.py",
+          "sha256": "01b237765cbbfe9ac6fed9b26ee7e3d855bb5bbab999479f90a6a757aa5fd46e",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_27.py",
+          "sha256": "098355b98a05e09a99fefaeceb9f01d258956ee9bc344f3e521c00d4112c633f",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_28.py",
+          "sha256": "44f2209b49a34a328e4b968c295fe0e39a27c306145e7d9b8cb85069b3dc93ed",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_29.py",
+          "sha256": "5272123f3ab41a002724729069be0db50fa6508ffcee5f2748c719744a8bebfb",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_30.py",
+          "sha256": "e30a6d35a8fc0d0c6794fe0266dffe4e79d4400e320ff973668ee8c2d0152f93",
+          "bytes": 269,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_31.py",
+          "sha256": "f2ac435e9a41d06b1276710e45eb83cb406be232526df3844eb5772f5305c80d",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_32.py",
+          "sha256": "d19243001f804dd74aa3de8affec91af046a9f4a09d4de0e56cd3065519d3afd",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_33.py",
+          "sha256": "069bf71ea77d65c7e91f69fefb254516a49a385a3e4bc6f92d4260d2ac4fde2f",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_34.py",
+          "sha256": "2444f4f89777bfd0c8172a896042c4146dbcbbfbb14c4387968f027308ccc9ff",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_35.py",
+          "sha256": "ddca4550d8d2c3ccdb9d6a636b7fd7e903f25f40276ee5c34e37b200a4ddee36",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_36.py",
+          "sha256": "a9c012dff046f4c2b998fb9128b7aa1eee23b7d3ebc7162d621708a02125c8cd",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_37.py",
+          "sha256": "9f10efc3e8087aa1d1700b47a6218ac9d07ad108ee7eb522c542d3343c3333c1",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_38.py",
+          "sha256": "eeaece4e3672f8094ddb81d94b43686d85f069a86b52a5d5e3707aec3b65b7f2",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_39.py",
+          "sha256": "fae0c3abc0ee080ea023f825f62cde6c8a98974c66166bbb982f1c8414b24d44",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_40.py",
+          "sha256": "040ccaa1d9240f7c1c96834e164105254c2044cf4360aae8bde3109a0cfe8980",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_41.py",
+          "sha256": "71b4755612ea6ad89d27de030ae9ea69bf7744090b79ba214851e339ec3484ab",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_42.py",
+          "sha256": "07168d847444df64c910cf229777a7752b22d60886f6fb1b4f49da2bcd3ca217",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_43.py",
+          "sha256": "46ead5310ee7681fde89ffe59d38a35f76e426e4e8209a333f89b2004e1328b5",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_44.py",
+          "sha256": "bc21e168d2c3e027517796767cc6275387fd12622c069cf64a1d9125bbaf9204",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_45.py",
+          "sha256": "a990da3ed67a39fa86a623ac5a410a3faf1a1887daa62393f524664c75b7e257",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_46.py",
+          "sha256": "ee8c97ce24ac366d7939256edee125cb0e3f59bdc0fd525dbb82119e9b7a7d53",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_47.py",
+          "sha256": "9c5abae3683b6b56158c19889825cff25e46d3a76a356cd22e426c69da149288",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_48.py",
+          "sha256": "ddaf93ac150351fe171ceb9ec3fd12c463d81bdfd37a401dd05456545b2af5d9",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_49.py",
+          "sha256": "c21450bc6b72608241c695d3d0d6b2d01cdf73ef19c197a3cd55ff0d97627916",
+          "bytes": 264,
+          "language": "python"
+        }
+      ],
+      "seed": 2026
+    },
+    {
+      "dataset_id": "scale-larger",
+      "source_dir": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\scaling\\larger",
+      "language": "java+python",
+      "file_count": 300,
+      "origin": "Project-owned synthetic scaling generator",
+      "license": "Project-owned / Internal",
+      "purpose": "scalability-only",
+      "purposes": [
+        "scalability-only"
+      ],
+      "manifest_sha256": "b467867d8c12a52927334c5696009cc4533c2983b17911d60c94de86bdbb3a23",
+      "files": [
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService0.java",
+          "sha256": "85441015351ef02bddfd51a85447ba30e8cbd3e6097279db86e7f8f27b69203a",
+          "bytes": 312,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService1.java",
+          "sha256": "08a9170781292545101a3564933a35e6b1443a5a79e4a54aa9e127d1e7167c47",
+          "bytes": 334,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService2.java",
+          "sha256": "c3dca36f015ee529b991104e689d6406dde993080e63dcba174673669c6a8740",
+          "bytes": 504,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService3.java",
+          "sha256": "a417cb453540116396a1baa0b80cb1f256c4fe5a565bb8866fdd34848d0874a1",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService4.java",
+          "sha256": "387094627026a457f4982851f804a5209b80a863e4a5bd2367d453dca37d7652",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService5.java",
+          "sha256": "57c4ff23c1a1be09fec36c0be0ad4aa95b796c13931efc5feab44265db5d8482",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService6.java",
+          "sha256": "32dfb3bec27d7b094693bbea84e8710ee942e84691c5800c385446b2c61f34b4",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService7.java",
+          "sha256": "7e003a8c49056327d0ed13e60c07750e705168816d659fcf5d5fa3c15321d30c",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService8.java",
+          "sha256": "d6a69fb2aee1be8329590d28c5913ad573406acb4188624c181e876cece10d15",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg0/ScaleService9.java",
+          "sha256": "1c78651dfdbef0585745b5843b8793e9d54a0e4233fa935b814c5f8dedb8235f",
+          "bytes": 411,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService10.java",
+          "sha256": "8c1d616477602910d1c81bf0133e789a45515befc83f7db3d86db480e5a58d6d",
+          "bytes": 455,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService11.java",
+          "sha256": "80cf1597ead6cb3a691c778d868a1bcc34199f004c77329c4f63724848ba88ef",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService12.java",
+          "sha256": "a3dc5b6e645cb4fd376167b93e2b0f39c07e065ddb9d3f0bd5268cb39cb263e2",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService13.java",
+          "sha256": "7d68666e35d2c705ce1cc1230321254e4b3f781085236ee6ce3a4b03eef400ab",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService14.java",
+          "sha256": "3c885761d6c09b49c7f8523b640d7951196eab0120f152231b021f3a9e659b5e",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService15.java",
+          "sha256": "36fd10d5c875ec2fefd5e796cd92402c3b77fd10016f898b41e23f0d15d13bfa",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService16.java",
+          "sha256": "f430388d91f8503b2c6a9ded0d8fb500be730ef1d66ca93fb44f874fc38c086f",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService17.java",
+          "sha256": "011481e049acc538184b29d35d80dc7517ab614d782ac3f15fe941bd1fd2cfc3",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService18.java",
+          "sha256": "635dc76b855dd8ea61a0de1a127e465c99de1bd54708a7cdfda05ebd6ba4f2d2",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg1/ScaleService19.java",
+          "sha256": "e679fa571b516493481660fe186d73cfb312711545d960591c9874f24659eeb2",
+          "bytes": 413,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService100.java",
+          "sha256": "b750efc8e524d5c9cab638fefe4942c1fc8f3895fd50c067af97e7c5c3595e03",
+          "bytes": 460,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService101.java",
+          "sha256": "8427c4269052bb6ea270b8625a5df0d334e4e42781211c4ebda8b591113e823a",
+          "bytes": 339,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService102.java",
+          "sha256": "14d8b4eee1371ac600c4128f3d6d35bffac81df919155172cce59992e8aa8365",
+          "bytes": 515,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService103.java",
+          "sha256": "39916f39bb147c1c3852d879808c6fbdf6ad71e49ad40de2ad12b0e12a5ef5da",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService104.java",
+          "sha256": "ce224d4cd56229c4834190fc9e2e87de7f952f2268600d504f9812dcd3cd31a1",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService105.java",
+          "sha256": "97114c093a2b7ca310bd43c76c435debf7c3d0433e153f35ce307ed592839f2c",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService106.java",
+          "sha256": "9ff925e04d78350630e149fd947431baf3a825a8380c1e7f850d841b5827359b",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService107.java",
+          "sha256": "4ce929e3790cb921aa4758ad153fdc07323baa7e0c14fda545a192622dad9a3a",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService108.java",
+          "sha256": "a2af88adbf88864eb3973a00f260ed4d67d681167823bf29f3d38622301cbbec",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg10/ScaleService109.java",
+          "sha256": "3ea02f124a0ea2031baf43291a75ab47adbc7eb847b6dc59c8a9ca69bf3b5768",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService110.java",
+          "sha256": "7e2ea4227eec83e5f46256f9fd062fe82f1888bd5740ca0c8266bf016e103663",
+          "bytes": 464,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService111.java",
+          "sha256": "c4b720a24874acf590f69260165b9456d8ba7da1da9a7f851f9359a9073b26db",
+          "bytes": 339,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService112.java",
+          "sha256": "8b5e1baa42e4a184514fc3c0ce401da4324062da94227a775817093d71184ca4",
+          "bytes": 515,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService113.java",
+          "sha256": "1406a875962add0daf368d03e41276474e158aa202bfdb296518749dd244c59d",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService114.java",
+          "sha256": "b3a1ef75eb59771b15c41ca6ebd9790e51df5e3bcea38626a1a7f51ba3762bec",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService115.java",
+          "sha256": "f6ef6e96336e64e7bd14c543ac4fe2f18a0f59877a870bf5bad135d90bf6295c",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService116.java",
+          "sha256": "8ddee3c5db5f67009fff237474ce4a571cbbe23ae86316ea24b47c82f53890fb",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService117.java",
+          "sha256": "9e443cdcd63a7291430f83a339d95ad5715710a2f40f6fc83fa5253d84a1169c",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService118.java",
+          "sha256": "5447b5da0d18605e78122392d070deb5a3767231d8caead38df7f4312e263b14",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg11/ScaleService119.java",
+          "sha256": "96b04a8916f96e8c78097c9e9bea6c6312bd7e75a2142a9511124fd9c47cfc9c",
+          "bytes": 417,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService120.java",
+          "sha256": "aa433f8655bf01ad33b5713e03001d21149a23eaf86c5fc1dfaec742801538d1",
+          "bytes": 463,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService121.java",
+          "sha256": "43504108a0c289a9801a0e876d172b2943417051fc468952c71038cd4ce7781e",
+          "bytes": 339,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService122.java",
+          "sha256": "9e1eb7d69cb3fcf5b517abecf22b1b69869b641b6e65821c00bf9a5232579294",
+          "bytes": 515,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService123.java",
+          "sha256": "f77211933fd7dfdc8584ee13417932df9e0e10258288c86a4ba16e71d6bfe1ff",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService124.java",
+          "sha256": "f8b196ccb3109cfbf49266ffcd4e54d7640df89b851626187bf1524818a13a04",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService125.java",
+          "sha256": "7b433a6757628d81ad70c21de44578ea0644e5f585de50eb3759d6de90a86635",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService126.java",
+          "sha256": "bede5bb19352a0f2f1bcaa3ab602092ac6230e7c269e62469e96f4eb7cab13cc",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService127.java",
+          "sha256": "4561075c2762cb9a11058f02875fc25b6733ba41d2a1f999757e2eb27ab091ed",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService128.java",
+          "sha256": "47706f830dc33e49777f5e00261116badbe0588596965c4e919d874f985bb424",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg12/ScaleService129.java",
+          "sha256": "07090d391806bb7a04d9bbafecd4604127f481f72d8b0fcfd9aa288551f4be55",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService130.java",
+          "sha256": "55843be300a4927ea9657eee3795213892f59325391a30f5639cd380409697c6",
+          "bytes": 464,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService131.java",
+          "sha256": "36a2ee37d2126d31732bc450f61c3e1b685e9edf0376dadfdc80c53bb923f6c2",
+          "bytes": 339,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService132.java",
+          "sha256": "4107dbf5334832b0c527935e5cbab3a994d3c9f80c3b8c8c592f67186a6c0fc8",
+          "bytes": 515,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService133.java",
+          "sha256": "75261dc0672cf3005a8974c0b4ab4e9933d3cd4ddb461bda8113a9a2a66f21df",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService134.java",
+          "sha256": "244ab967b56e0779a10197146e6e7e964b94e3d494d2d8994e6c2ddacc4829e0",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService135.java",
+          "sha256": "8189901674efd2937e467029c76ef33786d454e77dd1b3a4cd9a5603c46592fe",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService136.java",
+          "sha256": "2ee90c7bd539aec1f1c8efe71c12a3575586faa20dc72abd73dd18fb0668241f",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService137.java",
+          "sha256": "949a1e4f08bc694c9cd52d19c985f0ae1b0d1aacb53ec1da36f143e439b2f949",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService138.java",
+          "sha256": "9dc6cd759b2755e2268f20e3e2ba5b62c91432a67929373b83274bf1b8f36ffb",
+          "bytes": 417,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg13/ScaleService139.java",
+          "sha256": "a1525c3e4170fe9177e029c758610cba4ff8e6c2680b9ce678784bed2c33eed0",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService140.java",
+          "sha256": "79d4b43019b8ff5bee1164a1da31ce6e833307b803b0c4512387781842fdd9c4",
+          "bytes": 464,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService141.java",
+          "sha256": "6c00adc7836122071f7f6b1c549305731b2f8ace0df090238d1822583635fbc3",
+          "bytes": 339,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService142.java",
+          "sha256": "439a020dc55038d33c91a904df756787da1a988ae6d196631c35a2a26abf7a09",
+          "bytes": 515,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService143.java",
+          "sha256": "22269f58b509a5decc5b4961e79d1cd659a8143318d79bceaf71af546ce4e759",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService144.java",
+          "sha256": "d91bca4edc9c5a7df2db5f3f61b2a74c4b6e8d0796fc10abbb8b54658a7a9d95",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService145.java",
+          "sha256": "be24f93e56c293b46fa4768225bf96c7abed2c6f8cebe765fec8eb9d37d3ea76",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService146.java",
+          "sha256": "85404d2ca9c86f89f8c09b66e37a57c6ecfd748df842e4bb1ec7bd63ac84130a",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService147.java",
+          "sha256": "b7e5e7b3911bbbe0900d37cbb85b3f2af73ab947eae5db79e936f76113e98c5c",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService148.java",
+          "sha256": "0a4803849df3bf79a41f8663d24e8e728aed81c07913f2dfb66868b152260c8e",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg14/ScaleService149.java",
+          "sha256": "d4661706cef0baea808f18a44ee0ac6032a50281a0a097d601c83c8a84ada0dc",
+          "bytes": 418,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService20.java",
+          "sha256": "d3107b065fed569aa98137df97e5afad7a5ca80f488e9917b60cc2a8b1d12e0f",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService21.java",
+          "sha256": "a1d8e9a901ad0c74598a50952b815f91f29869610651e6ef317616af53a46e48",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService22.java",
+          "sha256": "2dfc822746b92a410b106448154412abd0fb10d3a3f3ef466f775ea089d61b07",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService23.java",
+          "sha256": "fde8d608d393e2621cd66dcfc4b951aa04c7425d72dcb904e107700b7afc64cb",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService24.java",
+          "sha256": "a89a53f8c44d13b976360a486994067a6882eb98cb6efbe8eb40bef68a1ee90a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService25.java",
+          "sha256": "aeba840a60afc66df303347677194785fe0c9c721053fc014487012a138dce12",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService26.java",
+          "sha256": "1ccbb4019a53ee76fce8e7f64b3626960fa7cf427d18ec44f024f0bb2db27f3f",
+          "bytes": 413,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService27.java",
+          "sha256": "e647ea837c4629c8c194a0216578059d265903f8539b83a7b7cd62bdba28ec36",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService28.java",
+          "sha256": "0081841913978563146b0c71eac5c26a5e1f1988dc82818eb021f7d78b257dd7",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg2/ScaleService29.java",
+          "sha256": "92bcdeac8a57fa7c27f6804dff90453fe658e733c185dee77be3f683aee03093",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService30.java",
+          "sha256": "4b23d120f1af3c62b39236daca3174f117caac8cad02aed8098391bc7b41e50f",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService31.java",
+          "sha256": "b112a51d1ad41de919413a58b4a7e9591e8a91d101b7ab80a3d35774d64309d1",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService32.java",
+          "sha256": "6d6a34286793a832e13b2c2ef487cfe8e8a576e8448ee2d4bf0e5a33ab8a0ff4",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService33.java",
+          "sha256": "9b4a7bc25ae59361199bdedf1ae8589c038581070793a7d04e26b456c80052e9",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService34.java",
+          "sha256": "24a5500559759809d373ede71b525c9608c8686e4b31168688309e5c1f357b5e",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService35.java",
+          "sha256": "0998b5b65f0c3fc776cda5a782dfabae205e6af0101546d6bbf229001df548a8",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService36.java",
+          "sha256": "05bb2609daeb6a400a8bb53a9602eafd5483ee917aeb718597a42fb346e5fe6c",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService37.java",
+          "sha256": "3894c2a2046394009bde47341c81133560f55ab1d88b461f8b01ff011f0fc418",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService38.java",
+          "sha256": "a867f07310971061291d3fc3137341c14cd5c431cc472de6de2359937b26d92a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg3/ScaleService39.java",
+          "sha256": "9a947008472db241f884e9abf01a92547814a59bd3a41df8bd3bed6e23fcedc1",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService40.java",
+          "sha256": "97bb3def53bc983bbacfc6236c5051ffd46034547f7d827c0e478f47799ad32b",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService41.java",
+          "sha256": "08ec8f4e6f8ce4a04309897c0f99708c6096b9807dae6fe3370a7d2173e61e5b",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService42.java",
+          "sha256": "1a6412ad70a340425e179b64799b19390f904e50f93ffbb2f806f8f494502401",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService43.java",
+          "sha256": "69c5635185a44a6d9362a4e351f8d58a9db5eb2fefd87315576ea84ac57c5d8b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService44.java",
+          "sha256": "1a5bf507223fa5f5ec6b75c4484cbf738810b1829825d46f983c382fb5548e7b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService45.java",
+          "sha256": "3e53d997adc5c85892f2f115ddbcfc77db637222230339f52bcf75010d21d33a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService46.java",
+          "sha256": "b8ef1ffe9db52c61067833b2603e03c36232d598cd7e46607fed2763c910950b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService47.java",
+          "sha256": "091d13ace7ea523698d2691a3893da908c75bdd35b6ecf2ba6a40760f2cf556d",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService48.java",
+          "sha256": "695e2e7c51e1a9fe8ca429b2f7a27c549fd6434723780c28f2244197a967c9cf",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg4/ScaleService49.java",
+          "sha256": "6ec883982575496ef581ad89bd7d7436e68861239081d25e75b355e63337586b",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService50.java",
+          "sha256": "2b76a25577def27143ca7a7395d2f3d0f7840bb0ac64d6a8e2a43823e221979a",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService51.java",
+          "sha256": "08ca36bb7675765c0950cb3903d7648e4e5a8811c60309233c4acae013c7d4ea",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService52.java",
+          "sha256": "a6d28002ce561677776476d44f0bc31227a559c6c5c08f7a2af61031cd8cf854",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService53.java",
+          "sha256": "61619c793bb9f3d0444e98ffe8af3870d4397d11330dad70c746d15a8d651dea",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService54.java",
+          "sha256": "3f4c40515cec4457dc91ab435a24eff7d2c98a3bb8dec2d77f01343c42a504ec",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService55.java",
+          "sha256": "b2dc27429b4864c4ba2e020d53e6da1ba713b2087dae5bd9c26c060355df90d7",
+          "bytes": 413,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService56.java",
+          "sha256": "00a024a7edf114985dfad7fffc6c69c4cf15afe49b97591e98f3a899ec21ab2a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService57.java",
+          "sha256": "c2a015607ed97ef067e9a0103e3d73b9c23318035e9e3294e39bde2664ac6411",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService58.java",
+          "sha256": "55bdae1e0aa4ec780932a4bd85ae09e53a1deb58ef33b2985f9c875893f2d29a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg5/ScaleService59.java",
+          "sha256": "7f2b31764c5545224ae912be32f9c9f343d375e6891cd8549f1662f1a3c80641",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService60.java",
+          "sha256": "7c48eef356dfa1b850c2d9d3c0ee87b6cdfbbfecbf93c2b480c8f894ecff019d",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService61.java",
+          "sha256": "4c80ad7a2c5b7a8c332798f0472d88628aa921faff32e35e0bc3f1cd7abb6572",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService62.java",
+          "sha256": "bca5bb6a3d1b13cba513a340aeb4a2eb9032772ba02ba4d13ed6843b5c65b465",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService63.java",
+          "sha256": "149b17550ec2779055f6b5705f2b841c10e050d13a05f739eb04eb83ae55be76",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService64.java",
+          "sha256": "9b19e3774a0fe5920cc6be5ca392d9018ee20d6a70fb0ee929596430ff12ad2e",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService65.java",
+          "sha256": "3552e94189b069c6b8b4b6f9fce74d9410563e4ade3bce31e70d91bef30fc465",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService66.java",
+          "sha256": "4c0437e83e7f8693b52cbb9ee71aeec8d4f1fac618d61c76b9ad92f2880010af",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService67.java",
+          "sha256": "6766eca1bf02eb96e0e953b4d719267a3338b365451f53905da05b3247fe6eca",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService68.java",
+          "sha256": "8940c617c28ea865e55b9bc2d465b2c5912139654f5ef52e3350c3ad04004a32",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg6/ScaleService69.java",
+          "sha256": "eff6ad3b8a2f0019b5ca4a6c048fa09ce28efe105ab1fb7ffb3e331d6a780f60",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService70.java",
+          "sha256": "4535e8bd689e577cc18cc21bfd78af71dc96930ad6071d3950eca57106adbbdd",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService71.java",
+          "sha256": "a70896c7dc909dfd134e0e42aec16a072dbde2dbdad8aa8a18702fdeaa5768a5",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService72.java",
+          "sha256": "b439016e0ef1fb09829dfc9421fc77cfc92d1accfd85b6fa116dd3395b1fdc8a",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService73.java",
+          "sha256": "c4020a6491bc1a11b1bf6a79da0c893891d4a1eb64ac948743636a8f99c92f23",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService74.java",
+          "sha256": "2c5257ebc04ad1eb85ffa16993e82725118961d3cc0c9351026343a25bef616d",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService75.java",
+          "sha256": "3d573ec1930f4b4ecc766769f7bad0d5430e8ed28b296001f314821ba6b166c4",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService76.java",
+          "sha256": "18ecd91fddcfab5963a30b8eedceb07ebaeacff62b0908f159e01320df4bb4e5",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService77.java",
+          "sha256": "0c0b83e8fc2100b5a52afeeb3d31d286c1beca7c82b8effc5f31a70e79d0c2a9",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService78.java",
+          "sha256": "3c89cf91aa0685d2bb85398a6dd0669fc14625687c8ca3857548e419398794fb",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg7/ScaleService79.java",
+          "sha256": "ba3090d0dcceb0fb1c0e7070986bc85c4c910d58686e69e4846c37be062a48c8",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService80.java",
+          "sha256": "389bfff451d789ee4b3bb07ba635ed1fb99eac5e2a3cb458c574c6a7f16beadc",
+          "bytes": 457,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService81.java",
+          "sha256": "8ebb419758644eb1ecd536c3bc579853ad0c72ff84124bf363b5cd174dd50191",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService82.java",
+          "sha256": "79a7db9f69b1738e70cb1219ccbbd1646548d8e007ff4cd2e28563a7d1a9b43f",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService83.java",
+          "sha256": "07fc8a08b76ef5f0748e254edeceb4fbc63a09d2d3db479d8d47f3f8c924aeee",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService84.java",
+          "sha256": "0241e31921c9723685c41226c39fe187f4c25bfa85dfefcce798fede845cf7da",
+          "bytes": 413,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService85.java",
+          "sha256": "c29d2e218f8a62fbc5aa202ec2eff5c60c2a70304e5c1435b878e30359ea9b7d",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService86.java",
+          "sha256": "c1cd32122ff5bb236a62f85d52b16c10138b2558ccbce330cdd358c91cee02ca",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService87.java",
+          "sha256": "25796b82a5bbcc95a3703e065ae1cc8339b3079f79a001f231e02bc1b3400f97",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService88.java",
+          "sha256": "d07a14172c2fef58cc7ae14297c32b75586cabf3582d525a64aedca43dcabaee",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg8/ScaleService89.java",
+          "sha256": "913a9a8307c95b37483921f7921bab02cd875e9499fdc3518046059fceff53c1",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService90.java",
+          "sha256": "f94c20ecbfcb5dff33cf6494a750e1b794a94ffc8290e160065649dbd0edc141",
+          "bytes": 458,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService91.java",
+          "sha256": "337616e08f26bea4a1159189db1973306acb121fb440e3f60e4817f3f15ca8a9",
+          "bytes": 336,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService92.java",
+          "sha256": "bb47f239d6548f2ad17a93d35e5c126afafae9b2b2d886f620e9bf4bf199efe7",
+          "bytes": 509,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService93.java",
+          "sha256": "dc9e03ac2495123cbb2d7a3fdb3b40f745745f4f1423d161c955ac9fcf598010",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService94.java",
+          "sha256": "cd77ea6edfdc0d442fc3bbfe278486d85d2867e030d533cb0e6f6857e31f6c15",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService95.java",
+          "sha256": "842916a82d8bc836390f9ac16b47b88187ba6785d7846873e4e191073a69892a",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService96.java",
+          "sha256": "1bfaf901baceceff6ec6f7dfc6b51d2cacd4703e230b8e00d7412e2d27c7d5c6",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService97.java",
+          "sha256": "129054cb72ea6cc723991cb8c52d0e294310bb65f795143a7a356b20f6e6f3f6",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService98.java",
+          "sha256": "9148404a9150257c8e5b4d07d70a06e284e760cb670de88130b6fe814d99bea4",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/main/java/com/scale/pkg9/ScaleService99.java",
+          "sha256": "85eb65c94667b82953642f5cffe227cb7b29e38bcdd98327b32a4ab8639034b4",
+          "bytes": 414,
+          "language": "java"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_0.py",
+          "sha256": "bae16e76485d2838f3d40343ba4925695209aa4368e02b29fb4ea0c650c9fd88",
+          "bytes": 195,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_1.py",
+          "sha256": "1a554ac7e87adea24a4d318b022230a92809387145b7a5e4aac080927a2f625d",
+          "bytes": 278,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_2.py",
+          "sha256": "f323eed91a4e8f56de3be2843af482cc252db591af0b3a98c1da8fac0384ec54",
+          "bytes": 325,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_3.py",
+          "sha256": "b976c3e51abcb1ebc7e25aa943d7e768257867f8b7e03fa70dee886ba3dfb116",
+          "bytes": 259,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_4.py",
+          "sha256": "fc25ea3ec23b178e357924813479492ae6d7e218a6aa1e1a18e5f40d13eb6c1f",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_5.py",
+          "sha256": "2ccc0a29bfa3ddc66a4b74f55c9b51de7e02be93ea1ef6de43281ff974a71466",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_6.py",
+          "sha256": "87b387bd76a713e2c1a97737d082beb9ee6735b7f680ccbb44ccb29f9b7d6dcd",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_7.py",
+          "sha256": "2d976de2b2b0f3f6b38588fb32ff37265b1c0d7d4e21e162d2528579afbee966",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_8.py",
+          "sha256": "d4a5e69c2518b5fa03405e825afef240664093989f554d358c277025ccbaea4b",
+          "bytes": 259,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_0/worker_9.py",
+          "sha256": "ef2f26b710ab9a940eff286c82a5cbd494a0bdcc3a8ef4d17c8d582b7d41893e",
+          "bytes": 260,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_10.py",
+          "sha256": "9fa0e4215dcac0324010eca3f241833584449a7340527c6305f8f10972f47bdc",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_11.py",
+          "sha256": "be03ef091a911ce1c9d60bdd9b6c36cf857ef0ec21291147548e542bfa7c6771",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_12.py",
+          "sha256": "160e5c2726566325cf66e7df5eab867ade53e4041555f4746eeefd9616798be8",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_13.py",
+          "sha256": "8b890fc3f6e1e30b25d41c5331a84d47e26f9e98063d174f390ce4cf912c8dd9",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_14.py",
+          "sha256": "22c72cd1e5f9b280f428c1e0938d428f0c53bc6a8f29caa28895a580975dd45a",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_15.py",
+          "sha256": "4d8f81cf33869b4310a89b0d10cd5ce0a4186846c69808a871fabc9095f3ed09",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_16.py",
+          "sha256": "a13161a39791de2c2fb146da3f9f3ac62e40adb45273de15e3fdac1095b2ea8e",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_17.py",
+          "sha256": "a449102b05fc8773bd2539e584b9c16350a678ffd37255c1655cddf546f6c9a9",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_18.py",
+          "sha256": "6d4ed3aeb94ab45295ddfbd84e01daa02024b4084c97bea242c76976911403a8",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_1/worker_19.py",
+          "sha256": "e6e7e896aaf85607f3826f32b4bf3362543c358dad3ef0718c288ba2cf06cfc8",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_100.py",
+          "sha256": "fcdb582000d8733caa1ba45c9929b4f82be01ae67c2d5250d4a43f3ef0baf04e",
+          "bytes": 271,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_101.py",
+          "sha256": "debc622d13c5842fc003265e19629eaf11e3b8718a47d19b13569bd0c46bcb5e",
+          "bytes": 290,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_102.py",
+          "sha256": "da26781fd81f8f3cdf56bc24063827b891b76de5bf4549d76b95cb2e4940fb95",
+          "bytes": 339,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_103.py",
+          "sha256": "716a78784357960a5a466f13fcfa2cd4e6cb681cd69169dfffb2bd69b93bab72",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_104.py",
+          "sha256": "6da41e460d522993bb094879848a61b6411e007d2a50f8a0cd3de3fa085faee3",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_105.py",
+          "sha256": "75c142063b0a4ca440d8b110d76cd0dfe6e3a13750b05cb307767d1fe6fb8d31",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_106.py",
+          "sha256": "2116927c0f5cd61f7b5167ad85557bcf5f61c8c3524bac6bf843d725650ca0b1",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_107.py",
+          "sha256": "85efb953ebc21750720c5d76a108c2829c00992dcfcc7fb1af198f1614dadec1",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_108.py",
+          "sha256": "e227c39c4ea3667a9a1ba8f510c1399b7960a8595439e7d0c9ad3cbf89b1e17a",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_10/worker_109.py",
+          "sha256": "929ad6fc5a73c15b17bb274ca81d0052bf8d81f1cbbdd7ce7fbed6a9113c99ef",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_110.py",
+          "sha256": "e156d2085b7d841615a4b3d2f771365ad8d9db855429bab1dab92ce13dc0c46b",
+          "bytes": 275,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_111.py",
+          "sha256": "ab85464db6cdab733c19062e948875e547d22192a379814249513c3f0b273282",
+          "bytes": 289,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_112.py",
+          "sha256": "bc69f595f837f8bbf4f5c056dba40b216a1f714cef2017089442f2182b6761b9",
+          "bytes": 339,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_113.py",
+          "sha256": "04cb8d808576063004c57c26c64f017279b52cd391de9bfcb18ddf359d464419",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_114.py",
+          "sha256": "ae722c6cbee9e813dc63fbf11677a65d2dd38ff5e4905817456a5c8461f185f3",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_115.py",
+          "sha256": "de5d7ab93adb503a3ff35ef638a59f463a9e3afcd3798a10cec73f38afa5a0d0",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_116.py",
+          "sha256": "fbae29221bc0c7b1004acc8d2fac9db154b121fcf36852f5191e14fc3cd0f506",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_117.py",
+          "sha256": "1839d1a477f260c76f8bc9fbdffa44bf08c29453c361628cf2859892499f30da",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_118.py",
+          "sha256": "18bbf2dd04c8fe1103b73128c7d89dcc7f3ce19f60529ddaf357ae9bdc5646b0",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_11/worker_119.py",
+          "sha256": "439a60a6fc3752a866f0e6eec308fa9a2cec289e9f80cffdae0b7271455ac795",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_120.py",
+          "sha256": "2b2fe8019b6503ba188d603140ff09e7da9e901f4a75ebf15e121396b255d742",
+          "bytes": 275,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_121.py",
+          "sha256": "3c17961cdf89c2426c8918fffe9bd99b1d8f16118afef1900aea896bd7238458",
+          "bytes": 290,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_122.py",
+          "sha256": "439a1005977043d0e3b311d0a56221d4e8c339f567ee30b4435aed5d6f0d4855",
+          "bytes": 338,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_123.py",
+          "sha256": "83ec6cab30a5027ae065fdf14090cebd54c74c2c3b337de15a7d78e690d7d460",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_124.py",
+          "sha256": "75d83dc62150e662599490c2ad22fe2393f19f488e9327927d67e576e74978e7",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_125.py",
+          "sha256": "7ee2fe1a9ab4209c580826add30ec54837b6cd282391cf2c07157de57aa6124b",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_126.py",
+          "sha256": "d63824b275e492ad5fbb3d0f93b89970dc1292495d21254d166b71c51495db17",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_127.py",
+          "sha256": "7a8f74608d799bb24bc587e721bf0347c7cfed6b6e36f5ccb4ebae7fd11909d6",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_128.py",
+          "sha256": "9cacebc86cfbb2fe405583ecb1bf438f84ab81db0b9239692ac96fba12d56be1",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_12/worker_129.py",
+          "sha256": "f4e90ffce4b1a50bd62bf002727cbe823b431c333191cbe635ad88519311a090",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_130.py",
+          "sha256": "398c80476cfd19536c2fb589b89627d937810f84dd2fe5576d3c4c6d37d6ced8",
+          "bytes": 275,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_131.py",
+          "sha256": "6489b4107ed38f460dee34dda51ad233f5317c95cc001256aa9ab4fafda74f0c",
+          "bytes": 290,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_132.py",
+          "sha256": "2b9ceb179863430412c25e684f1c189bb2eb2baf7c4bda53bed63297a36d57a1",
+          "bytes": 339,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_133.py",
+          "sha256": "b3ceb83fdabeda26a2f69279467321fac36f21991075c7a8f8a9a81acbea1853",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_134.py",
+          "sha256": "def5cc31ccedb90ed60f81cfc8b09346737d4f10e0a2323550ad1b237f4b342e",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_135.py",
+          "sha256": "0295a9dbcbbd63b74981e48910ba4675913bc9450f5aeba1070de1323f5057f8",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_136.py",
+          "sha256": "1c6e7fe9e0fcf328de4b42e37d024e4bb75a3b41528476209cf57a70fee94e6c",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_137.py",
+          "sha256": "429fbceaae6ebe1af820da6eca79d3dfd689ffede2db0fcb3785702c7edad64b",
+          "bytes": 267,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_138.py",
+          "sha256": "fa2f801c564f8baa228353c78dd5bdb0e56b2c5bf203dbbb181b73f31f0a3aa1",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_13/worker_139.py",
+          "sha256": "0d3de5dc115c5a377085302a755c4155436bfe3a01778d4ed92ec61a2ee706ac",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_140.py",
+          "sha256": "9c0e1ee4be6e7e9f756ec0bad827f26fd4847bf38ab09bea530309db2b187b8f",
+          "bytes": 275,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_141.py",
+          "sha256": "12726089cbfb707b8aecfc8986e9230eb8f5f41e60c07101bee9932af962531a",
+          "bytes": 290,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_142.py",
+          "sha256": "452ac531e4d0b264ab4985d89406c68067f57d38eb9e2d597206d54fde3167d8",
+          "bytes": 339,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_143.py",
+          "sha256": "b91f55c86f182b739e684fea90e3bcd8052e8b7c5bdbd9277d994d7feb3986cd",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_144.py",
+          "sha256": "96b187cd1962301e7a8cab25d2946d2e22df718d5d786704ec7af033d758bef0",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_145.py",
+          "sha256": "3f81106159dbaa9abe1af774d2d6cd0b9d9a144c662cb9e05750146989df66ae",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_146.py",
+          "sha256": "ccca66e664544ee275e08a6954d66ad6e01d121cb4ebaaf4483cef3396482587",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_147.py",
+          "sha256": "c74f616fc5aa2a30171875de7f0ce8f8dbf9425414f4fa11e55a5c7f9110191e",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_148.py",
+          "sha256": "ab8b273c96edcfaf53725626aa53f1135e18a44a5376a8aca103ed94ce859053",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_14/worker_149.py",
+          "sha256": "5d0011c4d203fd763e2434e69103fc180f8902fbc8f83e4b778a1c6a5bb7a1bc",
+          "bytes": 268,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_20.py",
+          "sha256": "f031546c381491a3ef61543d7ca41cdfbd9c547e3a14e53abe704e4509892fa7",
+          "bytes": 269,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_21.py",
+          "sha256": "59ad86e5e172f1f571a6cd30c598628a45ec9db436c263eb9a74c0b25b9652f1",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_22.py",
+          "sha256": "320e724f94578dd2ff2991aaa013a2e01d3060d9809099c760455535fe851206",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_23.py",
+          "sha256": "9e2470796398abc368c38ffc03961985da3a66796b1619a6f435fe6ec478368a",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_24.py",
+          "sha256": "6b5c6e9950402a063683a35afee902a8a1d06681796624f1fad4c6aeae0203fc",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_25.py",
+          "sha256": "44a9c92eab8f22f08ffa3bdfc76ada459dbcde4dcf5e35fbe92b4cc1a07170c4",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_26.py",
+          "sha256": "66762deaf7ff8b81fd133f22a2c0e5949a72106db2392ee652792fef29679900",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_27.py",
+          "sha256": "63345905ecae5614ae8d13c88db5f8c80ef978d1b2539fa00c299d9b8e8b1a2f",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_28.py",
+          "sha256": "7a86bbef33ea489ef69bdc04f14ed43e242fdd7c4f9dca2b43d37552b917f216",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_2/worker_29.py",
+          "sha256": "0094e508b0901a415c77f5dc1267dcd82c8ff87ef482282204a44307807e7d28",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_30.py",
+          "sha256": "1986d9546c2bfa663ae6bbabd15e4f47a6c6c3caa409789be1950904a2ccf15f",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_31.py",
+          "sha256": "a3f3d49d42f7962bbb4bc0ae93d0316fc4fc0a117f2266fdeae5ba9ea80158f2",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_32.py",
+          "sha256": "3279b9d3c242127f4aa3126b2d0fcddb263176cd42628a4026381bfe6fb10355",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_33.py",
+          "sha256": "b8b09701134c980e5c4708d595d9ce2486795f118a1ceddce38859d19132f0c0",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_34.py",
+          "sha256": "b304c82499efa6eff187c543a24f4a567d21c1ff81a4753d9fdbccfefe9dca68",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_35.py",
+          "sha256": "544478324aaba5b0c6fa25ac32d2b938831b7bac4ce0b12a36c92da242df41af",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_36.py",
+          "sha256": "30275aba83fbdd37ae13a601f80c85e1c1745ab21389b43e947e17a1ada5d744",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_37.py",
+          "sha256": "3da6af1e0022a0e44ef363608e40a44046c1b07e4ae905049456872ddf39b47e",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_38.py",
+          "sha256": "ef3e44a8c7fef5eb8b47e30ac8e56df49e580efb10db8bc4cef25967f622d38c",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_3/worker_39.py",
+          "sha256": "ad48f73a98c35742a661d2f2aef0567c4b792071e3a9e880943276d41145b509",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_40.py",
+          "sha256": "bdfc9c000f047ab6f5d5b2906e02912baa862381e015c00efa99ec9c3ad9e11b",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_41.py",
+          "sha256": "c604bcfebb9c19157d027b26ec477da6522802694103045e79fed5d5517f689f",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_42.py",
+          "sha256": "4ccf202419ed6b4fbf9bc9ae8cc746197a54d31787677c9bfba48665b33300d9",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_43.py",
+          "sha256": "6a32e4c5b5af37fac54bd9fa97d152be74ba8c153cdd88ca6583a787f9082ebf",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_44.py",
+          "sha256": "ffbd78947edec5b30a0d24fd419b94a6b29e36f4ae67ab3a6ec35e9f25aecdc4",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_45.py",
+          "sha256": "72825bb5a08620db09df1fa56236ba44836aa28d8301223ceb66a3b9c16a9eb6",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_46.py",
+          "sha256": "ee8c97ce24ac366d7939256edee125cb0e3f59bdc0fd525dbb82119e9b7a7d53",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_47.py",
+          "sha256": "ad42eac80e3548795e90c6f24ab7dff6f4b2d621b1119487b274a2e68c0548c1",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_48.py",
+          "sha256": "91f3e947071a45b076b15ba5af4e9726de98baf623c83b5c29850a49375a2782",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_4/worker_49.py",
+          "sha256": "338948ec2c9260eed7a60f459f90975a0bea28d062dfb27b862e967c9ff109a5",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_50.py",
+          "sha256": "f2a0e46d907dde129d41ef84ef194f1dd41663f9475c462c9d3c9f0b406d6556",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_51.py",
+          "sha256": "39a81f0a0e1acb7410d01915bfdeafe6a8f74e16cdb063aaf359aa9fd3496b48",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_52.py",
+          "sha256": "584da16dd84a727983d6fd84589b2780d5b5526715824bd36460b187f2223f02",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_53.py",
+          "sha256": "aad47213385330aa797c9e3c04561fa7cecc677cc303f4453c5f36a26a1544df",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_54.py",
+          "sha256": "e2a975842f41236ca71c3ef23c2daf405cf868dd399988e89ca3c0cbdd20a331",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_55.py",
+          "sha256": "2119a4c0eed7cc2ea582c804fec025d25cf43772d698be4e542f719b7f36c6c0",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_56.py",
+          "sha256": "6c643d0709a930fb2176cb2a394a803a8f9cf197764b2ef50fc46f30f026003e",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_57.py",
+          "sha256": "d8345e92253410503016ab75d79e1badeb01d3d5fa39f7565da163462fd688c5",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_58.py",
+          "sha256": "a79b7580b63658f6cd48fa10227d5d79f80e95bb604d0300dc4219442d822e07",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_5/worker_59.py",
+          "sha256": "d41bf54411cb104a2e4717d3b1e2f79f0255b0e2a6768175c2d37a313a3e4cef",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_60.py",
+          "sha256": "7e9e278a26236aef496b0eeaa1d2b0cfe28f5e3d7f23058e92d9c1a1dbace7e1",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_61.py",
+          "sha256": "4013e26f939b017aad96c8d60650f6b45c4212581c395e4de575bedd8e092b0a",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_62.py",
+          "sha256": "c579d883bd5bc035a09973ca5278f367f9a46bd9468ffe616c03d9557d4cfa33",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_63.py",
+          "sha256": "05b7689eae62bec047936e0ff170b7c4bf34502756e233db44bd665e121a9e88",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_64.py",
+          "sha256": "c1b0a3305cea645a6e9740e037b08174399a5bb332d80c7ea94a3f62d2711763",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_65.py",
+          "sha256": "07d83fead03ebdc98e2865a8d0385eb23d4a9fcac02b6c76941c7e024d3751d4",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_66.py",
+          "sha256": "e47f8a5e37fbfcb16c340140fd90e464234cd296eb90aae90040cf4f29d8c9a1",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_67.py",
+          "sha256": "b13cceb5206bfd72eee669908b46a098e54767eb28a1273acb1b7b47599dec33",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_68.py",
+          "sha256": "733732a3002ecf079548e7fd789934b442e07da0a3e69506610755d5a5e5e610",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_6/worker_69.py",
+          "sha256": "8bbb0d1ab53e92869f8539a3d4279d8444fac27919be91dccbc314de3a6cfbec",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_70.py",
+          "sha256": "9cef598caa7dfcf2ca401d60ff2d8dda4f1b69d036874677aa61f78c12937092",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_71.py",
+          "sha256": "7101c96e53795b5db876d6775611e46fe75acba5084527105e6cf025b0aed0f0",
+          "bytes": 283,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_72.py",
+          "sha256": "a2d6e783a6469eb44b945903b5f7ffc49fd846f0e0fa8db3f159193f7a48959f",
+          "bytes": 331,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_73.py",
+          "sha256": "d6aecba73793b4123deab8670763aa3abfb3546dad66c9098a1f1fb4e787b7ee",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_74.py",
+          "sha256": "7f3fb2c9271d9a5dcfcac1e1dfd3697c25c0ec38a3d0f854e82e4925ca22af65",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_75.py",
+          "sha256": "90000c6047ebb45467740bb547d6cf290facc02953483080f4d04680fd84bf30",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_76.py",
+          "sha256": "626cc61344d0c45d12cc9ef95fe8302029037827c057461e0d35d0e83105bef9",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_77.py",
+          "sha256": "4da0b294489f0081ecef16b7c9fbea31fec691c6131d78fa4362238e7e31c49f",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_78.py",
+          "sha256": "1dbf3039e807cc6ff0107b98d942bd0c66c7610beeed247e2c787d925017cd65",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_7/worker_79.py",
+          "sha256": "6663b52107233f5794b8157a391f573881ea0c3a4f2b075505b19848532c0b05",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_80.py",
+          "sha256": "521eb6c57cd7c2c6abdfc40d5c48a2076ba3e68cdcf272b543b8df4ad3ca8ad6",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_81.py",
+          "sha256": "0d738d2320d72541e0e78f386f366504d54e3cabe3ecfe204f940a262e4678c1",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_82.py",
+          "sha256": "21896dd3eef1f54ec136a9298974d4e5d7ae8c5cc17ef44ecd935439602a6ae8",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_83.py",
+          "sha256": "0e52fa5d40f7ac766df3799185786a5b047fac71973677619ce65c8b4e4b0878",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_84.py",
+          "sha256": "4f0b746d48c48dd1d4543c8680dc8583955b3defdb1a569e7c0654b89adff794",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_85.py",
+          "sha256": "d75b97acb1c50b311e10f9b6b28171807c794fd9d0871a397ec93e1d3ac2ae56",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_86.py",
+          "sha256": "9f48a87c6ee5a947dd14461b960b2fa492bd46819969bccbd07223639a2ec564",
+          "bytes": 263,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_87.py",
+          "sha256": "8bff63e179b9db827c30e312d605be7f113028f9bfb81de60cd5e4adf3b35c5e",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_88.py",
+          "sha256": "8637f275a15412cdd55872deaf5dac91a91a1178616e71b358fd4dc846c3ce7b",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_8/worker_89.py",
+          "sha256": "bb28da308fa10d604cf3d0208300bddc290c22da10e388660d30dcbe758a1cff",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_90.py",
+          "sha256": "2a07a23b543f3685425cb748b782127d677719c95b793f0d3f4cb3b0593692d2",
+          "bytes": 270,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_91.py",
+          "sha256": "c24be1460462eb9c03c0d6125550785862b53712a57f25b3226779798c88b5db",
+          "bytes": 284,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_92.py",
+          "sha256": "36ed187f901059236bea881a30e6fc8a2bccbb8b3bbb408c20f3b3ff4366920d",
+          "bytes": 332,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_93.py",
+          "sha256": "0ed024da59cad49e2aa75d22c95c7a160cb2d520707576f27646d9bbf5292dae",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_94.py",
+          "sha256": "682733e9c6737ef525cd41d303cf8bed34dcb663e21039cd79d4087558d488a1",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_95.py",
+          "sha256": "20e9bc83060e3308238b3f50d2acc632c41e3aa7375936fbb211a832bd93cfbf",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_96.py",
+          "sha256": "13b6d42376fcb04def0d2807a4435317678143e23b97cf761ca4bbc63fc6f36f",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_97.py",
+          "sha256": "bb06640218ebeeefe298b03ece7c521a111a91df01c9c3b13667cca21c5de682",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_98.py",
+          "sha256": "9a51b2d86283d00aebfd52cd5326be876393c5fead3911b66d24c294626076fd",
+          "bytes": 264,
+          "language": "python"
+        },
+        {
+          "path": "src/scale/pkg_9/worker_99.py",
+          "sha256": "035663aa2da281243ffef35c7625aef52cf5efaa87ceb6e96e7bc71cc7451b4e",
+          "bytes": 264,
+          "language": "python"
+        }
+      ],
+      "seed": 2026
+    }
+  ],
+  "external_oss_status": "Skipped offline/unpinned external GitHub downloads; evaluated 3 controlled sample fixtures + 4 committed multi-file Java/Python benchmarks + 3 deterministic multi-tier scaling suites.",
+  "analysis_success": {
+    "benchmark_repos_attempted": 7,
+    "benchmark_repos_succeeded": 7,
+    "benchmark_success_rate_pct": 100.0,
+    "scaling_trials_attempted": 9,
+    "scaling_trials_succeeded": 9,
+    "scaling_success_rate_pct": 100.0,
+    "overall_runs_attempted": 16,
+    "overall_runs_succeeded": 16,
+    "overall_success_rate_pct": 100.0
+  },
+  "repository_inventory": [
+    {
+      "dataset_id": "java-sample-mini",
+      "group": "java",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java-sample-mini.zip",
+        "zip_bytes": 1770,
+        "uncompressed_bytes": 1782,
+        "java_files": 5,
+        "python_files": 0,
+        "total_files": 5,
+        "total_loc": 78
+      },
+      "analysis_ms": 683.07,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 347.88,
+        "python_parse_ms": 0.0,
+        "graph_build_ms": 54.21,
+        "initial_metrics_ms": 1.3,
+        "python_analyze_rpc_ms": 124.64,
+        "persistence_ms": 26.27
+      },
+      "nodes": 26,
+      "edges": 41,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 4,
+        "file": 5,
+        "class": 4,
+        "method": 11,
+        "interface": 1
+      },
+      "edge_counts_by_kind": {
+        "contains": 25,
+        "imports": 4,
+        "calls": 5,
+        "implements": 1,
+        "inherits": 1,
+        "depends_on": 5
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned controlled fixture repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "cycle",
+        "impact"
+      ],
+      "manifest_sha256": "dcf47fdc2ae834aaf00cca0b23e7bcb7af46db9b9b30430f1857c85f0ca75384"
+    },
+    {
+      "dataset_id": "java17-orders-bench",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java17-orders-bench.zip",
+        "zip_bytes": 2569,
+        "uncompressed_bytes": 1812,
+        "java_files": 8,
+        "python_files": 0,
+        "total_files": 8,
+        "total_loc": 78
+      },
+      "analysis_ms": 173.15,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 68.24,
+        "python_parse_ms": 0.0,
+        "graph_build_ms": 46.15,
+        "initial_metrics_ms": 0.14,
+        "python_analyze_rpc_ms": 56.93,
+        "persistence_ms": 5.3
+      },
+      "nodes": 28,
+      "edges": 44,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 2,
+        "file": 8,
+        "interface": 2,
+        "method": 9,
+        "class": 6
+      },
+      "edge_counts_by_kind": {
+        "contains": 27,
+        "implements": 2,
+        "imports": 5,
+        "calls": 3,
+        "depends_on": 7
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned curated Java 17 benchmark repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "impact"
+      ],
+      "manifest_sha256": "aa7213e90f1c9dd5a031fe5d4188f098f6aea0a623c9e18f90034c7a5a4261ca"
+    },
+    {
+      "dataset_id": "python-sample-mini",
+      "group": "python",
+      "source_dir": "sample-repositories/python-sample-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-sample-mini.zip",
+        "zip_bytes": 1118,
+        "uncompressed_bytes": 1022,
+        "java_files": 0,
+        "python_files": 5,
+        "total_files": 5,
+        "total_loc": 40
+      },
+      "analysis_ms": 118.46,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 0.0,
+        "python_parse_ms": 31.03,
+        "graph_build_ms": 41.57,
+        "initial_metrics_ms": 0.12,
+        "python_analyze_rpc_ms": 82.65,
+        "persistence_ms": 2.27
+      },
+      "nodes": 22,
+      "edges": 35,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 1,
+        "file": 5,
+        "module": 5,
+        "function": 4,
+        "class": 2,
+        "method": 4
+      },
+      "edge_counts_by_kind": {
+        "contains": 21,
+        "imports": 4,
+        "calls": 5,
+        "inherits": 1,
+        "depends_on": 4
+      },
+      "warnings_total": 2,
+      "warnings_by_code": {
+        "UNRESOLVED_CALL": 2
+      },
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned controlled fixture repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "cycle",
+        "impact"
+      ],
+      "manifest_sha256": "a742fd1f55bb72d74b7af3d8a7aec1141978d5c4fbf043ba41216401dec38f67"
+    },
+    {
+      "dataset_id": "python-pep420-bench",
+      "group": "python",
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-pep420-bench.zip",
+        "zip_bytes": 1298,
+        "uncompressed_bytes": 905,
+        "java_files": 0,
+        "python_files": 5,
+        "total_files": 5,
+        "total_loc": 30
+      },
+      "analysis_ms": 176.6,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 0.0,
+        "python_parse_ms": 87.01,
+        "graph_build_ms": 41.95,
+        "initial_metrics_ms": 0.12,
+        "python_analyze_rpc_ms": 141.24,
+        "persistence_ms": 3.58
+      },
+      "nodes": 22,
+      "edges": 30,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 3,
+        "file": 5,
+        "module": 5,
+        "function": 4,
+        "class": 2,
+        "method": 2
+      },
+      "edge_counts_by_kind": {
+        "contains": 21,
+        "imports": 3,
+        "inherits": 1,
+        "calls": 2,
+        "depends_on": 3
+      },
+      "warnings_total": 1,
+      "warnings_by_code": {
+        "UNRESOLVED_CALL": 1
+      },
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned curated Python PEP 420 benchmark repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "impact"
+      ],
+      "manifest_sha256": "cbb8c4557a1334d4095e71db6aeb9e9c9191b8296489808fb653f8a9f955ad80"
+    },
+    {
+      "dataset_id": "mixed-polyglot-mini",
+      "group": "mixed",
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\mixed-polyglot-mini.zip",
+        "zip_bytes": 2086,
+        "uncompressed_bytes": 1759,
+        "java_files": 3,
+        "python_files": 4,
+        "total_files": 7,
+        "total_loc": 76
+      },
+      "analysis_ms": 148.44,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 15.86,
+        "python_parse_ms": 20.02,
+        "graph_build_ms": 63.0,
+        "initial_metrics_ms": 0.14,
+        "python_analyze_rpc_ms": 90.84,
+        "persistence_ms": 3.1
+      },
+      "nodes": 32,
+      "edges": 50,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 3,
+        "file": 7,
+        "class": 5,
+        "method": 10,
+        "module": 4,
+        "function": 2
+      },
+      "edge_counts_by_kind": {
+        "contains": 31,
+        "calls": 7,
+        "imports": 4,
+        "inherits": 2,
+        "depends_on": 6
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned controlled polyglot fixture repository",
+      "license": "Project-owned / Internal",
+      "purpose": "accuracy",
+      "purposes": [
+        "accuracy",
+        "cycle",
+        "impact"
+      ],
+      "manifest_sha256": "e312226f6f29fe2375a8e81cf091e2c2f8ef41d5570126d93e869166fefad37a"
+    },
+    {
+      "dataset_id": "acyclic-dag-mini",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/acyclic-dag-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\cycle_0.zip",
+        "zip_bytes": 980,
+        "uncompressed_bytes": 622,
+        "java_files": 4,
+        "python_files": 0,
+        "total_files": 4,
+        "total_loc": 32
+      },
+      "analysis_ms": 97.58,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 16.61,
+        "python_parse_ms": 0.0,
+        "graph_build_ms": 37.94,
+        "initial_metrics_ms": 0.09,
+        "python_analyze_rpc_ms": 44.37,
+        "persistence_ms": 3.24
+      },
+      "nodes": 14,
+      "edges": 21,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 1,
+        "file": 4,
+        "class": 4,
+        "method": 4
+      },
+      "edge_counts_by_kind": {
+        "contains": 13,
+        "calls": 4,
+        "depends_on": 4
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned acyclic diamond DAG control benchmark",
+      "license": "Project-owned / Internal",
+      "purpose": "cycle",
+      "purposes": [
+        "cycle"
+      ],
+      "manifest_sha256": "a9ca9d12ba1fdca2c411a45621e1d215a0e9e83f6cd222e1c602cc469ea48dd5"
+    },
+    {
+      "dataset_id": "cycle-suite-bench",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\cycle_4.zip",
+        "zip_bytes": 1194,
+        "uncompressed_bytes": 791,
+        "java_files": 5,
+        "python_files": 0,
+        "total_files": 5,
+        "total_loc": 42
+      },
+      "analysis_ms": 113.3,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 25.65,
+        "python_parse_ms": 0.0,
+        "graph_build_ms": 38.72,
+        "initial_metrics_ms": 0.13,
+        "python_analyze_rpc_ms": 49.29,
+        "persistence_ms": 2.77
+      },
+      "nodes": 18,
+      "edges": 27,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 2,
+        "file": 5,
+        "class": 5,
+        "method": 5
+      },
+      "edge_counts_by_kind": {
+        "contains": 17,
+        "calls": 5,
+        "depends_on": 5
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0,
+      "origin": "Project-owned cycle diversity benchmark (file + calls SCCs)",
+      "license": "Project-owned / Internal",
+      "purpose": "cycle",
+      "purposes": [
+        "cycle"
+      ],
+      "manifest_sha256": "b379ac62f0a47d67c805a02ac482962315a60b4a1d449d1879b642cd0f5ee97e"
+    }
+  ],
+  "extraction": {
+    "summary_by_language_edge": [
+      {
+        "group": "java",
+        "edge_kind": "calls",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "java",
+        "edge_kind": "depends_on",
+        "tp": 11,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1": 0.9167
+      },
+      {
+        "group": "java",
+        "edge_kind": "imports",
+        "tp": 8,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8889
+      },
+      {
+        "group": "java",
+        "edge_kind": "inherits_implements",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "calls",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "depends_on",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "imports",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "inherits_implements",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "python",
+        "edge_kind": "calls",
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333
+      },
+      {
+        "group": "python",
+        "edge_kind": "depends_on",
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571
+      },
+      {
+        "group": "python",
+        "edge_kind": "imports",
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571
+      },
+      {
+        "group": "python",
+        "edge_kind": "inherits_implements",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ],
+    "per_dataset": [
+      {
+        "dataset_id": "java-sample-mini",
+        "group": "java",
+        "project_id": "proj_4216e3e4bba9",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java-sample-mini.zip",
+          "zip_bytes": 1770,
+          "uncompressed_bytes": 1782,
+          "java_files": 5,
+          "python_files": 0,
+          "total_files": 5,
+          "total_loc": 78
+        },
+        "analysis_ms": 683.07,
+        "nodes_extracted": 26,
+        "edges_extracted": 41,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "inherits_implements": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          }
+        }
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "group": "java",
+        "project_id": "proj_5b78b8f0713a",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java17-orders-bench.zip",
+          "zip_bytes": 2569,
+          "uncompressed_bytes": 1812,
+          "java_files": 8,
+          "python_files": 0,
+          "total_files": 8,
+          "total_loc": 78
+        },
+        "analysis_ms": 173.15,
+        "nodes_extracted": 28,
+        "edges_extracted": 44,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "fp_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/UnusedHelper.java::UnusedHelper"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/LateFeeRule.java::LateFeeRule"
+              ]
+            ]
+          },
+          "inherits_implements": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8571,
+            "recall": 0.8571,
+            "f1": 0.8571,
+            "fp_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/UnusedHelper.java"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/LateFeeRule.java"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "group": "python",
+        "project_id": "proj_e7e9ed1a03e4",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-sample-mini.zip",
+          "zip_bytes": 1118,
+          "uncompressed_bytes": 1022,
+          "java_files": 0,
+          "python_files": 5,
+          "total_files": 5,
+          "total_loc": 40
+        },
+        "analysis_ms": 118.46,
+        "nodes_extracted": 22,
+        "edges_extracted": 35,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "inherits_implements": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          }
+        }
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "group": "python",
+        "project_id": "proj_1809ffcbcc60",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-pep420-bench.zip",
+          "zip_bytes": 1298,
+          "uncompressed_bytes": 905,
+          "java_files": 0,
+          "python_files": 5,
+          "total_files": 5,
+          "total_loc": 30
+        },
+        "analysis_ms": 176.6,
+        "nodes_extracted": 22,
+        "edges_extracted": 30,
+        "scores": {
+          "imports": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "fp_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/audit_stub.py"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/dynamic_plugin.py"
+              ]
+            ]
+          },
+          "inherits_implements": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "fp_items": [],
+            "fn_items": [
+              [
+                "src/shop/orders/runner.py::process_order",
+                "src/shop/orders/pricing.py::DiscountRule.compute_total"
+              ]
+            ]
+          },
+          "depends_on": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "fp_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/audit_stub.py"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/dynamic_plugin.py"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "group": "mixed",
+        "project_id": "proj_d356e74ad36d",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\mixed-polyglot-mini.zip",
+          "zip_bytes": 2086,
+          "uncompressed_bytes": 1759,
+          "java_files": 3,
+          "python_files": 4,
+          "total_files": 7,
+          "total_loc": 76
+        },
+        "analysis_ms": 148.44,
+        "nodes_extracted": 32,
+        "edges_extracted": 50,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "inherits_implements": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          }
+        }
+      }
+    ]
+  },
+  "cycle_detection": {
+    "cases": [
+      {
+        "case_id": "acyclic-diamond-dag",
+        "edge_kind": "depends_on",
+        "expected_count": 0,
+        "detected_count": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": []
+      },
+      {
+        "case_id": "java-2node-mutual-cycle",
+        "edge_kind": "depends_on",
+        "expected_count": 1,
+        "detected_count": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "src/main/java/com/example/billing/BillingService.java",
+            "src/main/java/com/example/service/OrderService.java",
+            "src/main/java/com/example/billing/BillingService.java"
+          ]
+        ]
+      },
+      {
+        "case_id": "python-2node-mutual-cycle",
+        "edge_kind": "depends_on",
+        "expected_count": 1,
+        "detected_count": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "app/audit.py",
+            "app/auth.py",
+            "app/audit.py"
+          ]
+        ]
+      },
+      {
+        "case_id": "mixed-multi-scc-cycles",
+        "edge_kind": "depends_on",
+        "expected_count": 2,
+        "detected_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "java-gateway/com/polyglot/service/MetricsHelper.java",
+            "java-gateway/com/polyglot/service/TaskRouter.java",
+            "java-gateway/com/polyglot/service/MetricsHelper.java"
+          ],
+          [
+            "py-worker/worker/notifier.py",
+            "py-worker/worker/task_runner.py",
+            "py-worker/worker/notifier.py"
+          ]
+        ]
+      },
+      {
+        "case_id": "java-3node-transitive-file-cycles",
+        "edge_kind": "depends_on",
+        "expected_count": 2,
+        "detected_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "src/com/calls/Ping.java",
+            "src/com/calls/Pong.java",
+            "src/com/calls/Ping.java"
+          ],
+          [
+            "src/com/cycles/StepA.java",
+            "src/com/cycles/StepB.java",
+            "src/com/cycles/StepC.java",
+            "src/com/cycles/StepA.java"
+          ]
+        ]
+      },
+      {
+        "case_id": "java-symbol-level-call-cycles",
+        "edge_kind": "calls",
+        "expected_count": 2,
+        "detected_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "src/com/calls/Ping.java::Ping.ping(1)",
+            "src/com/calls/Pong.java::Pong.pong(1)",
+            "src/com/calls/Ping.java::Ping.ping(1)"
+          ],
+          [
+            "src/com/cycles/StepA.java::StepA.run(0)",
+            "src/com/cycles/StepB.java::StepB.next(0)",
+            "src/com/cycles/StepC.java::StepC.finish(0)",
+            "src/com/cycles/StepA.java::StepA.run(0)"
+          ]
+        ]
+      }
+    ],
+    "aggregate": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "change_impact": {
+    "cases": [
+      {
+        "case_id": "java-identifiable-hop1",
+        "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+        "max_hops": 1,
+        "expected_count": 1,
+        "predicted_count": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "hop_matches": 1,
+        "hop_mismatches": 0,
+        "tier_matches": 1,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 1,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "Direct 1-hop interface implementer."
+      },
+      {
+        "case_id": "java-identifiable-hop2",
+        "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+        "max_hops": 2,
+        "expected_count": 2,
+        "predicted_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "hop_matches": 2,
+        "hop_mismatches": 0,
+        "tier_matches": 2,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 2,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "2-hop transitive dependents across BaseEntity inheritance."
+      },
+      {
+        "case_id": "java-identifiable-hop3",
+        "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+        "max_hops": 3,
+        "expected_count": 4,
+        "predicted_count": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "hop_matches": 4,
+        "hop_mismatches": 0,
+        "tier_matches": 4,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 4,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "Full 3-hop reverse blast radius on java-sample-mini."
+      },
+      {
+        "case_id": "python-models-hop2",
+        "target_node_id": "app/models.py",
+        "max_hops": 2,
+        "expected_count": 3,
+        "predicted_count": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "hop_matches": 3,
+        "hop_mismatches": 0,
+        "tier_matches": 3,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 3,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "2-hop Python reverse impact through relative import and cycle edge."
+      },
+      {
+        "case_id": "mixed-basetask-hop6",
+        "target_node_id": "java-gateway/com/polyglot/model/BaseTask.java",
+        "max_hops": 6,
+        "expected_count": 2,
+        "predicted_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "hop_matches": 2,
+        "hop_mismatches": 0,
+        "tier_matches": 2,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 2,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "Intra-Java impact reaches 2 dependents within 6 hops; cross-language IPC/queue links between Java gateway and Python worker are intentionally out of static AST scope."
+      },
+      {
+        "case_id": "java17-reflection-boundary-hop3",
+        "target_node_id": "src/main/java/com/bench/service/LateFeeRule.java",
+        "max_hops": 3,
+        "expected_count": 1,
+        "predicted_count": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_items": [],
+        "fn_items": [
+          "src/main/java/com/bench/service/CheckoutService.java"
+        ],
+        "hop_matches": 0,
+        "hop_mismatches": 0,
+        "tier_matches": 0,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 0,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "Honest FN: CheckoutService loads LateFeeRule via Class.forName(\"com.bench.service.LateFeeRule\"), which static analysis does not predict."
+      },
+      {
+        "case_id": "python-pep420-unused-import-fp-hop3",
+        "target_node_id": "src/shop/common/audit_stub.py",
+        "max_hops": 3,
+        "expected_count": 0,
+        "predicted_count": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_items": [
+          "src/shop/orders/runner.py"
+        ],
+        "fn_items": [],
+        "hop_matches": 0,
+        "hop_mismatches": 0,
+        "tier_matches": 0,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 0,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "Honest conservative FP: runner.py imports audit_stub without runtime invocation, so static reverse-BFS predicts runner.py as potentially impacted."
+      },
+      {
+        "case_id": "python-pep420-importlib-fn-hop3",
+        "target_node_id": "src/shop/common/dynamic_plugin.py",
+        "max_hops": 3,
+        "expected_count": 1,
+        "predicted_count": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_items": [],
+        "fn_items": [
+          "src/shop/orders/runner.py"
+        ],
+        "hop_matches": 0,
+        "hop_mismatches": 0,
+        "tier_matches": 0,
+        "tier_mismatches": 0,
+        "evidence_paths_valid": 0,
+        "evidence_paths_invalid": 0,
+        "evidence_paths_missing": 0,
+        "validation_issues": [],
+        "notes": "Honest FN: runner.py loads dynamic_plugin via importlib.import_module(\"shop.common.dynamic_plugin\")."
+      }
+    ],
+    "aggregate": {
+      "tp": 12,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9231,
+      "recall": 0.8571,
+      "f1": 0.8889,
+      "hop_matches": 12,
+      "hop_mismatches": 0,
+      "tier_matches": 12,
+      "tier_mismatches": 0,
+      "evidence_paths_valid": 12,
+      "evidence_paths_invalid": 0,
+      "evidence_paths_missing": 0
+    }
+  },
+  "structural_metrics": {
+    "checks_passed": 35,
+    "checks_total": 35,
+    "pass_rate_pct": 100.0,
+    "aggregate_by_edge_kind": {
+      "depends_on": {
+        "evaluated_nodes": 39,
+        "directed_edges": 34,
+        "cycles": 6
+      },
+      "imports": {
+        "evaluated_nodes": 110,
+        "directed_edges": 20,
+        "cycles": 0
+      },
+      "calls": {
+        "evaluated_nodes": 55,
+        "directed_edges": 31,
+        "cycles": 2
+      },
+      "inherits": {
+        "evaluated_nodes": 31,
+        "directed_edges": 5,
+        "cycles": 0
+      },
+      "implements": {
+        "evaluated_nodes": 31,
+        "directed_edges": 3,
+        "cycles": 0
+      }
+    },
+    "checks": [
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 10.82,
+        "evaluated_nodes": 5,
+        "directed_edges": 5,
+        "cycle_count": 1,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 45.56,
+        "evaluated_nodes": 14,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 62.09,
+        "evaluated_nodes": 11,
+        "directed_edges": 5,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 62.78,
+        "evaluated_nodes": 5,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 60.06,
+        "evaluated_nodes": 5,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 6.75,
+        "evaluated_nodes": 8,
+        "directed_edges": 7,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 5,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 50.12,
+        "evaluated_nodes": 18,
+        "directed_edges": 5,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 5,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 59.73,
+        "evaluated_nodes": 9,
+        "directed_edges": 3,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 3,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 49.1,
+        "evaluated_nodes": 8,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 62.72,
+        "evaluated_nodes": 8,
+        "directed_edges": 2,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 15.67,
+        "evaluated_nodes": 5,
+        "directed_edges": 4,
+        "cycle_count": 1,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 62.86,
+        "evaluated_nodes": 17,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 55.55,
+        "evaluated_nodes": 8,
+        "directed_edges": 5,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 61.18,
+        "evaluated_nodes": 2,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 55.95,
+        "evaluated_nodes": 2,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 13.7,
+        "evaluated_nodes": 5,
+        "directed_edges": 3,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 43.23,
+        "evaluated_nodes": 19,
+        "directed_edges": 3,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 46.76,
+        "evaluated_nodes": 6,
+        "directed_edges": 2,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 63.61,
+        "evaluated_nodes": 2,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 54.3,
+        "evaluated_nodes": 2,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 23.53,
+        "evaluated_nodes": 7,
+        "directed_edges": 6,
+        "cycle_count": 2,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 79.06,
+        "evaluated_nodes": 21,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 54.59,
+        "evaluated_nodes": 12,
+        "directed_edges": 7,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 68.6,
+        "evaluated_nodes": 5,
+        "directed_edges": 2,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 51.31,
+        "evaluated_nodes": 5,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 22.53,
+        "evaluated_nodes": 4,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 60.69,
+        "evaluated_nodes": 9,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 37.89,
+        "evaluated_nodes": 4,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 48.78,
+        "evaluated_nodes": 4,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 48.07,
+        "evaluated_nodes": 4,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 15.39,
+        "evaluated_nodes": 5,
+        "directed_edges": 5,
+        "cycle_count": 2,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 42.31,
+        "evaluated_nodes": 12,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 60.76,
+        "evaluated_nodes": 5,
+        "directed_edges": 5,
+        "cycle_count": 2,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 42.79,
+        "evaluated_nodes": 5,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 44.19,
+        "evaluated_nodes": 5,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      }
+    ]
+  },
+  "exports": {
+    "passed_count": 7,
+    "total_count": 7,
+    "pass_rate_pct": 100.0,
+    "cases": [
+      {
+        "dataset_id": "java-sample-mini",
+        "json_status": 200,
+        "json_bytes": 20586,
+        "json_ms": 11.48,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 3884,
+        "csv_ms": 23.12,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 16,
+        "expected_csv_edge_rows": 16,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "json_status": 200,
+        "json_bytes": 22113,
+        "json_ms": 20.05,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 4102,
+        "csv_ms": 13.59,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 8,
+        "expected_node_metric_rows": 8,
+        "csv_edge_rows": 17,
+        "expected_csv_edge_rows": 17,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "json_status": 200,
+        "json_bytes": 11407,
+        "json_ms": 14.95,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1516,
+        "csv_ms": 14.75,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 14,
+        "expected_csv_edge_rows": 14,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "json_status": 200,
+        "json_bytes": 12125,
+        "json_ms": 15.58,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1555,
+        "csv_ms": 4.07,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 9,
+        "expected_csv_edge_rows": 9,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "json_status": 200,
+        "json_bytes": 22476,
+        "json_ms": 17.14,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 3864,
+        "csv_ms": 3.7,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 7,
+        "expected_node_metric_rows": 7,
+        "csv_edge_rows": 19,
+        "expected_csv_edge_rows": 19,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "json_status": 200,
+        "json_bytes": 9033,
+        "json_ms": 16.52,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1450,
+        "csv_ms": 13.47,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 4,
+        "expected_node_metric_rows": 4,
+        "csv_edge_rows": 8,
+        "expected_csv_edge_rows": 8,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "json_status": 200,
+        "json_bytes": 11518,
+        "json_ms": 13.42,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1635,
+        "csv_ms": 13.37,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 10,
+        "expected_csv_edge_rows": 10,
+        "passed": true
+      }
+    ]
+  },
+  "scaling": [
+    {
+      "tier": "Small",
+      "seed": 2026,
+      "purpose": "scalability-only",
+      "origin": "Project-owned synthetic scaling generator",
+      "license": "Project-owned / Internal",
+      "manifest_sha256": "a1e815f8794004c74c5d76eb7b2eda0cf0057e66c8c4885d8f95c0e2b631f330",
+      "trials": 3,
+      "failures": 0,
+      "failure_rate_pct": 0.0,
+      "java_files": 10,
+      "python_files": 10,
+      "total_files": 20,
+      "total_loc": 278,
+      "zip_kb": 6.68,
+      "uncompressed_kb": 6.49,
+      "nodes": 94,
+      "edges": 144,
+      "cycles": 2,
+      "upload_mean_ms": 338.5,
+      "upload_min_ms": 317.23,
+      "upload_max_ms": 379.48,
+      "graph_mean_ms": 12.11,
+      "metrics_mean_ms": 13.2,
+      "cycles_mean_ms": 70.48,
+      "impact_mean_ms": 69.52,
+      "report_mean_ms": 12.5,
+      "query_stats_ms": {
+        "graph": {
+          "mean": 12.11,
+          "min": 5.24,
+          "max": 16.6
+        },
+        "metrics": {
+          "mean": 13.2,
+          "min": 4.04,
+          "max": 21.24
+        },
+        "cycles": {
+          "mean": 70.48,
+          "min": 68.62,
+          "max": 73.81
+        },
+        "impact": {
+          "mean": 69.52,
+          "min": 67.87,
+          "max": 72.0
+        },
+        "report": {
+          "mean": 12.5,
+          "min": 7.31,
+          "max": 15.52
+        }
+      },
+      "stage_timings_ms": {
+        "java_parse_ms": {
+          "mean": 61.52,
+          "min": 55.34,
+          "max": 72.6
+        },
+        "python_parse_ms": {
+          "mean": 84.19,
+          "min": 50.22,
+          "max": 146.18
+        },
+        "graph_build_ms": {
+          "mean": 103.37,
+          "min": 99.03,
+          "max": 111.02
+        },
+        "initial_metrics_ms": {
+          "mean": 0.27,
+          "min": 0.23,
+          "max": 0.3
+        },
+        "python_analyze_rpc_ms": {
+          "mean": 200.11,
+          "min": 161.65,
+          "max": 256.21
+        },
+        "persistence_ms": {
+          "mean": 5.54,
+          "min": 5.22,
+          "max": 5.93
+        }
+      },
+      "java_peak_rss_mb": 185.64,
+      "python_peak_rss_mb": 76.0,
+      "combined_peak_rss_mb": 261.64,
+      "timeout_headroom_pct": 98.74,
+      "raw_trials": [
+        {
+          "dataset_id": "scale-small",
+          "tier": "Small",
+          "seed": 2026,
+          "trial": 1,
+          "file_count": 20,
+          "node_count": 94,
+          "edge_count": 144,
+          "cycle_count": 2,
+          "upload_ms": 379.48,
+          "graph_ms": 16.6,
+          "metrics_ms": 21.24,
+          "cycles_ms": 73.81,
+          "impact_ms": 72.0,
+          "report_ms": 7.31,
+          "jvm_peak_rss_mb": 185.29,
+          "python_peak_rss_mb": 75.95,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 56.63,
+            "python_parse_ms": 146.18,
+            "graph_build_ms": 100.05,
+            "initial_metrics_ms": 0.27,
+            "python_analyze_rpc_ms": 256.21,
+            "persistence_ms": 5.93
+          }
+        },
+        {
+          "dataset_id": "scale-small",
+          "tier": "Small",
+          "seed": 2026,
+          "trial": 2,
+          "file_count": 20,
+          "node_count": 94,
+          "edge_count": 144,
+          "cycle_count": 2,
+          "upload_ms": 317.23,
+          "graph_ms": 14.5,
+          "metrics_ms": 14.32,
+          "cycles_ms": 68.62,
+          "impact_ms": 68.7,
+          "report_ms": 15.52,
+          "jvm_peak_rss_mb": 185.64,
+          "python_peak_rss_mb": 76.0,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 55.34,
+            "python_parse_ms": 56.18,
+            "graph_build_ms": 111.02,
+            "initial_metrics_ms": 0.23,
+            "python_analyze_rpc_ms": 182.47,
+            "persistence_ms": 5.47
+          }
+        },
+        {
+          "dataset_id": "scale-small",
+          "tier": "Small",
+          "seed": 2026,
+          "trial": 3,
+          "file_count": 20,
+          "node_count": 94,
+          "edge_count": 144,
+          "cycle_count": 2,
+          "upload_ms": 318.8,
+          "graph_ms": 5.24,
+          "metrics_ms": 4.04,
+          "cycles_ms": 69.01,
+          "impact_ms": 67.87,
+          "report_ms": 14.66,
+          "jvm_peak_rss_mb": 185.64,
+          "python_peak_rss_mb": 76.0,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 72.6,
+            "python_parse_ms": 50.22,
+            "graph_build_ms": 99.03,
+            "initial_metrics_ms": 0.3,
+            "python_analyze_rpc_ms": 161.65,
+            "persistence_ms": 5.22
+          }
+        }
+      ]
+    },
+    {
+      "tier": "Medium",
+      "seed": 2026,
+      "purpose": "scalability-only",
+      "origin": "Project-owned synthetic scaling generator",
+      "license": "Project-owned / Internal",
+      "manifest_sha256": "f9690909d6298f5e012e24bf524eb2f22af889141c19db9252710027f231417b",
+      "trials": 3,
+      "failures": 0,
+      "failure_rate_pct": 0.0,
+      "java_files": 50,
+      "python_files": 50,
+      "total_files": 100,
+      "total_loc": 1414,
+      "zip_kb": 33.9,
+      "uncompressed_kb": 33.56,
+      "nodes": 462,
+      "edges": 740,
+      "cycles": 10,
+      "upload_mean_ms": 1284.7,
+      "upload_min_ms": 913.49,
+      "upload_max_ms": 1889.61,
+      "graph_mean_ms": 18.5,
+      "metrics_mean_ms": 14.02,
+      "cycles_mean_ms": 210.6,
+      "impact_mean_ms": 218.52,
+      "report_mean_ms": 18.28,
+      "query_stats_ms": {
+        "graph": {
+          "mean": 18.5,
+          "min": 15.24,
+          "max": 20.3
+        },
+        "metrics": {
+          "mean": 14.02,
+          "min": 13.28,
+          "max": 15.04
+        },
+        "cycles": {
+          "mean": 210.6,
+          "min": 202.12,
+          "max": 226.23
+        },
+        "impact": {
+          "mean": 218.52,
+          "min": 204.2,
+          "max": 229.59
+        },
+        "report": {
+          "mean": 18.28,
+          "min": 12.67,
+          "max": 21.11
+        }
+      },
+      "stage_timings_ms": {
+        "java_parse_ms": {
+          "mean": 242.49,
+          "min": 175.26,
+          "max": 323.12
+        },
+        "python_parse_ms": {
+          "mean": 465.67,
+          "min": 193.61,
+          "max": 962.69
+        },
+        "graph_build_ms": {
+          "mean": 352.15,
+          "min": 339.68,
+          "max": 376.83
+        },
+        "initial_metrics_ms": {
+          "mean": 0.99,
+          "min": 0.92,
+          "max": 1.07
+        },
+        "python_analyze_rpc_ms": {
+          "mean": 850.6,
+          "min": 563.45,
+          "max": 1330.27
+        },
+        "persistence_ms": {
+          "mean": 12.77,
+          "min": 10.56,
+          "max": 14.97
+        }
+      },
+      "java_peak_rss_mb": 203.78,
+      "python_peak_rss_mb": 80.73,
+      "combined_peak_rss_mb": 284.51,
+      "timeout_headroom_pct": 93.7,
+      "raw_trials": [
+        {
+          "dataset_id": "scale-medium",
+          "tier": "Medium",
+          "seed": 2026,
+          "trial": 1,
+          "file_count": 100,
+          "node_count": 462,
+          "edge_count": 740,
+          "cycle_count": 10,
+          "upload_ms": 1889.61,
+          "graph_ms": 20.3,
+          "metrics_ms": 13.73,
+          "cycles_ms": 203.44,
+          "impact_ms": 204.2,
+          "report_ms": 21.07,
+          "jvm_peak_rss_mb": 187.42,
+          "python_peak_rss_mb": 80.28,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 323.12,
+            "python_parse_ms": 962.69,
+            "graph_build_ms": 339.68,
+            "initial_metrics_ms": 0.92,
+            "python_analyze_rpc_ms": 1330.27,
+            "persistence_ms": 14.97
+          }
+        },
+        {
+          "dataset_id": "scale-medium",
+          "tier": "Medium",
+          "seed": 2026,
+          "trial": 2,
+          "file_count": 100,
+          "node_count": 462,
+          "edge_count": 740,
+          "cycle_count": 10,
+          "upload_ms": 1051.01,
+          "graph_ms": 19.96,
+          "metrics_ms": 15.04,
+          "cycles_ms": 226.23,
+          "impact_ms": 221.76,
+          "report_ms": 12.67,
+          "jvm_peak_rss_mb": 193.24,
+          "python_peak_rss_mb": 80.63,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 229.1,
+            "python_parse_ms": 240.72,
+            "graph_build_ms": 376.83,
+            "initial_metrics_ms": 1.07,
+            "python_analyze_rpc_ms": 658.08,
+            "persistence_ms": 12.79
+          }
+        },
+        {
+          "dataset_id": "scale-medium",
+          "tier": "Medium",
+          "seed": 2026,
+          "trial": 3,
+          "file_count": 100,
+          "node_count": 462,
+          "edge_count": 740,
+          "cycle_count": 10,
+          "upload_ms": 913.49,
+          "graph_ms": 15.24,
+          "metrics_ms": 13.28,
+          "cycles_ms": 202.12,
+          "impact_ms": 229.59,
+          "report_ms": 21.11,
+          "jvm_peak_rss_mb": 203.78,
+          "python_peak_rss_mb": 80.73,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 175.26,
+            "python_parse_ms": 193.61,
+            "graph_build_ms": 339.93,
+            "initial_metrics_ms": 0.97,
+            "python_analyze_rpc_ms": 563.45,
+            "persistence_ms": 10.56
+          }
+        }
+      ]
+    },
+    {
+      "tier": "Larger",
+      "seed": 2026,
+      "purpose": "scalability-only",
+      "origin": "Project-owned synthetic scaling generator",
+      "license": "Project-owned / Internal",
+      "manifest_sha256": "b467867d8c12a52927334c5696009cc4533c2983b17911d60c94de86bdbb3a23",
+      "trials": 3,
+      "failures": 0,
+      "failure_rate_pct": 0.0,
+      "java_files": 150,
+      "python_files": 150,
+      "total_files": 300,
+      "total_loc": 4254,
+      "zip_kb": 102.51,
+      "uncompressed_kb": 101.69,
+      "nodes": 1382,
+      "edges": 2230,
+      "cycles": 30,
+      "upload_mean_ms": 3517.7,
+      "upload_min_ms": 2829.18,
+      "upload_max_ms": 4805.62,
+      "graph_mean_ms": 28.74,
+      "metrics_mean_ms": 8.53,
+      "cycles_mean_ms": 565.24,
+      "impact_mean_ms": 540.47,
+      "report_mean_ms": 37.81,
+      "query_stats_ms": {
+        "graph": {
+          "mean": 28.74,
+          "min": 26.29,
+          "max": 32.49
+        },
+        "metrics": {
+          "mean": 8.53,
+          "min": 7.71,
+          "max": 9.59
+        },
+        "cycles": {
+          "mean": 565.24,
+          "min": 539.39,
+          "max": 596.04
+        },
+        "impact": {
+          "mean": 540.47,
+          "min": 531.35,
+          "max": 554.13
+        },
+        "report": {
+          "mean": 37.81,
+          "min": 31.68,
+          "max": 45.94
+        }
+      },
+      "stage_timings_ms": {
+        "java_parse_ms": {
+          "mean": 517.7,
+          "min": 437.36,
+          "max": 653.56
+        },
+        "python_parse_ms": {
+          "mean": 1473.95,
+          "min": 752.81,
+          "max": 2778.35
+        },
+        "graph_build_ms": {
+          "mean": 963.18,
+          "min": 948.12,
+          "max": 985.87
+        },
+        "initial_metrics_ms": {
+          "mean": 4.12,
+          "min": 3.61,
+          "max": 4.44
+        },
+        "python_analyze_rpc_ms": {
+          "mean": 2507.55,
+          "min": 1786.26,
+          "max": 3782.18
+        },
+        "persistence_ms": {
+          "mean": 32.34,
+          "min": 29.79,
+          "max": 36.73
+        }
+      },
+      "java_peak_rss_mb": 285.06,
+      "python_peak_rss_mb": 91.25,
+      "combined_peak_rss_mb": 376.31,
+      "timeout_headroom_pct": 83.98,
+      "raw_trials": [
+        {
+          "dataset_id": "scale-larger",
+          "tier": "Larger",
+          "seed": 2026,
+          "trial": 1,
+          "file_count": 300,
+          "node_count": 1382,
+          "edge_count": 2230,
+          "cycle_count": 30,
+          "upload_ms": 4805.62,
+          "graph_ms": 32.49,
+          "metrics_ms": 9.59,
+          "cycles_ms": 560.3,
+          "impact_ms": 531.35,
+          "report_ms": 45.94,
+          "jvm_peak_rss_mb": 222.12,
+          "python_peak_rss_mb": 91.25,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 462.19,
+            "python_parse_ms": 2778.35,
+            "graph_build_ms": 948.12,
+            "initial_metrics_ms": 4.44,
+            "python_analyze_rpc_ms": 3782.18,
+            "persistence_ms": 36.73
+          }
+        },
+        {
+          "dataset_id": "scale-larger",
+          "tier": "Larger",
+          "seed": 2026,
+          "trial": 2,
+          "file_count": 300,
+          "node_count": 1382,
+          "edge_count": 2230,
+          "cycle_count": 30,
+          "upload_ms": 2829.18,
+          "graph_ms": 26.29,
+          "metrics_ms": 8.29,
+          "cycles_ms": 539.39,
+          "impact_ms": 554.13,
+          "report_ms": 35.81,
+          "jvm_peak_rss_mb": 231.33,
+          "python_peak_rss_mb": 91.25,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 437.36,
+            "python_parse_ms": 890.7,
+            "graph_build_ms": 985.87,
+            "initial_metrics_ms": 3.61,
+            "python_analyze_rpc_ms": 1954.2,
+            "persistence_ms": 29.79
+          }
+        },
+        {
+          "dataset_id": "scale-larger",
+          "tier": "Larger",
+          "seed": 2026,
+          "trial": 3,
+          "file_count": 300,
+          "node_count": 1382,
+          "edge_count": 2230,
+          "cycle_count": 30,
+          "upload_ms": 2918.3,
+          "graph_ms": 27.44,
+          "metrics_ms": 7.71,
+          "cycles_ms": 596.04,
+          "impact_ms": 535.94,
+          "report_ms": 31.68,
+          "jvm_peak_rss_mb": 285.06,
+          "python_peak_rss_mb": 91.25,
+          "status": "SUCCESS",
+          "error": null,
+          "stage_timings": {
+            "measurement_method": "direct_structured_log_timing",
+            "estimated_fields": [],
+            "java_parse_ms": 653.56,
+            "python_parse_ms": 752.81,
+            "graph_build_ms": 955.54,
+            "initial_metrics_ms": 4.32,
+            "python_analyze_rpc_ms": 1786.26,
+            "persistence_ms": 30.51
+          }
+        }
+      ]
+    }
+  ],
+  "raw_trials": [
+    {
+      "dataset_id": "scale-small",
+      "tier": "Small",
+      "seed": 2026,
+      "trial": 1,
+      "file_count": 20,
+      "node_count": 94,
+      "edge_count": 144,
+      "cycle_count": 2,
+      "upload_ms": 379.48,
+      "graph_ms": 16.6,
+      "metrics_ms": 21.24,
+      "cycles_ms": 73.81,
+      "impact_ms": 72.0,
+      "report_ms": 7.31,
+      "jvm_peak_rss_mb": 185.29,
+      "python_peak_rss_mb": 75.95,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 56.63,
+        "python_parse_ms": 146.18,
+        "graph_build_ms": 100.05,
+        "initial_metrics_ms": 0.27,
+        "python_analyze_rpc_ms": 256.21,
+        "persistence_ms": 5.93
+      }
+    },
+    {
+      "dataset_id": "scale-small",
+      "tier": "Small",
+      "seed": 2026,
+      "trial": 2,
+      "file_count": 20,
+      "node_count": 94,
+      "edge_count": 144,
+      "cycle_count": 2,
+      "upload_ms": 317.23,
+      "graph_ms": 14.5,
+      "metrics_ms": 14.32,
+      "cycles_ms": 68.62,
+      "impact_ms": 68.7,
+      "report_ms": 15.52,
+      "jvm_peak_rss_mb": 185.64,
+      "python_peak_rss_mb": 76.0,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 55.34,
+        "python_parse_ms": 56.18,
+        "graph_build_ms": 111.02,
+        "initial_metrics_ms": 0.23,
+        "python_analyze_rpc_ms": 182.47,
+        "persistence_ms": 5.47
+      }
+    },
+    {
+      "dataset_id": "scale-small",
+      "tier": "Small",
+      "seed": 2026,
+      "trial": 3,
+      "file_count": 20,
+      "node_count": 94,
+      "edge_count": 144,
+      "cycle_count": 2,
+      "upload_ms": 318.8,
+      "graph_ms": 5.24,
+      "metrics_ms": 4.04,
+      "cycles_ms": 69.01,
+      "impact_ms": 67.87,
+      "report_ms": 14.66,
+      "jvm_peak_rss_mb": 185.64,
+      "python_peak_rss_mb": 76.0,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 72.6,
+        "python_parse_ms": 50.22,
+        "graph_build_ms": 99.03,
+        "initial_metrics_ms": 0.3,
+        "python_analyze_rpc_ms": 161.65,
+        "persistence_ms": 5.22
+      }
+    },
+    {
+      "dataset_id": "scale-medium",
+      "tier": "Medium",
+      "seed": 2026,
+      "trial": 1,
+      "file_count": 100,
+      "node_count": 462,
+      "edge_count": 740,
+      "cycle_count": 10,
+      "upload_ms": 1889.61,
+      "graph_ms": 20.3,
+      "metrics_ms": 13.73,
+      "cycles_ms": 203.44,
+      "impact_ms": 204.2,
+      "report_ms": 21.07,
+      "jvm_peak_rss_mb": 187.42,
+      "python_peak_rss_mb": 80.28,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 323.12,
+        "python_parse_ms": 962.69,
+        "graph_build_ms": 339.68,
+        "initial_metrics_ms": 0.92,
+        "python_analyze_rpc_ms": 1330.27,
+        "persistence_ms": 14.97
+      }
+    },
+    {
+      "dataset_id": "scale-medium",
+      "tier": "Medium",
+      "seed": 2026,
+      "trial": 2,
+      "file_count": 100,
+      "node_count": 462,
+      "edge_count": 740,
+      "cycle_count": 10,
+      "upload_ms": 1051.01,
+      "graph_ms": 19.96,
+      "metrics_ms": 15.04,
+      "cycles_ms": 226.23,
+      "impact_ms": 221.76,
+      "report_ms": 12.67,
+      "jvm_peak_rss_mb": 193.24,
+      "python_peak_rss_mb": 80.63,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 229.1,
+        "python_parse_ms": 240.72,
+        "graph_build_ms": 376.83,
+        "initial_metrics_ms": 1.07,
+        "python_analyze_rpc_ms": 658.08,
+        "persistence_ms": 12.79
+      }
+    },
+    {
+      "dataset_id": "scale-medium",
+      "tier": "Medium",
+      "seed": 2026,
+      "trial": 3,
+      "file_count": 100,
+      "node_count": 462,
+      "edge_count": 740,
+      "cycle_count": 10,
+      "upload_ms": 913.49,
+      "graph_ms": 15.24,
+      "metrics_ms": 13.28,
+      "cycles_ms": 202.12,
+      "impact_ms": 229.59,
+      "report_ms": 21.11,
+      "jvm_peak_rss_mb": 203.78,
+      "python_peak_rss_mb": 80.73,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 175.26,
+        "python_parse_ms": 193.61,
+        "graph_build_ms": 339.93,
+        "initial_metrics_ms": 0.97,
+        "python_analyze_rpc_ms": 563.45,
+        "persistence_ms": 10.56
+      }
+    },
+    {
+      "dataset_id": "scale-larger",
+      "tier": "Larger",
+      "seed": 2026,
+      "trial": 1,
+      "file_count": 300,
+      "node_count": 1382,
+      "edge_count": 2230,
+      "cycle_count": 30,
+      "upload_ms": 4805.62,
+      "graph_ms": 32.49,
+      "metrics_ms": 9.59,
+      "cycles_ms": 560.3,
+      "impact_ms": 531.35,
+      "report_ms": 45.94,
+      "jvm_peak_rss_mb": 222.12,
+      "python_peak_rss_mb": 91.25,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 462.19,
+        "python_parse_ms": 2778.35,
+        "graph_build_ms": 948.12,
+        "initial_metrics_ms": 4.44,
+        "python_analyze_rpc_ms": 3782.18,
+        "persistence_ms": 36.73
+      }
+    },
+    {
+      "dataset_id": "scale-larger",
+      "tier": "Larger",
+      "seed": 2026,
+      "trial": 2,
+      "file_count": 300,
+      "node_count": 1382,
+      "edge_count": 2230,
+      "cycle_count": 30,
+      "upload_ms": 2829.18,
+      "graph_ms": 26.29,
+      "metrics_ms": 8.29,
+      "cycles_ms": 539.39,
+      "impact_ms": 554.13,
+      "report_ms": 35.81,
+      "jvm_peak_rss_mb": 231.33,
+      "python_peak_rss_mb": 91.25,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 437.36,
+        "python_parse_ms": 890.7,
+        "graph_build_ms": 985.87,
+        "initial_metrics_ms": 3.61,
+        "python_analyze_rpc_ms": 1954.2,
+        "persistence_ms": 29.79
+      }
+    },
+    {
+      "dataset_id": "scale-larger",
+      "tier": "Larger",
+      "seed": 2026,
+      "trial": 3,
+      "file_count": 300,
+      "node_count": 1382,
+      "edge_count": 2230,
+      "cycle_count": 30,
+      "upload_ms": 2918.3,
+      "graph_ms": 27.44,
+      "metrics_ms": 7.71,
+      "cycles_ms": 596.04,
+      "impact_ms": 535.94,
+      "report_ms": 31.68,
+      "jvm_peak_rss_mb": 285.06,
+      "python_peak_rss_mb": 91.25,
+      "status": "SUCCESS",
+      "error": null,
+      "stage_timings": {
+        "measurement_method": "direct_structured_log_timing",
+        "estimated_fields": [],
+        "java_parse_ms": 653.56,
+        "python_parse_ms": 752.81,
+        "graph_build_ms": 955.54,
+        "initial_metrics_ms": 4.32,
+        "python_analyze_rpc_ms": 1786.26,
+        "persistence_ms": 30.51
+      }
+    }
+  ],
+  "usability": {
+    "status": "Pending live participant session (0 trials conducted; no synthetic participant scores fabricated)"
+  }
+}

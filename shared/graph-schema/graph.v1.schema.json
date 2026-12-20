@@ -1,0 +1,267 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeatlas.local/schemas/graph.v1.schema.json",
+  "title": "CodeAtlas Shared Dependency Graph Schema v1",
+  "description": "Canonical cross-language static dependency graph contract shared between JavaParser, Python AST, NetworkX graph analytics, Spring Boot persistence, and the React/Cytoscape.js frontend.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project_id",
+    "project_metadata",
+    "nodes",
+    "edges"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.\\d+\\.\\d+$",
+      "description": "Semantic version of the shared graph schema (1.x.y). Current canonical version is 1.0.0."
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*$",
+      "description": "Stable identifier for the analyzed project or sample fixture."
+    },
+    "project_metadata": {
+      "$ref": "#/$defs/ProjectMetadata"
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "description": "List of extracted code entities with deterministic IDs and source locations.",
+      "items": {
+        "$ref": "#/$defs/GraphNode"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "description": "List of typed directed relationships between nodes with source evidence.",
+      "items": {
+        "$ref": "#/$defs/GraphEdge"
+      }
+    }
+  },
+  "$defs": {
+    "NodeKind": {
+      "type": "string",
+      "enum": [
+        "project",
+        "package",
+        "module",
+        "file",
+        "class",
+        "interface",
+        "function",
+        "method"
+      ]
+    },
+    "EdgeKind": {
+      "type": "string",
+      "enum": [
+        "imports",
+        "contains",
+        "inherits",
+        "implements",
+        "calls",
+        "depends_on"
+      ]
+    },
+    "Language": {
+      "type": "string",
+      "enum": [
+        "java",
+        "python",
+        "system"
+      ]
+    },
+    "Confidence": {
+      "type": "string",
+      "enum": [
+        "static",
+        "inferred_local",
+        "unresolved_external"
+      ]
+    },
+    "RelativePosixPath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$)).+$",
+      "description": "Normalized relative POSIX file path from repository root (no leading slash, backslashes, or '..' segments)."
+    },
+    "ProjectMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "languages"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "languages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": ["java", "python"]
+          }
+        },
+        "source_type": {
+          "type": "string",
+          "enum": ["zip", "fixture"]
+        },
+        "file_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "GraphNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "language",
+        "file_path",
+        "start_line",
+        "end_line"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^\\s].*$",
+          "description": "Deterministic identifier stable within an analysis run."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "$ref": "#/$defs/NodeKind"
+        },
+        "language": {
+          "$ref": "#/$defs/Language"
+        },
+        "file_path": {
+          "oneOf": [
+            { "$ref": "#/$defs/RelativePosixPath" },
+            { "type": "null" }
+          ]
+        },
+        "start_line": {
+          "oneOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "end_line": {
+          "oneOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "qualified_name": { "type": "string" },
+            "package_or_module": { "type": "string" },
+            "visibility": { "type": "string" },
+            "is_external": { "type": "boolean" }
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": ["module", "file", "class", "interface", "function", "method"]
+          }
+        },
+        "required": ["kind"]
+      },
+      "then": {
+        "properties": {
+          "file_path": { "$ref": "#/$defs/RelativePosixPath" },
+          "start_line": { "type": "integer", "minimum": 1 },
+          "end_line": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "GraphEdge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "target",
+        "kind",
+        "evidence_file",
+        "evidence_line",
+        "confidence"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "$ref": "#/$defs/EdgeKind"
+        },
+        "evidence_file": {
+          "oneOf": [
+            { "$ref": "#/$defs/RelativePosixPath" },
+            { "type": "null" }
+          ]
+        },
+        "evidence_line": {
+          "oneOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/Confidence"
+        },
+        "derived_from": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/EdgeKind"
+          },
+          "description": "Optional provenance list for aggregated depends_on edges."
+        }
+      },
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": ["imports", "inherits", "implements", "calls"]
+          }
+        },
+        "required": ["kind"]
+      },
+      "then": {
+        "properties": {
+          "evidence_file": { "$ref": "#/$defs/RelativePosixPath" },
+          "evidence_line": { "type": "integer", "minimum": 1 }
+        }
+      }
+    }
+  }
+}

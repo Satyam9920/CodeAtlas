@@ -1,0 +1,33 @@
+:root {
+  /* Core Surfaces */
+  --ca-bg-midnight: #101522;
+  --ca-bg-navy: #192235;
+  --ca-bg-surface: #1f2a3f;
+  --ca-border-slate: #29364b;
+
+  /* Brand & Data Accents */
+  --ca-accent-blue: #528bff;
+  --ca-accent-violet: #9878ff;
+  --ca-accent-cyan: #54d6d0;
+
+  /* Text */
+  --ca-text-primary: #e9edf5;
+  --ca-text-muted: #8793a8;
+
+  /* Status */
+  --ca-status-warning: #f2b45c;
+  --ca-status-critical: #e55353;
+
+  /* Typography */
+  --ca-font-display: 'Space Grotesk', system-ui, sans-serif;
+  --ca-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --ca-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Radii */
+  --ca-sidebar-width: 15.5rem;
+  --ca-sidebar-collapsed-width: 4.5rem;
+  --ca-header-height: 3.5rem;
+  --ca-radius-sm: 0.375rem;
+  --ca-radius-md: 0.5rem;
+  --ca-radius-lg: 0.625rem;
+}

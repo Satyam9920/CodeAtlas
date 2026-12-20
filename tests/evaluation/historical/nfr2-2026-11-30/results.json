@@ -1,0 +1,1776 @@
+{
+  "host_environment": {
+    "timestamp_utc": "2026-11-30T19:30:21.139072+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu_logical_cores": 12,
+    "ram_total_gb": 7.71,
+    "java_version": "java version \"23\" 2024-09-17",
+    "python_version": "3.14.10",
+    "fastapi_version": "0.165.0",
+    "networkx_version": "3.7",
+    "python_service_timeout_ms": 30000
+  },
+  "external_oss_status": "Skipped offline/unpinned external GitHub downloads; evaluated 3 controlled sample fixtures + 4 committed multi-file Java/Python benchmarks + 3 deterministic multi-tier scaling suites.",
+  "analysis_success": {
+    "benchmark_repos_attempted": 7,
+    "benchmark_repos_succeeded": 7,
+    "benchmark_success_rate_pct": 100.0,
+    "scaling_trials_attempted": 9,
+    "scaling_trials_succeeded": 9,
+    "scaling_success_rate_pct": 100.0,
+    "overall_runs_attempted": 16,
+    "overall_runs_succeeded": 16,
+    "overall_success_rate_pct": 100.0
+  },
+  "repository_inventory": [
+    {
+      "dataset_id": "java-sample-mini",
+      "group": "java",
+      "source_dir": "sample-repositories/java-sample-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\java-sample-mini.zip",
+        "zip_bytes": 1770,
+        "uncompressed_bytes": 1782,
+        "java_files": 5,
+        "python_files": 0,
+        "total_files": 5,
+        "total_loc": 78
+      },
+      "analysis_ms": 458.05,
+      "nodes": 26,
+      "edges": 41,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 4,
+        "file": 5,
+        "class": 4,
+        "method": 11,
+        "interface": 1
+      },
+      "edge_counts_by_kind": {
+        "contains": 25,
+        "imports": 4,
+        "calls": 5,
+        "implements": 1,
+        "inherits": 1,
+        "depends_on": 5
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    },
+    {
+      "dataset_id": "java17-orders-bench",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\java17-orders-bench.zip",
+        "zip_bytes": 2569,
+        "uncompressed_bytes": 1812,
+        "java_files": 8,
+        "python_files": 0,
+        "total_files": 8,
+        "total_loc": 78
+      },
+      "analysis_ms": 156.36,
+      "nodes": 28,
+      "edges": 44,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 2,
+        "file": 8,
+        "interface": 2,
+        "method": 9,
+        "class": 6
+      },
+      "edge_counts_by_kind": {
+        "contains": 27,
+        "implements": 2,
+        "imports": 5,
+        "calls": 3,
+        "depends_on": 7
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    },
+    {
+      "dataset_id": "python-sample-mini",
+      "group": "python",
+      "source_dir": "sample-repositories/python-sample-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\python-sample-mini.zip",
+        "zip_bytes": 1118,
+        "uncompressed_bytes": 1022,
+        "java_files": 0,
+        "python_files": 5,
+        "total_files": 5,
+        "total_loc": 40
+      },
+      "analysis_ms": 110.7,
+      "nodes": 22,
+      "edges": 35,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 1,
+        "file": 5,
+        "module": 5,
+        "function": 4,
+        "class": 2,
+        "method": 4
+      },
+      "edge_counts_by_kind": {
+        "contains": 21,
+        "imports": 4,
+        "calls": 5,
+        "inherits": 1,
+        "depends_on": 4
+      },
+      "warnings_total": 2,
+      "warnings_by_code": {
+        "UNRESOLVED_CALL": 2
+      },
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    },
+    {
+      "dataset_id": "python-pep420-bench",
+      "group": "python",
+      "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\python-pep420-bench.zip",
+        "zip_bytes": 1298,
+        "uncompressed_bytes": 905,
+        "java_files": 0,
+        "python_files": 5,
+        "total_files": 5,
+        "total_loc": 30
+      },
+      "analysis_ms": 117.39,
+      "nodes": 22,
+      "edges": 30,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 3,
+        "file": 5,
+        "module": 5,
+        "function": 4,
+        "class": 2,
+        "method": 2
+      },
+      "edge_counts_by_kind": {
+        "contains": 21,
+        "imports": 3,
+        "inherits": 1,
+        "calls": 2,
+        "depends_on": 3
+      },
+      "warnings_total": 1,
+      "warnings_by_code": {
+        "UNRESOLVED_CALL": 1
+      },
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    },
+    {
+      "dataset_id": "mixed-polyglot-mini",
+      "group": "mixed",
+      "source_dir": "sample-repositories/mixed-polyglot-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\mixed-polyglot-mini.zip",
+        "zip_bytes": 2086,
+        "uncompressed_bytes": 1759,
+        "java_files": 3,
+        "python_files": 4,
+        "total_files": 7,
+        "total_loc": 76
+      },
+      "analysis_ms": 165.74,
+      "nodes": 32,
+      "edges": 50,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 3,
+        "file": 7,
+        "class": 5,
+        "method": 10,
+        "module": 4,
+        "function": 2
+      },
+      "edge_counts_by_kind": {
+        "contains": 31,
+        "calls": 7,
+        "imports": 4,
+        "inherits": 2,
+        "depends_on": 6
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    },
+    {
+      "dataset_id": "acyclic-dag-mini",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/acyclic-dag-mini",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\cycle_0.zip",
+        "zip_bytes": 980,
+        "uncompressed_bytes": 622,
+        "java_files": 4,
+        "python_files": 0,
+        "total_files": 4,
+        "total_loc": 32
+      },
+      "analysis_ms": 104.07,
+      "nodes": 14,
+      "edges": 21,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 1,
+        "file": 4,
+        "class": 4,
+        "method": 4
+      },
+      "edge_counts_by_kind": {
+        "contains": 13,
+        "calls": 4,
+        "depends_on": 4
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    },
+    {
+      "dataset_id": "cycle-suite-bench",
+      "group": "java",
+      "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
+      "status": "COMPLETED",
+      "files": {
+        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\cycle_4.zip",
+        "zip_bytes": 1194,
+        "uncompressed_bytes": 791,
+        "java_files": 5,
+        "python_files": 0,
+        "total_files": 5,
+        "total_loc": 42
+      },
+      "analysis_ms": 111.73,
+      "nodes": 18,
+      "edges": 27,
+      "node_counts_by_kind": {
+        "project": 1,
+        "package": 2,
+        "file": 5,
+        "class": 5,
+        "method": 5
+      },
+      "edge_counts_by_kind": {
+        "contains": 17,
+        "calls": 5,
+        "depends_on": 5
+      },
+      "warnings_total": 0,
+      "warnings_by_code": {},
+      "external_imports": 0,
+      "unresolved_imports": 0,
+      "internal_import_resolution_coverage_pct": 100.0
+    }
+  ],
+  "extraction": {
+    "summary_by_language_edge": [
+      {
+        "group": "java",
+        "edge_kind": "calls",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "java",
+        "edge_kind": "depends_on",
+        "tp": 11,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1": 0.9167
+      },
+      {
+        "group": "java",
+        "edge_kind": "imports",
+        "tp": 8,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8889
+      },
+      {
+        "group": "java",
+        "edge_kind": "inherits_implements",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "calls",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "depends_on",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "imports",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "mixed",
+        "edge_kind": "inherits_implements",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "group": "python",
+        "edge_kind": "calls",
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333
+      },
+      {
+        "group": "python",
+        "edge_kind": "depends_on",
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571
+      },
+      {
+        "group": "python",
+        "edge_kind": "imports",
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571
+      },
+      {
+        "group": "python",
+        "edge_kind": "inherits_implements",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ],
+    "per_dataset": [
+      {
+        "dataset_id": "java-sample-mini",
+        "group": "java",
+        "project_id": "proj_d90b2c3921aa",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\java-sample-mini.zip",
+          "zip_bytes": 1770,
+          "uncompressed_bytes": 1782,
+          "java_files": 5,
+          "python_files": 0,
+          "total_files": 5,
+          "total_loc": 78
+        },
+        "analysis_ms": 458.05,
+        "nodes_extracted": 26,
+        "edges_extracted": 41,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "inherits_implements": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          }
+        }
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "group": "java",
+        "project_id": "proj_ffe532bb7b54",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\java17-orders-bench.zip",
+          "zip_bytes": 2569,
+          "uncompressed_bytes": 1812,
+          "java_files": 8,
+          "python_files": 0,
+          "total_files": 8,
+          "total_loc": 78
+        },
+        "analysis_ms": 156.36,
+        "nodes_extracted": 28,
+        "edges_extracted": 44,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "fp_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/UnusedHelper.java::UnusedHelper"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/LateFeeRule.java::LateFeeRule"
+              ]
+            ]
+          },
+          "inherits_implements": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8571,
+            "recall": 0.8571,
+            "f1": 0.8571,
+            "fp_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/UnusedHelper.java"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/main/java/com/bench/service/CheckoutService.java",
+                "src/main/java/com/bench/service/LateFeeRule.java"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "group": "python",
+        "project_id": "proj_60caca0b3cbb",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\python-sample-mini.zip",
+          "zip_bytes": 1118,
+          "uncompressed_bytes": 1022,
+          "java_files": 0,
+          "python_files": 5,
+          "total_files": 5,
+          "total_loc": 40
+        },
+        "analysis_ms": 110.7,
+        "nodes_extracted": 22,
+        "edges_extracted": 35,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "inherits_implements": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          }
+        }
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "group": "python",
+        "project_id": "proj_ab1699d8db35",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\python-pep420-bench.zip",
+          "zip_bytes": 1298,
+          "uncompressed_bytes": 905,
+          "java_files": 0,
+          "python_files": 5,
+          "total_files": 5,
+          "total_loc": 30
+        },
+        "analysis_ms": 117.39,
+        "nodes_extracted": 22,
+        "edges_extracted": 30,
+        "scores": {
+          "imports": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "fp_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/audit_stub.py"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/dynamic_plugin.py"
+              ]
+            ]
+          },
+          "inherits_implements": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "fp_items": [],
+            "fn_items": [
+              [
+                "src/shop/orders/runner.py::process_order",
+                "src/shop/orders/pricing.py::DiscountRule.compute_total"
+              ]
+            ]
+          },
+          "depends_on": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "fp_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/audit_stub.py"
+              ]
+            ],
+            "fn_items": [
+              [
+                "src/shop/orders/runner.py",
+                "src/shop/common/dynamic_plugin.py"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "group": "mixed",
+        "project_id": "proj_883d33bead3d",
+        "status": "COMPLETED",
+        "files": {
+          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-17396\\zips\\mixed-polyglot-mini.zip",
+          "zip_bytes": 2086,
+          "uncompressed_bytes": 1759,
+          "java_files": 3,
+          "python_files": 4,
+          "total_files": 7,
+          "total_loc": 76
+        },
+        "analysis_ms": 165.74,
+        "nodes_extracted": 32,
+        "edges_extracted": 50,
+        "scores": {
+          "imports": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "inherits_implements": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "calls": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          },
+          "depends_on": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fp_items": [],
+            "fn_items": []
+          }
+        }
+      }
+    ]
+  },
+  "cycle_detection": {
+    "cases": [
+      {
+        "case_id": "acyclic-diamond-dag",
+        "edge_kind": "depends_on",
+        "expected_count": 0,
+        "detected_count": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": []
+      },
+      {
+        "case_id": "java-2node-mutual-cycle",
+        "edge_kind": "depends_on",
+        "expected_count": 1,
+        "detected_count": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "src/main/java/com/example/billing/BillingService.java",
+            "src/main/java/com/example/service/OrderService.java",
+            "src/main/java/com/example/billing/BillingService.java"
+          ]
+        ]
+      },
+      {
+        "case_id": "python-2node-mutual-cycle",
+        "edge_kind": "depends_on",
+        "expected_count": 1,
+        "detected_count": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "app/audit.py",
+            "app/auth.py",
+            "app/audit.py"
+          ]
+        ]
+      },
+      {
+        "case_id": "mixed-multi-scc-cycles",
+        "edge_kind": "depends_on",
+        "expected_count": 2,
+        "detected_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "java-gateway/com/polyglot/service/MetricsHelper.java",
+            "java-gateway/com/polyglot/service/TaskRouter.java",
+            "java-gateway/com/polyglot/service/MetricsHelper.java"
+          ],
+          [
+            "py-worker/worker/notifier.py",
+            "py-worker/worker/task_runner.py",
+            "py-worker/worker/notifier.py"
+          ]
+        ]
+      },
+      {
+        "case_id": "java-3node-transitive-file-cycles",
+        "edge_kind": "depends_on",
+        "expected_count": 2,
+        "detected_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "src/com/calls/Ping.java",
+            "src/com/calls/Pong.java",
+            "src/com/calls/Ping.java"
+          ],
+          [
+            "src/com/cycles/StepA.java",
+            "src/com/cycles/StepB.java",
+            "src/com/cycles/StepC.java",
+            "src/com/cycles/StepA.java"
+          ]
+        ]
+      },
+      {
+        "case_id": "java-symbol-level-call-cycles",
+        "edge_kind": "calls",
+        "expected_count": 2,
+        "detected_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sample_paths": [
+          [
+            "src/com/calls/Ping.java::Ping.ping(1)",
+            "src/com/calls/Pong.java::Pong.pong(1)",
+            "src/com/calls/Ping.java::Ping.ping(1)"
+          ],
+          [
+            "src/com/cycles/StepA.java::StepA.run(0)",
+            "src/com/cycles/StepB.java::StepB.next(0)",
+            "src/com/cycles/StepC.java::StepC.finish(0)",
+            "src/com/cycles/StepA.java::StepA.run(0)"
+          ]
+        ]
+      }
+    ],
+    "aggregate": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "change_impact": {
+    "cases": [
+      {
+        "case_id": "java-identifiable-hop1",
+        "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+        "max_hops": 1,
+        "expected_count": 1,
+        "predicted_count": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "notes": "Direct 1-hop interface implementer."
+      },
+      {
+        "case_id": "java-identifiable-hop2",
+        "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+        "max_hops": 2,
+        "expected_count": 2,
+        "predicted_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "notes": "2-hop transitive dependents across BaseEntity inheritance."
+      },
+      {
+        "case_id": "java-identifiable-hop3",
+        "target_node_id": "src/main/java/com/example/core/Identifiable.java",
+        "max_hops": 3,
+        "expected_count": 4,
+        "predicted_count": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "notes": "Full 3-hop reverse blast radius on java-sample-mini."
+      },
+      {
+        "case_id": "python-models-hop2",
+        "target_node_id": "app/models.py",
+        "max_hops": 2,
+        "expected_count": 3,
+        "predicted_count": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "notes": "2-hop Python reverse impact through relative import and cycle edge."
+      },
+      {
+        "case_id": "mixed-basetask-hop6",
+        "target_node_id": "java-gateway/com/polyglot/model/BaseTask.java",
+        "max_hops": 6,
+        "expected_count": 2,
+        "predicted_count": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_items": [],
+        "fn_items": [],
+        "notes": "Intra-Java impact reaches 2 dependents within 6 hops; cross-language IPC/queue links between Java gateway and Python worker are intentionally out of static AST scope."
+      },
+      {
+        "case_id": "java17-reflection-boundary-hop3",
+        "target_node_id": "src/main/java/com/bench/service/LateFeeRule.java",
+        "max_hops": 3,
+        "expected_count": 1,
+        "predicted_count": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_items": [],
+        "fn_items": [
+          "src/main/java/com/bench/service/CheckoutService.java"
+        ],
+        "notes": "Honest FN: CheckoutService loads LateFeeRule via Class.forName(\"com.bench.service.LateFeeRule\"), which static analysis does not predict."
+      },
+      {
+        "case_id": "python-pep420-unused-import-fp-hop3",
+        "target_node_id": "src/shop/common/audit_stub.py",
+        "max_hops": 3,
+        "expected_count": 0,
+        "predicted_count": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_items": [
+          "src/shop/orders/runner.py"
+        ],
+        "fn_items": [],
+        "notes": "Honest conservative FP: runner.py imports audit_stub without runtime invocation, so static reverse-BFS predicts runner.py as potentially impacted."
+      },
+      {
+        "case_id": "python-pep420-importlib-fn-hop3",
+        "target_node_id": "src/shop/common/dynamic_plugin.py",
+        "max_hops": 3,
+        "expected_count": 1,
+        "predicted_count": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_items": [],
+        "fn_items": [
+          "src/shop/orders/runner.py"
+        ],
+        "notes": "Honest FN: runner.py loads dynamic_plugin via importlib.import_module(\"shop.common.dynamic_plugin\")."
+      }
+    ],
+    "aggregate": {
+      "tp": 12,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9231,
+      "recall": 0.8571,
+      "f1": 0.8889
+    }
+  },
+  "structural_metrics": {
+    "checks_passed": 35,
+    "checks_total": 35,
+    "pass_rate_pct": 100.0,
+    "aggregate_by_edge_kind": {
+      "depends_on": {
+        "evaluated_nodes": 39,
+        "directed_edges": 34,
+        "cycles": 6
+      },
+      "imports": {
+        "evaluated_nodes": 110,
+        "directed_edges": 20,
+        "cycles": 0
+      },
+      "calls": {
+        "evaluated_nodes": 55,
+        "directed_edges": 31,
+        "cycles": 2
+      },
+      "inherits": {
+        "evaluated_nodes": 31,
+        "directed_edges": 5,
+        "cycles": 0
+      },
+      "implements": {
+        "evaluated_nodes": 31,
+        "directed_edges": 3,
+        "cycles": 0
+      }
+    },
+    "checks": [
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 9.04,
+        "evaluated_nodes": 5,
+        "directed_edges": 5,
+        "cycle_count": 1,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 36.25,
+        "evaluated_nodes": 14,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 48.95,
+        "evaluated_nodes": 11,
+        "directed_edges": 5,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 44.47,
+        "evaluated_nodes": 5,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java-sample-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 52.41,
+        "evaluated_nodes": 5,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 15.48,
+        "evaluated_nodes": 8,
+        "directed_edges": 7,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 5,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 50.15,
+        "evaluated_nodes": 18,
+        "directed_edges": 5,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 5,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 35.78,
+        "evaluated_nodes": 9,
+        "directed_edges": 3,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 3,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 49.11,
+        "evaluated_nodes": 8,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 44.28,
+        "evaluated_nodes": 8,
+        "directed_edges": 2,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 15.34,
+        "evaluated_nodes": 5,
+        "directed_edges": 4,
+        "cycle_count": 1,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 42.71,
+        "evaluated_nodes": 17,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 54.84,
+        "evaluated_nodes": 8,
+        "directed_edges": 5,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 41.53,
+        "evaluated_nodes": 2,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 33.87,
+        "evaluated_nodes": 2,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 6.27,
+        "evaluated_nodes": 5,
+        "directed_edges": 3,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 43.21,
+        "evaluated_nodes": 19,
+        "directed_edges": 3,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 41.33,
+        "evaluated_nodes": 6,
+        "directed_edges": 2,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 41.36,
+        "evaluated_nodes": 2,
+        "directed_edges": 1,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 43.6,
+        "evaluated_nodes": 2,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 14.55,
+        "evaluated_nodes": 7,
+        "directed_edges": 6,
+        "cycle_count": 2,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 64.17,
+        "evaluated_nodes": 21,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 48.71,
+        "evaluated_nodes": 12,
+        "directed_edges": 7,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 56.44,
+        "evaluated_nodes": 5,
+        "directed_edges": 2,
+        "cycle_count": 0,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 54.18,
+        "evaluated_nodes": 5,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 9.95,
+        "evaluated_nodes": 4,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 58.54,
+        "evaluated_nodes": 9,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 43.84,
+        "evaluated_nodes": 4,
+        "directed_edges": 4,
+        "cycle_count": 0,
+        "max_in_degree": 2,
+        "max_out_degree": 2,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 48.06,
+        "evaluated_nodes": 4,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 48.66,
+        "evaluated_nodes": 4,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "depends_on",
+        "http_status": 200,
+        "latency_ms": 14.72,
+        "evaluated_nodes": 5,
+        "directed_edges": 5,
+        "cycle_count": 2,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "imports",
+        "http_status": 200,
+        "latency_ms": 41.32,
+        "evaluated_nodes": 12,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "calls",
+        "http_status": 200,
+        "latency_ms": 30.08,
+        "evaluated_nodes": 5,
+        "directed_edges": 5,
+        "cycle_count": 2,
+        "max_in_degree": 1,
+        "max_out_degree": 1,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "inherits",
+        "http_status": 200,
+        "latency_ms": 34.41,
+        "evaluated_nodes": 5,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "edge_kind": "implements",
+        "http_status": 200,
+        "latency_ms": 54.42,
+        "evaluated_nodes": 5,
+        "directed_edges": 0,
+        "cycle_count": 0,
+        "max_in_degree": 0,
+        "max_out_degree": 0,
+        "granularity_valid": true,
+        "degree_invariant_valid": true,
+        "passed": true
+      }
+    ]
+  },
+  "exports": {
+    "passed_count": 7,
+    "total_count": 7,
+    "pass_rate_pct": 100.0,
+    "cases": [
+      {
+        "dataset_id": "java-sample-mini",
+        "json_status": 200,
+        "json_bytes": 20589,
+        "json_ms": 15.32,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 3884,
+        "csv_ms": 4.62,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 16,
+        "expected_csv_edge_rows": 16,
+        "passed": true
+      },
+      {
+        "dataset_id": "java17-orders-bench",
+        "json_status": 200,
+        "json_bytes": 22113,
+        "json_ms": 6.75,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 4102,
+        "csv_ms": 14.12,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 8,
+        "expected_node_metric_rows": 8,
+        "csv_edge_rows": 17,
+        "expected_csv_edge_rows": 17,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-sample-mini",
+        "json_status": 200,
+        "json_bytes": 11407,
+        "json_ms": 13.79,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1516,
+        "csv_ms": 13.86,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 14,
+        "expected_csv_edge_rows": 14,
+        "passed": true
+      },
+      {
+        "dataset_id": "python-pep420-bench",
+        "json_status": 200,
+        "json_bytes": 12122,
+        "json_ms": 12.89,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1555,
+        "csv_ms": 13.94,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 9,
+        "expected_csv_edge_rows": 9,
+        "passed": true
+      },
+      {
+        "dataset_id": "mixed-polyglot-mini",
+        "json_status": 200,
+        "json_bytes": 22476,
+        "json_ms": 13.66,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 3864,
+        "csv_ms": 20.41,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 7,
+        "expected_node_metric_rows": 7,
+        "csv_edge_rows": 19,
+        "expected_csv_edge_rows": 19,
+        "passed": true
+      },
+      {
+        "dataset_id": "acyclic-dag-mini",
+        "json_status": 200,
+        "json_bytes": 9033,
+        "json_ms": 13.7,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1450,
+        "csv_ms": 13.67,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 4,
+        "expected_node_metric_rows": 4,
+        "csv_edge_rows": 8,
+        "expected_csv_edge_rows": 8,
+        "passed": true
+      },
+      {
+        "dataset_id": "cycle-suite-bench",
+        "json_status": 200,
+        "json_bytes": 11515,
+        "json_ms": 15.73,
+        "json_schema_valid": true,
+        "csv_status": 200,
+        "csv_bytes": 1635,
+        "csv_ms": 15.72,
+        "csv_schema_valid": true,
+        "csv_node_metric_rows": 5,
+        "expected_node_metric_rows": 5,
+        "csv_edge_rows": 10,
+        "expected_csv_edge_rows": 10,
+        "passed": true
+      }
+    ]
+  },
+  "scaling": [
+    {
+      "tier": "Small",
+      "trials": 3,
+      "failures": 0,
+      "failure_rate_pct": 0.0,
+      "java_files": 10,
+      "python_files": 10,
+      "total_files": 20,
+      "total_loc": 257,
+      "zip_kb": 6.06,
+      "uncompressed_kb": 5.7,
+      "nodes": 94,
+      "edges": 144,
+      "cycles": 2,
+      "upload_mean_ms": 249.21,
+      "upload_min_ms": 245.5,
+      "upload_max_ms": 251.22,
+      "graph_mean_ms": 13.57,
+      "metrics_mean_ms": 11.17,
+      "cycles_mean_ms": 66.94,
+      "impact_mean_ms": 60.84,
+      "java_peak_rss_mb": 197.53,
+      "python_peak_rss_mb": 75.84,
+      "combined_peak_rss_mb": 273.37,
+      "timeout_headroom_pct": 99.16
+    },
+    {
+      "tier": "Medium",
+      "trials": 3,
+      "failures": 0,
+      "failure_rate_pct": 0.0,
+      "java_files": 50,
+      "python_files": 50,
+      "total_files": 100,
+      "total_loc": 1313,
+      "zip_kb": 30.79,
+      "uncompressed_kb": 29.62,
+      "nodes": 462,
+      "edges": 740,
+      "cycles": 10,
+      "upload_mean_ms": 839.33,
+      "upload_min_ms": 792.51,
+      "upload_max_ms": 911.48,
+      "graph_mean_ms": 11.66,
+      "metrics_mean_ms": 12.94,
+      "cycles_mean_ms": 189.73,
+      "impact_mean_ms": 182.2,
+      "java_peak_rss_mb": 199.08,
+      "python_peak_rss_mb": 80.44,
+      "combined_peak_rss_mb": 279.52,
+      "timeout_headroom_pct": 96.96
+    },
+    {
+      "tier": "Larger",
+      "trials": 3,
+      "failures": 0,
+      "failure_rate_pct": 0.0,
+      "java_files": 150,
+      "python_files": 150,
+      "total_files": 300,
+      "total_loc": 3953,
+      "zip_kb": 93.29,
+      "uncompressed_kb": 89.86,
+      "nodes": 1382,
+      "edges": 2230,
+      "cycles": 30,
+      "upload_mean_ms": 2222.86,
+      "upload_min_ms": 2048.95,
+      "upload_max_ms": 2505.34,
+      "graph_mean_ms": 23.33,
+      "metrics_mean_ms": 14.7,
+      "cycles_mean_ms": 522.04,
+      "impact_mean_ms": 510.19,
+      "java_peak_rss_mb": 250.18,
+      "python_peak_rss_mb": 91.69,
+      "combined_peak_rss_mb": 341.87,
+      "timeout_headroom_pct": 91.65
+    }
+  ],
+  "usability": {
+    "status": "Pending live participant session (0 trials conducted; no synthetic participant scores fabricated)"
+  }
+}

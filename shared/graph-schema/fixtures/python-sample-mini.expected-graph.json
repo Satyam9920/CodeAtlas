@@ -1,0 +1,497 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "python-sample-mini",
+  "project_metadata": {
+    "name": "Python Sample Mini",
+    "languages": ["python"],
+    "source_type": "fixture",
+    "file_count": 5,
+    "notes": "Manually labeled ground-truth graph for python-sample-mini including package, module, class inheritance, functions, methods, relative import, and intentional auth.py <-> audit.py cycle."
+  },
+  "nodes": [
+    {
+      "id": "project::python-sample-mini",
+      "name": "python-sample-mini",
+      "kind": "project",
+      "language": "system",
+      "file_path": null,
+      "start_line": null,
+      "end_line": null
+    },
+    {
+      "id": "python::pkg::app",
+      "name": "app",
+      "kind": "package",
+      "language": "python",
+      "file_path": "app/__init__.py",
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "id": "app/__init__.py",
+      "name": "__init__.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "app/__init__.py",
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "id": "python::mod::app",
+      "name": "app",
+      "kind": "module",
+      "language": "python",
+      "file_path": "app/__init__.py",
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "id": "app/models.py",
+      "name": "models.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 1,
+      "end_line": 15
+    },
+    {
+      "id": "python::mod::app.models",
+      "name": "app.models",
+      "kind": "module",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 1,
+      "end_line": 15
+    },
+    {
+      "id": "app/models.py::BaseRecord",
+      "name": "BaseRecord",
+      "kind": "class",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "app/models.py::BaseRecord.__init__",
+      "name": "__init__",
+      "kind": "method",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 2,
+      "end_line": 3
+    },
+    {
+      "id": "app/models.py::BaseRecord.describe",
+      "name": "describe",
+      "kind": "method",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "id": "app/models.py::User",
+      "name": "User",
+      "kind": "class",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 9,
+      "end_line": 15
+    },
+    {
+      "id": "app/models.py::User.__init__",
+      "name": "__init__",
+      "kind": "method",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 10,
+      "end_line": 12
+    },
+    {
+      "id": "app/models.py::User.display_name",
+      "name": "display_name",
+      "kind": "method",
+      "language": "python",
+      "file_path": "app/models.py",
+      "start_line": 14,
+      "end_line": 15
+    },
+    {
+      "id": "app/auth.py",
+      "name": "auth.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "app/auth.py",
+      "start_line": 1,
+      "end_line": 12
+    },
+    {
+      "id": "python::mod::app.auth",
+      "name": "app.auth",
+      "kind": "module",
+      "language": "python",
+      "file_path": "app/auth.py",
+      "start_line": 1,
+      "end_line": 12
+    },
+    {
+      "id": "app/auth.py::is_session_active",
+      "name": "is_session_active",
+      "kind": "function",
+      "language": "python",
+      "file_path": "app/auth.py",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "id": "app/auth.py::authenticate",
+      "name": "authenticate",
+      "kind": "function",
+      "language": "python",
+      "file_path": "app/auth.py",
+      "start_line": 9,
+      "end_line": 12
+    },
+    {
+      "id": "app/audit.py",
+      "name": "audit.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "app/audit.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "python::mod::app.audit",
+      "name": "app.audit",
+      "kind": "module",
+      "language": "python",
+      "file_path": "app/audit.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "app/audit.py::log_event",
+      "name": "log_event",
+      "kind": "function",
+      "language": "python",
+      "file_path": "app/audit.py",
+      "start_line": 4,
+      "end_line": 6
+    },
+    {
+      "id": "app/routes.py",
+      "name": "routes.py",
+      "kind": "file",
+      "language": "python",
+      "file_path": "app/routes.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "python::mod::app.routes",
+      "name": "app.routes",
+      "kind": "module",
+      "language": "python",
+      "file_path": "app/routes.py",
+      "start_line": 1,
+      "end_line": 6
+    },
+    {
+      "id": "app/routes.py::handle_login",
+      "name": "handle_login",
+      "kind": "function",
+      "language": "python",
+      "file_path": "app/routes.py",
+      "start_line": 4,
+      "end_line": 6
+    }
+  ],
+  "edges": [
+    {
+      "source": "project::python-sample-mini",
+      "target": "python::pkg::app",
+      "kind": "contains",
+      "evidence_file": "app/__init__.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::app",
+      "target": "app/__init__.py",
+      "kind": "contains",
+      "evidence_file": "app/__init__.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::app",
+      "target": "app/models.py",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::app",
+      "target": "app/auth.py",
+      "kind": "contains",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::app",
+      "target": "app/audit.py",
+      "kind": "contains",
+      "evidence_file": "app/audit.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::pkg::app",
+      "target": "app/routes.py",
+      "kind": "contains",
+      "evidence_file": "app/routes.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "app/__init__.py",
+      "target": "python::mod::app",
+      "kind": "contains",
+      "evidence_file": "app/__init__.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py",
+      "target": "python::mod::app.models",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::app.models",
+      "target": "app/models.py::BaseRecord",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py::BaseRecord",
+      "target": "app/models.py::BaseRecord.__init__",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 2,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py::BaseRecord",
+      "target": "app/models.py::BaseRecord.describe",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::app.models",
+      "target": "app/models.py::User",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 9,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py::User",
+      "target": "app/models.py::User.__init__",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 10,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py::User",
+      "target": "app/models.py::User.display_name",
+      "kind": "contains",
+      "evidence_file": "app/models.py",
+      "evidence_line": 14,
+      "confidence": "static"
+    },
+    {
+      "source": "app/auth.py",
+      "target": "python::mod::app.auth",
+      "kind": "contains",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::app.auth",
+      "target": "app/auth.py::is_session_active",
+      "kind": "contains",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::app.auth",
+      "target": "app/auth.py::authenticate",
+      "kind": "contains",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 9,
+      "confidence": "static"
+    },
+    {
+      "source": "app/audit.py",
+      "target": "python::mod::app.audit",
+      "kind": "contains",
+      "evidence_file": "app/audit.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::app.audit",
+      "target": "app/audit.py::log_event",
+      "kind": "contains",
+      "evidence_file": "app/audit.py",
+      "evidence_line": 4,
+      "confidence": "static"
+    },
+    {
+      "source": "app/routes.py",
+      "target": "python::mod::app.routes",
+      "kind": "contains",
+      "evidence_file": "app/routes.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "python::mod::app.routes",
+      "target": "app/routes.py::handle_login",
+      "kind": "contains",
+      "evidence_file": "app/routes.py",
+      "evidence_line": 4,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py::User",
+      "target": "app/models.py::BaseRecord",
+      "kind": "inherits",
+      "evidence_file": "app/models.py",
+      "evidence_line": 9,
+      "confidence": "static"
+    },
+    {
+      "source": "app/auth.py",
+      "target": "app/models.py::User",
+      "kind": "imports",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "app/auth.py",
+      "target": "app/audit.py::log_event",
+      "kind": "imports",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 2,
+      "confidence": "static"
+    },
+    {
+      "source": "app/audit.py",
+      "target": "app/auth.py::is_session_active",
+      "kind": "imports",
+      "evidence_file": "app/audit.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "app/routes.py",
+      "target": "app/auth.py::authenticate",
+      "kind": "imports",
+      "evidence_file": "app/routes.py",
+      "evidence_line": 1,
+      "confidence": "static"
+    },
+    {
+      "source": "app/models.py::User.display_name",
+      "target": "app/models.py::BaseRecord.describe",
+      "kind": "calls",
+      "evidence_file": "app/models.py",
+      "evidence_line": 15,
+      "confidence": "inferred_local"
+    },
+    {
+      "source": "app/auth.py::authenticate",
+      "target": "app/models.py::User.__init__",
+      "kind": "calls",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 10,
+      "confidence": "static"
+    },
+    {
+      "source": "app/auth.py::authenticate",
+      "target": "app/audit.py::log_event",
+      "kind": "calls",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 11,
+      "confidence": "static"
+    },
+    {
+      "source": "app/audit.py::log_event",
+      "target": "app/auth.py::is_session_active",
+      "kind": "calls",
+      "evidence_file": "app/audit.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "app/routes.py::handle_login",
+      "target": "app/auth.py::authenticate",
+      "kind": "calls",
+      "evidence_file": "app/routes.py",
+      "evidence_line": 5,
+      "confidence": "static"
+    },
+    {
+      "source": "app/auth.py",
+      "target": "app/models.py",
+      "kind": "depends_on",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 1,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    },
+    {
+      "source": "app/auth.py",
+      "target": "app/audit.py",
+      "kind": "depends_on",
+      "evidence_file": "app/auth.py",
+      "evidence_line": 2,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    },
+    {
+      "source": "app/audit.py",
+      "target": "app/auth.py",
+      "kind": "depends_on",
+      "evidence_file": "app/audit.py",
+      "evidence_line": 1,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    },
+    {
+      "source": "app/routes.py",
+      "target": "app/auth.py",
+      "kind": "depends_on",
+      "evidence_file": "app/routes.py",
+      "evidence_line": 1,
+      "confidence": "static",
+      "derived_from": ["imports", "calls"]
+    }
+  ]
+}
