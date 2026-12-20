@@ -74,7 +74,7 @@ This module (`python-service/app/graph/`) normalizes cross-language parser outpu
 
 ## 5. Running Tests
 
-Execute all `python-service` tests from the project root (`C:\Users\satya\OneDrive\Desktop\CodeAtlas`) inside the isolated virtual environment:
+Execute all `python-service` tests from the project root (`<project-root>`) inside the isolated virtual environment:
 
 ```powershell
 .\python-service\.venv\Scripts\python.exe -m pytest .\python-service\tests -v

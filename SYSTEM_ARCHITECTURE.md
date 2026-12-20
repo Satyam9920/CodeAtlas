@@ -1,6 +1,6 @@
 # CodeAtlas — System Architecture
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 5, 6, 7, 8, 9, 15)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 5, 6, 7, 8, 9, 15)  
 > **Architecture Pattern:** Three-Tier Modular Service Architecture (React SPA + Spring Boot Orchestrator/Java Parser + FastAPI Python Parser/Graph Engine + SQLite Persistence)
 
 ---

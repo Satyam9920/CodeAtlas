@@ -1,6 +1,6 @@
 # CodeAtlas — Timed Live Viva Demonstration Script (8–10 Minutes)
 
-> **Workspace Root:** `C:\Users\satya\OneDrive\Desktop\CodeAtlas`  
+> **Workspace Root:** `<project-root>`  
 > **Demo Archives (Frozen & Ready):** [`sample-repositories/zips/`](../sample-repositories/zips/) (`java-sample-mini.zip`, `python-sample-mini.zip`, `mixed-polyglot-mini.zip`)
 
 ---
@@ -9,7 +9,7 @@
 
 1. Confirm ports `8001`, `8080`, and `4173` (or `5173` in dev mode) are free.
 2. Confirm `frontend/dist/` is freshly built (`npm run build` already verified in Phase 12).
-3. Open **three PowerShell terminals** inside `C:\Users\satya\OneDrive\Desktop\CodeAtlas` and start the hardened stack:
+3. Open **three PowerShell terminals** inside `<project-root>` and start the hardened stack:
 
 - **Terminal 1 — FastAPI Python Engine (Hardened):**
   ```powershell

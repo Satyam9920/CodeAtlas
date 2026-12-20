@@ -27,8 +27,8 @@ This guide documents how to build, configure, and run **CodeAtlas** in productio
 
 ### A. Frontend Static Bundle
 ```powershell
-$env:Path = "C:\Users\satya\OneDrive\Desktop\CodeAtlas\.tools\node-v24.11.1-win-x64;" + $env:Path
-cd C:\Users\satya\OneDrive\Desktop\CodeAtlas\frontend
+$env:Path = "<project-root>\.tools\node-v24.11.1-win-x64;" + $env:Path
+cd <project-root>\frontend
 $env:VITE_API_BASE_URL = "https://codeatlas.example.com"   # or http://localhost:8080 for local preview
 npm run build
 ```
@@ -52,7 +52,7 @@ npm run preview -- --host 127.0.0.1 --port 4173
    ```powershell
    $env:JAVA_HOME = "C:\path\to\jdk-25" # Replace with your JDK 25 installation path.
    $env:SPRING_PROFILES_ACTIVE = "prod"
-   cd C:\Users\satya\OneDrive\Desktop\CodeAtlas\java-backend
+   cd <project-root>\java-backend
    ..\.tools\apache-maven-3.9.9\bin\mvn.cmd -f pom.xml spring-boot:run
    ```
 
@@ -69,7 +69,7 @@ npm run preview -- --host 127.0.0.1 --port 4173
    - `LOG_LEVEL=INFO`
 3. Launch Uvicorn:
    ```powershell
-   cd C:\Users\satya\OneDrive\Desktop\CodeAtlas\python-service
+   cd <project-root>\python-service
    .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8001
    ```
 

@@ -1,8 +1,8 @@
 # CodeAtlas — Project Specification
 
 > **Project Name:** CodeAtlas — A Cross-Language Software Architecture Intelligence Platform  
-> **Primary Specification Source:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 1–21)  
-> **Project Location:** `C:\Users\satya\OneDrive\Desktop\CodeAtlas`  
+> **Primary Specification Source:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 1–21)  
+> **Project Location:** `<project-root>`  
 > **Project Type:** Final-Year B.Tech Computer Science Major Project (4-Member Team)
 
 ---
@@ -102,7 +102,7 @@ Design and implement a platform that extracts selected structural relationships 
 
 ## 5. Non-Functional Requirements & Acceptance Targets
 
-From Section 3 and Section 14 of `CodeAtlas_Final_Year_Project_Guide (1).pdf` (targets to be experimentally validated, not assumed):
+From Section 3 and Section 14 of `CodeAtlas_Final_Year_Project_Guide.pdf` (targets to be experimentally validated, not assumed):
 
 | Area | Proposed Acceptance Target |
 | :--- | :--- |

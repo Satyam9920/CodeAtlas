@@ -1,6 +1,6 @@
 # CodeAtlas — Master Final-Year Submission & Readiness Checklist
 
-> **Project Root:** `C:\Users\satya\OneDrive\Desktop\CodeAtlas`  
+> **Project Root:** `<project-root>`  
 > **Verification Baseline:** Phase 13 Complete (`2026-11-30`) — All 7 automated test layers + live hardened production preview + Phase 11 benchmarks verified.
 
 ---

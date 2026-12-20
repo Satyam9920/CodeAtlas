@@ -2,7 +2,7 @@
 
 CodeAtlas is a full-stack static-analysis and software architecture intelligence platform for **Java** and **Python** repositories. It safely ingests uploaded repository ZIP archives (up to **100 MB**), parses source structures without executing untrusted code, builds a unified cross-language dependency graph, detects circular dependencies, computes coupling metrics, estimates change-impact blast radius, and renders interactive **Architecture Maps** and multi-level **Data Flow Diagrams (DFD)** with downloadable **JSON** and **CSV** reports.
 
-> **Primary Specification:** [`CodeAtlas_Final_Year_Project_Guide (1).pdf`](./CodeAtlas_Final_Year_Project_Guide%20(1).pdf)
+> **Primary Specification:** [`CodeAtlas_Final_Year_Project_Guide.pdf`](./CodeAtlas_Final_Year_Project_Guide.pdf)
 
 ---
 
@@ -100,11 +100,11 @@ Copy the example templates before running custom environments (do **not** commit
    ```powershell
    # Java 25 (default profile)
    $env:JAVA_HOME = "C:\path\to\jdk-25"
-   mvn -o -f java-backend\pom.xml spring-boot:run
+   mvn -f java-backend\pom.xml spring-boot:run
 
    # Or Java 23
    # $env:JAVA_HOME = "C:\Program Files\Java\jdk-23"
-   # mvn -o -Pjava23 -f java-backend\pom.xml spring-boot:run
+   # mvn -Pjava23 -f java-backend\pom.xml spring-boot:run
    ```
 
 3. **Terminal 3 — Vanilla JS Frontend (`http://127.0.0.1:5173`):**
@@ -129,7 +129,7 @@ Open **http://127.0.0.1:5173** in your browser. Visit **Settings** to customize 
   ```
 - **Java Backend (`mvn test` on Java 25 / Java 23):**
   ```powershell
-  mvn -o -f java-backend\pom.xml clean test
+  mvn -f java-backend\pom.xml clean test
   ```
 - **Shared Graph Schema Contract Tests:**
   ```powershell

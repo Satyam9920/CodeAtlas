@@ -1,6 +1,6 @@
 # CodeAtlas — Deliverables Checklist & Viva Preparation Guide
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 18, 19, 20)
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 18, 19, 20)
 
 ---
 

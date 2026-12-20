@@ -366,7 +366,7 @@
     },
     {
       "dataset_id": "scale-small",
-      "source_dir": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\scaling\\small",
+      "source_dir": "<temp-dir>\\codeatlas-eval-runtime-12344\\scaling\\small",
       "language": "java+python",
       "file_count": 20,
       "origin": "Project-owned synthetic scaling generator",
@@ -502,7 +502,7 @@
     },
     {
       "dataset_id": "scale-medium",
-      "source_dir": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\scaling\\medium",
+      "source_dir": "<temp-dir>\\codeatlas-eval-runtime-12344\\scaling\\medium",
       "language": "java+python",
       "file_count": 100,
       "origin": "Project-owned synthetic scaling generator",
@@ -1118,7 +1118,7 @@
     },
     {
       "dataset_id": "scale-larger",
-      "source_dir": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\scaling\\larger",
+      "source_dir": "<temp-dir>\\codeatlas-eval-runtime-12344\\scaling\\larger",
       "language": "java+python",
       "file_count": 300,
       "origin": "Project-owned synthetic scaling generator",
@@ -2952,7 +2952,7 @@
       "source_dir": "sample-repositories/java-sample-mini",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java-sample-mini.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\java-sample-mini.zip",
         "zip_bytes": 1770,
         "uncompressed_bytes": 1782,
         "java_files": 5,
@@ -3010,7 +3010,7 @@
       "source_dir": "tests/evaluation/benchmarks/java17-orders-bench",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java17-orders-bench.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\java17-orders-bench.zip",
         "zip_bytes": 2569,
         "uncompressed_bytes": 1812,
         "java_files": 8,
@@ -3066,7 +3066,7 @@
       "source_dir": "sample-repositories/python-sample-mini",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-sample-mini.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\python-sample-mini.zip",
         "zip_bytes": 1118,
         "uncompressed_bytes": 1022,
         "java_files": 0,
@@ -3126,7 +3126,7 @@
       "source_dir": "tests/evaluation/benchmarks/python-pep420-bench",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-pep420-bench.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\python-pep420-bench.zip",
         "zip_bytes": 1298,
         "uncompressed_bytes": 905,
         "java_files": 0,
@@ -3185,7 +3185,7 @@
       "source_dir": "sample-repositories/mixed-polyglot-mini",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\mixed-polyglot-mini.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\mixed-polyglot-mini.zip",
         "zip_bytes": 2086,
         "uncompressed_bytes": 1759,
         "java_files": 3,
@@ -3243,7 +3243,7 @@
       "source_dir": "tests/evaluation/benchmarks/acyclic-dag-mini",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\cycle_0.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\cycle_0.zip",
         "zip_bytes": 980,
         "uncompressed_bytes": 622,
         "java_files": 4,
@@ -3295,7 +3295,7 @@
       "source_dir": "tests/evaluation/benchmarks/cycle-suite-bench",
       "status": "COMPLETED",
       "files": {
-        "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\cycle_4.zip",
+        "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\cycle_4.zip",
         "zip_bytes": 1194,
         "uncompressed_bytes": 791,
         "java_files": 5,
@@ -3472,7 +3472,7 @@
         "project_id": "proj_4216e3e4bba9",
         "status": "COMPLETED",
         "files": {
-          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java-sample-mini.zip",
+          "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\java-sample-mini.zip",
           "zip_bytes": 1770,
           "uncompressed_bytes": 1782,
           "java_files": 5,
@@ -3532,7 +3532,7 @@
         "project_id": "proj_5b78b8f0713a",
         "status": "COMPLETED",
         "files": {
-          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\java17-orders-bench.zip",
+          "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\java17-orders-bench.zip",
           "zip_bytes": 2569,
           "uncompressed_bytes": 1812,
           "java_files": 8,
@@ -3612,7 +3612,7 @@
         "project_id": "proj_e7e9ed1a03e4",
         "status": "COMPLETED",
         "files": {
-          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-sample-mini.zip",
+          "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\python-sample-mini.zip",
           "zip_bytes": 1118,
           "uncompressed_bytes": 1022,
           "java_files": 0,
@@ -3672,7 +3672,7 @@
         "project_id": "proj_1809ffcbcc60",
         "status": "COMPLETED",
         "files": {
-          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\python-pep420-bench.zip",
+          "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\python-pep420-bench.zip",
           "zip_bytes": 1298,
           "uncompressed_bytes": 905,
           "java_files": 0,
@@ -3757,7 +3757,7 @@
         "project_id": "proj_d356e74ad36d",
         "status": "COMPLETED",
         "files": {
-          "zip_path": "C:\\Users\\satya\\AppData\\Local\\Temp\\codeatlas-eval-runtime-12344\\zips\\mixed-polyglot-mini.zip",
+          "zip_path": "<temp-dir>\\codeatlas-eval-runtime-12344\\zips\\mixed-polyglot-mini.zip",
           "zip_bytes": 2086,
           "uncompressed_bytes": 1759,
           "java_files": 3,

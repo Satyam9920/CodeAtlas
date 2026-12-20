@@ -1,7 +1,7 @@
 # CodeAtlas — User & Operations Manual
 
 > **Version:** `0.1.0` (`Schema v1.0.0`)  
-> **Workspace Root:** `C:\Users\satya\OneDrive\Desktop\CodeAtlas`
+> **Workspace Root:** `<project-root>`
 
 CodeAtlas is a local static-analysis and software architecture intelligence platform for **Java** and **Python** source-code repositories. It accepts `.zip` repository archives, extracts structure safely without executing uploaded code, computes dependency cycles and coupling metrics, traces potential change-impact ripple effects, and exports portable **JSON** and **CSV** reports.
 
@@ -32,7 +32,7 @@ Copy environment templates if you want custom ports, limits, or internal securit
 ## 2. Starting CodeAtlas Locally
 
 ### Option A — Standard Development Mode (3 Terminals)
-Run each command from `C:\Users\satya\OneDrive\Desktop\CodeAtlas`:
+Run each command from `<project-root>`:
 
 1. **Terminal 1 — Python FastAPI Analysis Engine (`http://127.0.0.1:8001`):**
    ```powershell

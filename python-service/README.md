@@ -76,7 +76,7 @@ Aligned with [`../shared/graph-schema/README.md`](../shared/graph-schema/README.
 ### Starting the Service Locally
 
 ```powershell
-cd C:\Users\satya\OneDrive\Desktop\CodeAtlas\python-service
+cd <project-root>\python-service
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8001
 ```
 
@@ -85,11 +85,11 @@ cd C:\Users\satya\OneDrive\Desktop\CodeAtlas\python-service
 Using the isolated virtual environment at `python-service/.venv`:
 
 ```powershell
-& "C:\Users\satya\OneDrive\Desktop\CodeAtlas\python-service\.venv\Scripts\python.exe" -m pytest "C:\Users\satya\OneDrive\Desktop\CodeAtlas\python-service\tests" -v
+& "<project-root>\python-service\.venv\Scripts\python.exe" -m pytest "<project-root>\python-service\tests" -v
 ```
 
 Validate shared schema fixtures:
 
 ```powershell
-& "C:\Users\satya\OneDrive\Desktop\CodeAtlas\python-service\.venv\Scripts\python.exe" -m unittest discover -s "C:\Users\satya\OneDrive\Desktop\CodeAtlas\shared\graph-schema\tests" -v
+& "<project-root>\python-service\.venv\Scripts\python.exe" -m unittest discover -s "<project-root>\shared\graph-schema\tests" -v
 ```

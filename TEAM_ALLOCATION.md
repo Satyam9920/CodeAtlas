@@ -1,6 +1,6 @@
 # CodeAtlas — Four-Member Team Work Allocation
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 12, 17, 19, 20)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 12, 17, 19, 20)  
 > **Guiding Rule:** Every member owns an engineering workstream with code, automated tests, and documentation — never assign one person documentation only. All four members must understand the Shared Graph Schema and end-to-end architecture for the final viva.
 
 ---

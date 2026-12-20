@@ -1,6 +1,6 @@
 # CodeAtlas — Human Usability Evaluation Protocol
 
-> **Primary Reference:** [`docs/evaluation-plan.md`](./evaluation-plan.md) (Section 5), [`docs/user-manual.md`](./user-manual.md), and `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 14 & 19)  
+> **Primary Reference:** [`docs/evaluation-plan.md`](./evaluation-plan.md) (Section 5), [`docs/user-manual.md`](./user-manual.md), and `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 14 & 19)  
 > **Companion Templates:** [`usability-participant-response-template.md`](./usability-participant-response-template.md) · [`usability-facilitator-checklist.md`](./usability-facilitator-checklist.md) · [`usability-results.md`](./usability-results.md)
 
 ---

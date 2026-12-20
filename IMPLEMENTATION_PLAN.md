@@ -1,6 +1,6 @@
 # CodeAtlas — Implementation Plan & Roadmap
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 13, 17, 21)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 13, 17, 21)  
 > **Core Principle:** Build incrementally in small, verifiable vertical slices. Prove the shared schema and parsers on tiny fixtures before wiring full UI and advanced features.
 
 ---
@@ -97,7 +97,7 @@
   - Final report, architecture diagrams, screenshots, reproducible local startup instructions (`README.md`).
   - Optional `docker-compose.yml` only after all three services run cleanly independently.
   - Team viva rehearsal covering architecture, algorithms, schema, metrics, limitations, and live demo.
-- **Exit Criteria:** All items in `CodeAtlas_Final_Year_Project_Guide (1).pdf` Section 19 Deliverables Checklist verified complete.
+- **Exit Criteria:** All items in `CodeAtlas_Final_Year_Project_Guide.pdf` Section 19 Deliverables Checklist verified complete.
 
 ---
 

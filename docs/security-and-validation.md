@@ -1,6 +1,6 @@
 # CodeAtlas — Security & ZIP Upload Validation Specification
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Section 15) & OWASP File Upload Cheat Sheet.
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Section 15) & OWASP File Upload Cheat Sheet.
 
 ---
 

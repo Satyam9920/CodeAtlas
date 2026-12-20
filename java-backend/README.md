@@ -36,7 +36,7 @@ Initialized automatically in SQLite with `PRAGMA foreign_keys = ON` on every poo
 
 CodeAtlas supports both **Java 25** (default Maven profile `java25`, `--release 25`, outputs to `java-backend\target\`) and **Java 23** (profile `-Pjava23`, `--release 23`, outputs to `java-backend\target-java23\`). Always run `clean` when switching Java versions or profiles so incompatible `.class` files are never reused.
 
-From the CodeAtlas project root (`C:\Users\satya\OneDrive\Desktop\CodeAtlas`):
+From the CodeAtlas project root (`<project-root>`):
 
 - **Java 25 (Default):**
   ```powershell

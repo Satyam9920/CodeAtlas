@@ -14,7 +14,7 @@
 | **Faculty Guide** | `[Faculty Guide Name, Designation]` |
 | **Department & Institution** | `[Department of Computer Science & Engineering, University / Institute Name]` |
 | **Academic Year** | `[2026–2027]` |
-| **Repository Root** | `C:\Users\satya\OneDrive\Desktop\CodeAtlas` |
+| **Repository Root** | `<project-root>` |
 | **Schema Version** | `1.0.0` (JSON Schema Draft 2020-12) |
 
 ---

@@ -1,6 +1,6 @@
 # CodeAtlas — Experimental Evaluation Plan & Recorded Results
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 3, 14, 19)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 3, 14, 19)  
 > **Rule:** Never report an accuracy or scaling number unless produced by a recorded experiment in a fixed, documented environment.  
 > **Reproducible Harness:** [`tests/evaluation/run_evaluation.py`](../tests/evaluation/run_evaluation.py) · **Report Generator:** [`tests/evaluation/generate_report.py`](../tests/evaluation/generate_report.py) · **Latest Analysis Report & Charts:** [`docs/evaluation-results.md`](./evaluation-results.md)  
 > **Ground Truth:** [`tests/evaluation/ground_truth.json`](../tests/evaluation/ground_truth.json) · **Raw JSON:** [`tests/evaluation/results.json`](../tests/evaluation/results.json) · **CSV Summary:** [`tests/evaluation/results.csv`](../tests/evaluation/results.csv) · **Historical NFR-2 Snapshot (`2026-11-30`):** [`tests/evaluation/historical/nfr2-2026-11-30/`](../tests/evaluation/historical/nfr2-2026-11-30/)

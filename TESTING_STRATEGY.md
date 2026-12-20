@@ -1,6 +1,6 @@
 # CodeAtlas — Testing & Evaluation Strategy
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 3, 14, 15, 19)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 3, 14, 15, 19)  
 > **Core Principle:** *"Do not claim a target was achieved until it is supported by recorded experiments. A well-reported limitation is better than an unsupported accuracy claim."*
 
 ---

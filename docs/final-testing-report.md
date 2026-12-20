@@ -1,7 +1,7 @@
 # CodeAtlas — Final Automated Testing & Verification Report
 
 > **Verification Date:** `2026-11-30` (`Phase 12`)  
-> **Project Root:** `C:\Users\satya\OneDrive\Desktop\CodeAtlas`  
+> **Project Root:** `<project-root>`  
 > **Host Environment:** `Windows-11-10.0.26300-SP0` (`AMD64`), `12` logical cores, `7.71 GB` RAM, Oracle JDK `23`, Apache Maven `3.9.9`, Python `3.14.10` (`.venv`), Node.js `v24.11.1`, Google Chrome (`@playwright/test` `chrome` channel)
 
 ---

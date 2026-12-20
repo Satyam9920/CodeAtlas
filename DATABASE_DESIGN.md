@@ -1,13 +1,13 @@
 # CodeAtlas — Database Design
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 7, 8, 10)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 7, 8, 10)  
 > **Database Engine:** SQLite (MVP local prototype; schema kept standard SQL-compatible for optional future PostgreSQL migration)
 
 ---
 
 ## 1. Persistence Strategy Decision
 
-Section 10 of `CodeAtlas_Final_Year_Project_Guide (1).pdf` explicitly advises:
+Section 10 of `CodeAtlas_Final_Year_Project_Guide.pdf` explicitly advises:
 > *"For a first local prototype, storing a complete graph JSON per run in SQLite may be faster to implement than a fully normalized database. Choose one persistence approach and document it; do not build both unless required."*
 
 **Chosen Approach: Normalized Relational Tables in SQLite** (`projects`, `analysis_runs`, `nodes`, `edges`, `metrics`).

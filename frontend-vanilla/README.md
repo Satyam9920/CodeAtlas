@@ -54,7 +54,7 @@ frontend-vanilla/
 2. Serve `frontend-vanilla/` on `http://127.0.0.1:5173` (already permitted by Spring Boot CORS configuration) using Python's built-in static server:
 
 ```powershell
-python -m http.server 5173 --bind 127.0.0.1 --directory C:\Users\satya\OneDrive\Desktop\CodeAtlas\frontend-vanilla
+python -m http.server 5173 --bind 127.0.0.1 --directory <project-root>\frontend-vanilla
 ```
 
 Then open `http://127.0.0.1:5173` in your browser.

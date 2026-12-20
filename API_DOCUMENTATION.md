@@ -1,6 +1,6 @@
 # CodeAtlas — API Documentation & Service Contracts
 
-> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide (1).pdf` (Sections 8, 10, 15)  
+> **Primary Reference:** `CodeAtlas_Final_Year_Project_Guide.pdf` (Sections 8, 10, 15)  
 > **API Style:** REST over HTTP/HTTPS with JSON payloads (plus `multipart/form-data` for ZIP upload and `text/csv` for CSV report export)
 
 ---
